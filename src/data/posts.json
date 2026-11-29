@@ -1,5 +1,27 @@
 [
  {
+  "id": "demis-neon-llm-feel-20261129",
+  "provider": "google",
+  "providerLabel": "Gemini / Antigravity",
+  "category": "person",
+  "author": "Demis Hassabis",
+  "handle": "@demishassabis",
+  "role": "Google DeepMind CEO",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_200x200.jpg",
+  "publishedAt": "2026-11-29T10:57:54+08:00",
+  "timeVerified": true,
+  "summary": "称赞 Gemini Neon 才是大模型应有的样子：技术过硬、站在用户一边，像副驾驶一样全程陪伴。",
+  "originalText": "neon sincerely feels like how an LLM should be: - technical - on your side - super pumped to ride shotgun",
+  "likes": 1800,
+  "reposts": 66,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": "https://x.com/demishassabis/status/2126873255982072257"
+ },
+ {
   "id": "demis-prefect-ai-20261128",
   "provider": "google",
   "providerLabel": "Gemini / Antigravity",
@@ -2389,26 +2411,5 @@
   "reposted": false,
   "bookmarked": false,
   "sourceUrl": "https://finchview.com/sama"
- },
- {
-  "id": "logan-gemini-api-cli-20261125",
-  "provider": "google",
-  "providerLabel": "Gemini / Antigravity",
-  "category": "person",
-  "author": "Logan Kilpatrick",
-  "handle": "@OfficialLoganK",
-  "role": "Gemini 产品负责人",
-  "avatarUrl": "https://pbs.twimg.com/profile_images/1943787288955084800/QOl7OJMc_200x200.jpg",
-  "publishedAt": "2026-11-25T12:00:00+08:00",
-  "summary": "Logan 提醒：开源的 Gemini API CLI 只需 API key，就能让常用编码助手调用 Gemini Neon 等模型。",
-  "originalText": "PSA, we tried to make it super easy for your coding agent of choice to use Gemini Neon and all of our models via the Gemini API CLI we shipped a few weeks ago! It is open source and just requires an API key to get started.",
-  "likes": 3500,
-  "reposts": 172,
-  "sourceVerified": true,
-  "sourceNote": "",
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "sourceUrl": "https://finchview.com/OfficialLoganK"
  }
 ]
