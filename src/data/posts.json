@@ -106,6 +106,27 @@
   "sourceUrl": "https://x.com/demishassabis/status/2126802664591958209"
  },
  {
+  "id": "demis-karenbench-20261129",
+  "provider": "google",
+  "providerLabel": "Gemini / Antigravity",
+  "category": "person",
+  "author": "Demis Hassabis",
+  "handle": "@demishassabis",
+  "role": "Google DeepMind CEO",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_200x200.jpg",
+  "publishedAt": "2026-11-29T05:18:43+08:00",
+  "summary": "提议做一个衡量超级智能有多“难缠”的 KarenBench 评测。",
+  "originalText": "Someone should make “KarenBench” for AI/SI. How much of a Karen is any given super intelligence? Something we should probably measure.",
+  "likes": 4400,
+  "reposts": 188,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": "https://x.com/demishassabis/status/2126787897961648383"
+ },
+ {
   "id": "geminiapp-neon-octoberry-quote-20261128",
   "provider": "google",
   "providerLabel": "Google",
@@ -2389,27 +2410,5 @@
   "bookmarked": false,
   "sourceUrl": "https://x.com/ClaudeDevs/status/2125628717263372512",
   "timeVerified": true
- },
- {
-  "id": "claudeai-fable-two-weeks-20261125",
-  "provider": "anthropic",
-  "providerLabel": "Claude / Claude Code",
-  "category": "person",
-  "author": "Claude",
-  "handle": "@claudeai",
-  "role": "Claude 官方产品账号",
-  "avatarUrl": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_200x200.jpg",
-  "publishedAt": "2026-11-25T23:42:14+08:00",
-  "timeVerified": true,
-  "summary": "发布 Fable 5.2 两周回顾：汇总用户用新模型探索的成果，如逐字母追溯字母 A 的起源。",
-  "originalText": "It's been two weeks since we released Claude Fable 5.2. Here's what people have been exploring with it: Where the letter A came from, one alphabet at a time.",
-  "likes": 13900,
-  "reposts": 634,
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "sourceVerified": true,
-  "sourceNote": "",
-  "sourceUrl": "https://x.com/claudeai/status/2125616057788637364"
  }
 ]
