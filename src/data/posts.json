@@ -2254,5 +2254,26 @@
   "bookmarked": false,
   "sourceUrl": "https://x.com/_mohansolo/status/2126102493805555970",
   "timeVerified": true
+ },
+ {
+  "id": "lydiahallie-artifacts-storage-20261125",
+  "provider": "anthropic",
+  "providerLabel": "Claude",
+  "category": "person",
+  "author": "Lydia Hallie",
+  "handle": "@lydiahallie",
+  "role": "Anthropic 技术团队",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/1994238936345137154/exEBW2UI_200x200.jpg",
+  "publishedAt": "2026-11-25T12:00:00+08:00",
+  "summary": "Lydia 介绍 Claude Artifacts 的个人与共享存储（付费计划）：适合小型内部工具，默认使用打开者的 connectors，同一应用可同时显示个人数据与团队共享数据。",
+  "originalText": "Artifacts also come with personal and shared storage (on paid plans) so they're really nice for smaller internal tools! By default artifacts use the connectors of whoever opens them, so the same app can show you your own data + any data shared with the whole team :)",
+  "likes": 742,
+  "reposts": 20,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": "https://finchview.com/lydiahallie"
  }
 ]
