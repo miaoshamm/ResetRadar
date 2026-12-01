@@ -134,5 +134,13 @@
   "role": "Anthropic 官方",
   "initials": "AN",
   "avatarUrl": ""
+ },
+ {
+  "name": "Sundar Pichai",
+  "handle": "@sundarpichai",
+  "provider": "google",
+  "role": "Google CEO",
+  "initials": "SP",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/2051799620062429184/AL8CoAUG_200x200.jpg"
  }
 ]

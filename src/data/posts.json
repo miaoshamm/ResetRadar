@@ -916,6 +916,27 @@
   "bookmarked": false
  },
  {
+  "id": "sundarpichai-neon-robotics-toolbox-20261130",
+  "provider": "google",
+  "providerLabel": "Gemini / Antigravity",
+  "category": "person",
+  "author": "Sundar Pichai",
+  "handle": "@sundarpichai",
+  "role": "Google CEO",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/2051799620062429184/AL8CoAUG_200x200.jpg",
+  "publishedAt": "2026-11-30T12:00:00+08:00",
+  "summary": "Sundar 称 Gemini Neon 不只擅长编程，在机器人高精度开工具箱任务上也达 89% 成功率。",
+  "originalText": "Neon isn't just great at coding, it's great at robotics too! It just mastered our high-precision \"open the toolbox with a screwdriver\" task: 89% 🤯\n\n100% success on nominal and in-between placements; it only missed when we pushed it to extrapolated placements.\n\nCongrats to @GoogleDeepMind @OfficialLoganK @GautamSalhotra @carolina_parada @_sshahid_ @sippeyxp @keerthanpg @letian_fu @normandipalo @RohanSinhaSU @sundarpichai & team! 1/2",
+  "likes": 207,
+  "reposts": 37,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": "https://x.com/sundarpichai/status/2127432473030148363"
+ },
+ {
   "id": "mohansolo-account-ban-clarification-20261129",
   "provider": "google",
   "providerLabel": "Gemini / Antigravity",
