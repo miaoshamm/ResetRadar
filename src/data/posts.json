@@ -22,7 +22,8 @@
   "sourceUrl": "https://x.com/_mohansolo/status/2127648858826223888",
   "reset": {
    "probability24h": 15,
-   "probabilityReason": "12月1日已全量重置 Antigravity Gemini 额度，短期再重置可能性低；另有未核实说法称明日或有全局重置。"
+   "probabilityReason": "12月1日已全量重置 Antigravity Gemini 额度，短期再重置可能性低。",
+   "announcedAt": "2026-12-01T14:19:00+08:00"
   }
  },
  {
@@ -48,7 +49,9 @@
   "sourceUrl": "https://x.com/thsottiaux/status/2127647342405054646",
   "reset": {
    "probability24h": 80,
-   "probabilityReason": "Tibo 明确承诺明日太平洋时间 16:00 左右全局重置 Codex 额度，历次类似承诺均落地。"
+   "probabilityReason": "Tibo 明确承诺明日太平洋时间 16:00 左右全局重置 Codex 额度，历次类似承诺均落地。",
+   "announcedAt": "2026-12-01T14:13:50+08:00",
+   "effectiveAt": "2026-12-02T08:00:00+08:00"
   }
  },
  {
