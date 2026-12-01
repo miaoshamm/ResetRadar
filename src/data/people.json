@@ -126,5 +126,13 @@
   "role": "Anthropic CEO",
   "initials": "DA",
   "avatarUrl": "https://pbs.twimg.com/profile_images/2015835742577012736/uOwdzrEz_200x200.jpg"
+ },
+ {
+  "name": "Anthropic",
+  "handle": "@AnthropicAI",
+  "provider": "anthropic",
+  "role": "Anthropic 官方",
+  "initials": "AN",
+  "avatarUrl": ""
  }
 ]
