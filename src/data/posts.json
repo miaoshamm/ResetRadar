@@ -1,5 +1,26 @@
 [
  {
+  "id": "mohansolo-antigravity-tos-update-20261201",
+  "provider": "google",
+  "providerLabel": "Gemini / Antigravity",
+  "category": "person",
+  "author": "Varun Mohan",
+  "handle": "@_mohansolo",
+  "role": "Antigravity 负责人",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/1658293192549339138/V0Y7u33__200x200.jpg",
+  "publishedAt": "2026-12-01T12:00:00+08:00",
+  "summary": "Varun 更新 Antigravity 服务条款：明确可接受使用范围，允许开发者从其他 harness 调用 AGY；违规只影响 AGY 访问且有申诉恢复通道，不影响整个 Google 账号。",
+  "originalText": "Hey all, we heard your feedback that our previous Antigravity Terms of Service caused some confusion, so we've updated them to be more clear about what's acceptable use, including allowing developers to call the AGY harness from other harnesses. More importantly, we're being explicit that violations of these terms would only impact AGY access with an appeal path for reenablement. This will have no impact on your broader Google account. We want you to build amazing things with AGY and we hope this helps!",
+  "likes": 927,
+  "reposts": 92,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": "https://x.com/_mohansolo/status/2127598572006744189"
+ },
+ {
   "id": "openaidevs-shaunralston-chromatic-os-20261130",
   "provider": "openai",
   "providerLabel": "ChatGPT / Codex",
@@ -2297,27 +2318,5 @@
    "probabilityReason": "传闻称 Antigravity 可能引入 banked reset，未见截图或官方证实，对概率影响有限。",
    "resetNote": "网友传闻，未经官方证实。"
   }
- },
- {
-  "id": "gdb-wwi-lesson-20261126",
-  "provider": "openai",
-  "providerLabel": "ChatGPT / Codex",
-  "category": "person",
-  "author": "Greg Brockman",
-  "handle": "@gdb",
-  "role": "OpenAI 联合创始人",
-  "avatarUrl": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_200x200.jpg",
-  "publishedAt": "2026-11-27T02:16:31+08:00",
-  "summary": "Greg 转发案例：老师用 GPT-6.2 Astra 为十年级学生做了可走入的 3D 一战战壕互动课。",
-  "originalText": "GPT-6.2 for interactive lessons for history class:",
-  "likes": 795,
-  "reposts": 42,
-  "sourceVerified": true,
-  "sourceNote": "",
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "sourceUrl": "https://x.com/gdb/status/2126017271114195036",
-  "timeVerified": true
  }
 ]
