@@ -165,7 +165,7 @@ function Avatar({ name, provider, avatarUrl, small = false }: { name: string; pr
     return <img src={avatarUrl} alt={`${name} 的头像`} loading="lazy" onError={() => setFailed(true)} className={`shrink-0 rounded-full object-cover ${size}`} />;
   }
   return (
-    <div className={`grid shrink-0 place-items-center rounded-full bg-gradient-to-br ${colors[provider]} font-bold text-white ${size}`}>
+    <div className={`grid shrink-0 place-items-center rounded-full bg-gradient-to-br ${colors[provider] ?? "from-gray-500 to-gray-700"} font-bold text-white ${size}`}>
       {initials}
     </div>
   );
@@ -173,6 +173,8 @@ function Avatar({ name, provider, avatarUrl, small = false }: { name: string; pr
 
 function ProviderMark({ provider, small = false, medium = false }: { provider: Provider; small?: boolean; medium?: boolean }) {
   const item = PROVIDERS[provider];
+  const path = PROVIDER_ICON_PATHS[provider];
+  if (!item || !path) return null;
   return (
     <svg viewBox="0 0 24 24" role="img" aria-label={item.name} className={`${small ? "h-3.5 w-3.5" : medium ? "h-[18px] w-[18px]" : "h-5 w-5"} shrink-0 ${item.color}`} fill="currentColor" fillRule="evenodd">
       <path d={PROVIDER_ICON_PATHS[provider]} />
@@ -240,7 +242,7 @@ function PostCard({ post, onAction, onSelectAuthor, onToast }: {
   onSelectAuthor: (handle: string) => void;
   onToast: (message: string) => void;
 }) {
-  const provider = PROVIDERS[post.provider];
+  const provider = PROVIDERS[post.provider] ?? { name: post.providerLabel || "其他", product: post.providerLabel || "其他", color: "text-gray-500" };
   const copyPost = async () => {
     const text = [post.author+" "+post.handle, post.timeVerified ? formatBeijingTime(post.publishedAt) : formatBeijingDate(post.publishedAt), post.originalText, post.summary].filter(Boolean).join("\n");
     try { await navigator.clipboard.writeText(text); onToast("已复制帖子内容"); }
@@ -248,7 +250,7 @@ function PostCard({ post, onAction, onSelectAuthor, onToast }: {
   };
 
   return (
-    <article className={`border-b border-[var(--line)] px-4 py-4 transition hover:bg-[var(--hover)] ${post.category === "reset" ? `border-l-[3px] ${PROVIDER_BORDER[post.provider]}` : ""}`}>
+    <article className={`border-b border-[var(--line)] px-4 py-4 transition hover:bg-[var(--hover)] ${post.category === "reset" ? `border-l-[3px] ${PROVIDER_BORDER[post.provider] ?? ""}` : ""}`}>
       <div className="flex gap-3">
         <button onClick={() => onSelectAuthor(post.handle)} aria-label={`筛选 ${post.author}`} className="h-fit rounded-full focus:outline-none focus:ring-2 focus:ring-blue-500">
           <Avatar name={post.author} provider={post.provider} avatarUrl={post.avatarUrl} />
