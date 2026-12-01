@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-02T03:22:42+08:00",
+ "updatedAt": "2026-12-02T04:21:28+08:00",
  "providers": {
   "openai": {
    "probability24h": 80,
-   "probabilityReason": "Tibo 12月1日明确承诺明日太平洋时间 16:00 左右（北京时间 12月2日 08:00）全局重置 Codex 额度，历次类似承诺均落地。",
-   "summary": "Tibo 已承诺明日全局重置 Codex 额度，预计北京时间 12月2日 08:00 左右落地。",
+   "probabilityReason": "Tibo 12月1日明确承诺太平洋时间 16:00 左右（北京时间 12月2日 08:00）全局重置 Codex 额度，历次类似承诺均落地；截至本轮拉取尚未确认落地。",
+   "summary": "Tibo 已承诺全局重置 Codex 额度，预计北京时间 12月2日 08:00 左右落地，约 4 小时后见分晓。",
    "lastResetAt": "2026-11-26T12:00:00+08:00",
    "lastResetTitle": "Banked Reset 补偿额度上线"
   },
@@ -17,7 +17,7 @@
   },
   "anthropic": {
    "probability24h": 10,
-   "probabilityReason": "最近一次重置是 11月9日的 Fable 订阅时长重置；Addy Osmani 提醒 11 月 10 日全量重置有效期至 12 月 10 日（已确认），暂无新重置暗示；有网友称 Claude 静默发 3 次 banked reset，另有 Grok 回复称 Claude Duet 预览给 Pro 3 次重置，均未获官方证实，未计入概率。",
+   "probabilityReason": "最近一次重置是 11月9日的 Fable 订阅时长重置；Addy Osmani 提醒 11 月 10 日全量重置有效期至 12 月 10 日（已确认），暂无新重置暗示；本轮未见官方重置消息。",
    "summary": "Anthropic 提醒 11 月 10 日发放的全量重置有效期至 12 月 10 日，暂无新重置动静。",
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置"
