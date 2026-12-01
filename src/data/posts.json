@@ -1,5 +1,26 @@
 [
  {
+  "id": "thsottiaux-codex-cloud-2027-20261201",
+  "provider": "openai",
+  "providerLabel": "ChatGPT / Codex",
+  "category": "person",
+  "author": "Tibo",
+  "handle": "@thsottiaux",
+  "role": "ChatGPT / Codex",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+  "publishedAt": "2026-12-01T12:00:00+08:00",
+  "summary": "Tibo 称 2027 年将是 Codex Cloud 之年：花 5 分钟配置好云端环境的团队，生产力明显高于本地开发的团队。",
+  "originalText": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing locally.",
+  "likes": 491,
+  "reposts": 37,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": "https://x.com/thsottiaux/status/2127630384460668973"
+ },
+ {
   "id": "mohansolo-antigravity-tos-update-20261201",
   "provider": "google",
   "providerLabel": "Gemini / Antigravity",
@@ -2288,27 +2309,5 @@
    "probabilityReason": "网友称 GPT-6.2 耗额度更快，属计费错误补偿背景下的用量争议，未见新重置迹象。",
    "resetNote": "网友评论，未经官方证实。"
   }
- },
- {
-  "id": "addyosmani-reset-reminder-20261127",
-  "provider": "anthropic",
-  "providerLabel": "Claude Code",
-  "category": "person",
-  "author": "Addy Osmani",
-  "handle": "@addyosmani",
-  "role": "Claude Code 团队",
-  "avatarUrl": "https://pbs.twimg.com/profile_images/2090232066021769216/IwGLjoSy_200x200.jpg",
-  "publishedAt": "2026-11-27T03:26:00+08:00",
-  "summary": "Addy 提醒：Pro / Max / Ultra / Team 用户 11 月 10 日发放的全量重置仍可在设置里使用，截止 12 月 10 日；Max / Ultra 月度 API 额度与 Fable 重置可用到 3 月 8 日。",
-  "originalText": "If you're on Pro, Max, Ultra or Team your full reset from Nov 10 is waiting in Settings > Usage until Dec 10.",
-  "likes": 0,
-  "reposts": 0,
-  "sourceVerified": true,
-  "timeVerified": true,
-  "sourceNote": "",
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "sourceUrl": "https://x.com/addyosmani/status/2126034792424919200"
  }
 ]
