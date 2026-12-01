@@ -1,5 +1,27 @@
 [
  {
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "id": "mohansolo-native-cua-coming-soon-20261202",
+  "provider": "google",
+  "providerLabel": "Gemini / Antigravity",
+  "category": "person",
+  "author": "Varun Mohan",
+  "handle": "@_mohansolo",
+  "role": "Antigravity lead",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/1658293192549339138/V0Y7u33__200x200.jpg",
+  "publishedAt": "2026-12-02T05:18:00+08:00",
+  "timeVerified": true,
+  "summary": "Varun 预告 Antigravity 原生计算机操作（Native CUA）即将到来，未给具体日期。",
+  "originalText": "Native CUA coming soon!",
+  "likes": 0,
+  "reposts": 0,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": "https://x.com/_mohansolo/status/2127874996517089390"
+ },
+ {
   "id": "demishassabis-cellgemma-cancer-research-20261202",
   "provider": "google",
   "providerLabel": "Gemini",
@@ -2302,26 +2324,5 @@
    "probabilityReason": "网友传闻称 Duet 受邀用户按套餐获不同次数重置，未见官方证实，对概率影响有限。",
    "resetNote": "网友传闻，未经官方证实。"
   }
- },
- {
-  "id": "openaidevs-codex-responses-api-20261127",
-  "provider": "openai",
-  "providerLabel": "ChatGPT / Codex",
-  "category": "person",
-  "author": "OpenAI Developers",
-  "handle": "@OpenAIDevs",
-  "role": "OpenAI 官方开发者账号",
-  "avatarUrl": "https://pbs.twimg.com/profile_images/2022002720971096064/l3Kyt4qt_200x200.jpg",
-  "publishedAt": "2026-11-27T12:00:00+08:00",
-  "summary": "转发 Charlie Marsh 的实测：最新 Codex 把 Responses API 拉取的数据量减少约 80%，同一对话线程从 7.48MB 降至 930KB。",
-  "originalText": "We've reduced the amount of data Codex pulls from the Responses API by ~80%, as measured on my own threads. E.g., a thread that once took 7.48 MB now uses just 930 KB (both after compression).",
-  "likes": 702,
-  "reposts": 32,
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "sourceVerified": true,
-  "sourceNote": "",
-  "sourceUrl": "https://finchview.com/OpenAIDevs"
  }
 ]
