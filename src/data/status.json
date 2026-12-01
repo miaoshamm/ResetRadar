@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-01T14:40:00+08:00",
+ "updatedAt": "2026-12-01T14:47:00+08:00",
  "providers": {
   "openai": {
-   "probability24h": 10,
-   "probabilityReason": "11月26日 banked reset 刚上线，又宣布因计费错误为全量用户补发一次；有网友转述兑换规则（低于 80% 剩余额度可兑、限桌面/网页），未获官方证实，短期内再次重置概率低。",
-   "summary": "OpenAI 因 GPT-6.2 计费错误致歉，为 Go、Plus、Pro、Business 全量补发 banked reset 并已上线。",
+   "probability24h": 80,
+   "probabilityReason": "Tibo 12月1日明确承诺明日太平洋时间 16:00 左右（北京时间 12月2日 08:00）全局重置 Codex 额度，历次类似承诺均落地。",
+   "summary": "Tibo 已承诺明日全局重置 Codex 额度，预计北京时间 12月2日 08:00 左右落地。",
    "lastResetAt": "2026-11-26T12:00:00+08:00",
    "lastResetTitle": "Banked Reset 补偿额度上线"
   },
   "google": {
    "probability24h": 15,
-   "probabilityReason": "12月1日已全量重置 Antigravity Gemini 额度，短期再重置可能性低；另有未核实说法称明日太平洋时间 16:00 左右有全局重置。",
+   "probabilityReason": "12月1日已全量重置 Antigravity Gemini 额度，短期再重置可能性低。",
    "summary": "Google 12月1日为全部 Antigravity 用户重置 Gemini 额度，同时宣布 Gemini 3.8 Flash 与 Argon 下线。",
    "lastResetAt": "2026-12-01T14:19:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置"

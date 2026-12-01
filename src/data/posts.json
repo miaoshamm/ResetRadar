@@ -28,7 +28,7 @@
  {
   "provider": "openai",
   "providerLabel": "Codex",
-  "category": "person",
+  "category": "reset",
   "author": "Tibo",
   "handle": "@thsottiaux",
   "role": "ChatGPT / Codex",
@@ -36,16 +36,20 @@
   "liked": false,
   "reposted": false,
   "bookmarked": false,
-  "sourceVerified": false,
-  "sourceNote": "传闻待核验：Tibo 在 Varun Mohan 重置帖的回复中称明日太平洋时间 16:00 左右有全局重置。",
+  "sourceVerified": true,
+  "sourceNote": "",
   "id": "thsottiaux-global-reset-tomorrow-20261201",
-  "publishedAt": "2026-12-01T14:19:00+08:00",
+  "publishedAt": "2026-12-01T14:13:50+08:00",
   "timeVerified": true,
-  "summary": "Tibo 在 Varun 重置帖的回复中称明日太平洋时间 16:00 左右有全局重置。",
-  "originalText": "Global reset tomorrow around 4pm PST.",
-  "likes": 0,
-  "reposts": 0,
-  "sourceUrl": "https://x.com/_mohansolo/status/2127648858826223888"
+  "summary": "Tibo 发帖承诺：明日太平洋时间 16:00 左右（北京时间 12月2日 08:00）全局重置 Codex 额度。",
+  "originalText": "Global reset tomorrow around 4pm PST. We're so back",
+  "likes": 153,
+  "reposts": 16,
+  "sourceUrl": "https://x.com/thsottiaux/status/2127647342405054646",
+  "reset": {
+   "probability24h": 80,
+   "probabilityReason": "Tibo 明确承诺明日太平洋时间 16:00 左右全局重置 Codex 额度，历次类似承诺均落地。"
+  }
  },
  {
   "id": "thsottiaux-codex-rebrand-cursor-poll-20261201",
