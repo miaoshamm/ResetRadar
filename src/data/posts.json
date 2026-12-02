@@ -1,5 +1,27 @@
 [
  {
+  "id": "officiallogank-neon-tpu-models-20261202",
+  "provider": "google",
+  "providerLabel": "Gemini / Antigravity",
+  "category": "person",
+  "author": "Logan Kilpatrick",
+  "handle": "@OfficialLoganK",
+  "role": "Gemini 产品负责人",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/1943787288955084800/QOl7OJMc_200x200.jpg",
+  "publishedAt": "2026-12-02T09:13:00+08:00",
+  "timeVerified": true,
+  "summary": "Logan Kilpatrick 解释下架 Flash / Argon 不是失误：Neon 用量增长迅猛，需减少多模型分摊 TPU，同系列的 Carbon 表现更好。",
+  "originalText": "Not a mistake, though moving models is painful and I feel it. Neon growth is mind blowing and so we need to have less models spreading our TPU's across them, especially given Carbon is in the same family and much better.",
+  "likes": 0,
+  "reposts": 0,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": "https://x.com/OfficialLoganK/status/2127934239941550186"
+ },
+ {
   "id": "openaidevs-codex-robot-strawberry-20261202",
   "provider": "openai",
   "providerLabel": "ChatGPT / Codex",
@@ -2276,27 +2298,5 @@
   "sourceVerified": false,
   "sourceNote": "传闻待核验：用户反馈 ChatGPT Plus 周限额缩短至 1–2 天。",
   "sourceUrl": "https://x.com/mmankk/status/2126269681564828112"
- },
- {
-  "id": "takasu3m-claude-monthly-20261127",
-  "provider": "anthropic",
-  "providerLabel": "Claude / Claude Code",
-  "category": "person",
-  "author": "Takasu3M",
-  "handle": "@Takasu3M",
-  "role": "网友",
-  "avatarUrl": "https://pbs.twimg.com/profile_images/1612813898268422145/0LvEmOQO_200x200.jpg",
-  "publishedAt": "2026-11-27T18:54:00+08:00",
-  "timeVerified": true,
-  "summary": "用户称已知 Claude 的 5 小时与周限额，但刚撞上月限额。",
-  "originalText": "え、Claudeってmonthly limitってあるんだっけ？ 5-hour limitやweekly limitは把握してたが、monthly limitに引っかかってしまった...",
-  "likes": 0,
-  "reposts": 0,
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "sourceVerified": false,
-  "sourceNote": "传闻待核验：用户称撞上 Claude 月限额。",
-  "sourceUrl": "https://x.com/Takasu3M/status/2126268338959753345"
  }
 ]
