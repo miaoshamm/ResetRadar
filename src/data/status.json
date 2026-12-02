@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T15:23:54+08:00",
+ "updatedAt": "2026-12-02T16:23:50+08:00",
  "providers": {
   "openai": {
    "probability24h": 85,
@@ -10,7 +10,7 @@
   },
   "google": {
    "probability24h": 15,
-   "probabilityReason": "12月1日已全量重置 Antigravity Gemini 额度，短期再重置可能性低。",
+   "probabilityReason": "12月1日已全量重置 Antigravity Gemini 额度，短期再重置可能性低；有用户称当日又重置一次，尚未核实。",
    "summary": "Google 12月1日为全部 Antigravity 用户重置 Gemini 额度，同时宣布 Gemini 3.8 Flash 与 Argon 下线。",
    "lastResetAt": "2026-12-01T14:19:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置"
