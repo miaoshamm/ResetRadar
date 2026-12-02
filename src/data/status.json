@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-03T03:30:24+08:00",
+ "updatedAt": "2026-12-03T04:24:01+08:00",
  "providers": {
   "openai": {
    "probability24h": 85,
-   "probabilityReason": "Tibo 12月2日 12:44 确认本次 Codex 全局重置已全部完成，并承诺明天 EOD 前再次重置（北京时间 12月4日 15:59 前）；截至本轮拉取（03:30）尚未确认落地。",
+   "probabilityReason": "Tibo 12月2日 12:44 确认本次 Codex 全局重置已全部完成，并承诺明天 EOD 前再次重置（北京时间 12月4日 15:59 前）；截至本轮拉取（04:24）尚未确认落地。",
    "summary": "Codex 全局重置已落地；Tibo 承诺明天结束前再重置一次。",
    "lastResetAt": "2026-12-02T12:44:00+08:00",
    "lastResetTitle": "Codex 全局额度重置落地"
   },
   "google": {
    "probability24h": 15,
-   "probabilityReason": "12月1日已全量重置 Antigravity Gemini 额度，短期再重置可能性低；本轮第三方日报又称 Antigravity 再次重置，仍未核实。",
+   "probabilityReason": "12月1日已全量重置 Antigravity Gemini 额度，短期再重置可能性低；本轮未见新的官方重置消息，第三方再次重置的说法仍未核实。",
    "summary": "Google 12月1日为全部 Antigravity 用户重置 Gemini 额度，同时宣布 Gemini 3.8 Flash 与 Argon 下线。",
    "lastResetAt": "2026-12-01T14:19:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置"
