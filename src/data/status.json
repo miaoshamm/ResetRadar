@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-02T10:51:31+08:00",
+ "updatedAt": "2026-12-02T13:31:23+08:00",
  "providers": {
   "openai": {
-   "probability24h": 80,
-   "probabilityReason": "Tibo 承诺 12 月 2 日 16:00 PST（北京时间 12 月 3 日 08:00）全局重置 Codex 额度，时间未到；此前按北京时间 12 月 2 日 08:00 换算有误，已更正。",
-   "summary": "Tibo 承诺的 Codex 全局重置定在 12 月 2 日 16:00 PST（北京时间 12 月 3 日 08:00），时间未到，仍在等待落地。",
-   "lastResetAt": "2026-11-26T12:00:00+08:00",
-   "lastResetTitle": "Banked Reset 补偿额度上线"
+   "probability24h": 85,
+   "probabilityReason": "Tibo 12月2日 12:44 确认本次 Codex 全局重置已全部完成，并承诺明天 EOD 前再次重置（北京时间 12月4日 15:59 前）。",
+   "summary": "Codex 全局重置已落地；Tibo 承诺明天结束前再重置一次。",
+   "lastResetAt": "2026-12-02T12:44:00+08:00",
+   "lastResetTitle": "Codex 全局额度重置落地"
   },
   "google": {
    "probability24h": 15,

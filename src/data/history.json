@@ -142,5 +142,11 @@
   "provider": "google",
   "title": "Antigravity Gemini 额度全量重置",
   "detail": "Varun Mohan 宣布为所有用户重置 Antigravity 的 Gemini 额度；Gemini 3.8 Flash 与 Argon 将下线，集中保障 Neon 等用户喜爱的模型。"
+ },
+ {
+  "at": "2026-12-02T12:44:00+08:00",
+  "provider": "openai",
+  "title": "Codex 全局额度重置落地",
+  "detail": "Tibo 确认本次 Codex 全局重置已全部完成（传播稍慢）；同时承诺明天 EOD 前再次重置，不再给具体时间。"
  }
 ]
