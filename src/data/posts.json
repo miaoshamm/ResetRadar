@@ -83,6 +83,28 @@
   "sourceUrl": null
  },
  {
+  "id": "openai-pqc-joint-statement-20261203",
+  "provider": "openai",
+  "providerLabel": "ChatGPT / Codex",
+  "category": "person",
+  "author": "OpenAI",
+  "handle": "@OpenAI",
+  "role": "OpenAI 官方",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+  "publishedAt": "2026-12-03T11:55:08+08:00",
+  "timeVerified": true,
+  "summary": "OpenAI 联合亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软与甲骨文发布联合声明，支持按美国政府指引加速迁移至 NIST 后量子密码标准。",
+  "originalText": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography: We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.",
+  "likes": 3600,
+  "reposts": 510,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": "https://x.com/OpenAI/status/2128337212819357795"
+ },
+ {
   "id": "thsottiaux-reset-hint-break-things-20261203",
   "provider": "openai",
   "providerLabel": "Codex",
@@ -2175,28 +2197,6 @@
   "sourceVerified": true,
   "sourceNote": "",
   "sourceUrl": "https://x.com/gdb/status/2127498902857236819",
-  "timeVerified": true
- },
- {
-  "id": "claudedevs-security-plugin-vulnerability-triage-20261130",
-  "provider": "anthropic",
-  "providerLabel": "Claude",
-  "category": "person",
-  "author": "Claude Developers",
-  "handle": "@ClaudeDevs",
-  "role": "Anthropic 官方开发者账号",
-  "avatarUrl": "https://pbs.twimg.com/profile_images/2044472418815893504/xf14RxM8_200x200.png",
-  "publishedAt": "2026-12-01T03:37:00+08:00",
-  "summary": "安全插件的漏洞分诊功能可读取扫描器的 SARIF 文件并按顺序返回有效发现，还能分析攻击面、实时展示扫描过程。",
-  "originalText": "Vulnerability Triage takes a SARIF file from your scanner and returns the valid findings in fix order. Attack surface analysis finds exposed code you may not need and can propose patches for you to test, and the live view shows each scan as it runs in your terminal.",
-  "likes": 247,
-  "reposts": 14,
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "sourceVerified": true,
-  "sourceNote": "",
-  "sourceUrl": "https://x.com/ClaudeDevs/status/2127487262648860887",
   "timeVerified": true
  }
 ]
