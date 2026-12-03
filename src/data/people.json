@@ -142,5 +142,13 @@
   "role": "Google CEO",
   "initials": "SP",
   "avatarUrl": "https://pbs.twimg.com/profile_images/2051799620062429184/AL8CoAUG_200x200.jpg"
+ },
+ {
+  "name": "Romain Huet",
+  "handle": "@romainhuet",
+  "provider": "openai",
+  "role": "Codex 团队",
+  "initials": "RH",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/2020288886602366976/TlUC1Ubk_200x200.jpg"
  }
 ]
