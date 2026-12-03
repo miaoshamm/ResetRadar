@@ -358,6 +358,27 @@
   "sourceNote": ""
  },
  {
+  "id": "gdb-astra-artistic-creativity-20261203",
+  "provider": "openai",
+  "providerLabel": "ChatGPT / Codex",
+  "category": "person",
+  "author": "Greg Brockman",
+  "handle": "@gdb",
+  "role": "OpenAI 联合创始人",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_200x200.jpg",
+  "publishedAt": "2026-12-03T12:00:00+08:00",
+  "summary": "Greg Brockman 分享 Astra 在艺术创作上的表现，称其能解锁艺术创造力。",
+  "originalText": "Astra for unlocking artistic creativity:",
+  "likes": 689,
+  "reposts": 34,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": null
+ },
+ {
   "id": "openai-pqc-joint-statement-20261203",
   "provider": "openai",
   "providerLabel": "ChatGPT / Codex",
@@ -2165,26 +2186,5 @@
   "sourceVerified": true,
   "sourceNote": "",
   "sourceUrl": "https://x.com/GeminiApp/status/2127848335679865153"
- },
- {
-  "id": "geminiapp-import-memories-20261201",
-  "provider": "google",
-  "providerLabel": "Gemini",
-  "category": "person",
-  "author": "Gemini App",
-  "handle": "@GeminiApp",
-  "role": "Gemini 官方产品账号",
-  "avatarUrl": "https://pbs.twimg.com/profile_images/1940093473564073984/jiafRcO0_200x200.png",
-  "publishedAt": "2026-12-01T12:00:00+08:00",
-  "summary": "新用户可一键从其他 AI 应用导入记忆与旧对话，快速上手 Gemini。",
-  "originalText": "New to Gemini? No need to reintroduce yourself. Easily import your memories from another AI app in just a few clicks, and bring your old chats too. Learn more at gemini.google/import-memory",
-  "likes": 10,
-  "reposts": 1,
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "sourceVerified": true,
-  "sourceNote": "",
-  "sourceUrl": "https://x.com/GeminiApp/status/2127848338536218966"
  }
 ]
