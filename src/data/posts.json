@@ -195,6 +195,27 @@
   "sourceUrl": null
  },
  {
+  "id": "lydiahallie-reinvent-booth-20261203",
+  "provider": "anthropic",
+  "providerLabel": "Claude",
+  "category": "person",
+  "author": "Lydia Hallie",
+  "handle": "@lydiahallie",
+  "role": "Anthropic 技术团队成员",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/1994238936345137154/exEBW2UI_200x200.jpg",
+  "publishedAt": "2026-12-03T12:00:00+08:00",
+  "summary": "Lydia Hallie 正在 re:Invent 现场，邀请大家到 Anthropic 展位聊 Claude Code（或领贴纸）。",
+  "originalText": "At re:Invent! Swing by our booth if you want to talk about Claude Code (or just want stickers)",
+  "likes": 770,
+  "reposts": 12,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": null
+ },
+ {
   "id": "openai-pqc-joint-statement-20261203",
   "provider": "openai",
   "providerLabel": "ChatGPT / Codex",
@@ -2178,27 +2199,5 @@
   "likes": 2289,
   "reposts": 257,
   "sourceUrl": "https://x.com/OpenAIDevs/status/2127535412822659537"
- },
- {
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "id": "limitdigest-claude-codex-reset-reminder-20261130",
-  "provider": "anthropic",
-  "providerLabel": "Claude / Claude Code",
-  "category": "person",
-  "author": "LimitDigest",
-  "handle": "@LimitDigest",
-  "role": "第三方额度追踪",
-  "avatarUrl": "",
-  "publishedAt": "2026-12-01T06:29:00+08:00",
-  "summary": "第三方额度追踪提醒：Claude 免费完整重置 12 月 10 日到期还剩 10 天，Codex 11 月 26 日 banked reset 仍可用、未公布到期日。",
-  "originalText": "on claude pro, max, ultra or team and haven't used it yet? your free full reset expires dec 10 at 2pm pt, so 10 days left. codex on go, plus, pro or business still has the nov 26 banked reset, no expiry announced. both are in settings > usage.",
-  "likes": 0,
-  "reposts": 0,
-  "sourceVerified": false,
-  "sourceNote": "第三方追踪线索待核验：LimitDigest 提醒 Claude 免费重置 12 月 10 日到期、Codex 11 月 26 日 banked reset 仍可用。",
-  "sourceUrl": "https://x.com/LimitDigest/status/2127530378185568432",
-  "timeVerified": true
  }
 ]
