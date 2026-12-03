@@ -1,5 +1,33 @@
 [
  {
+  "id": "thsottiaux-reset-done-dot-20261203",
+  "provider": "openai",
+  "providerLabel": "Codex",
+  "category": "reset",
+  "author": "Tibo",
+  "handle": "@thsottiaux",
+  "role": "ChatGPT / Codex",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+  "publishedAt": "2026-12-03T15:47:00+08:00",
+  "timeVerified": true,
+  "summary": "Tibo 确认其 dot 已证实本次 Codex 全局重置完成；此前承诺的第二次重置已落地。",
+  "originalText": "My dot just confirmed that the reset is done",
+  "likes": 2900,
+  "reposts": 94,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": "https://x.com/thsottiaux/status/2128395632465576043",
+  "reset": {
+   "probability24h": 15,
+   "probabilityReason": "Tibo 15:47 确认本次 Codex 全局重置已完成，此前承诺的第二次重置已经落地，短期内再重置概率压低。",
+   "announcedAt": "2026-12-03T15:47:00+08:00",
+   "effectiveAt": "2026-12-03T15:47:00+08:00"
+  }
+ },
+ {
   "id": "claudeai-aws-ai-factories-20261203",
   "provider": "anthropic",
   "providerLabel": "Claude",
@@ -2175,28 +2203,6 @@
   "sourceVerified": true,
   "sourceNote": "",
   "sourceUrl": "https://x.com/GoogleAIStudio/status/2127499869287755823",
-  "timeVerified": true
- },
- {
-  "id": "gdb-capcut-plugin-chatgpt-20261130",
-  "provider": "openai",
-  "providerLabel": "ChatGPT / Codex",
-  "category": "person",
-  "author": "Greg Brockman",
-  "handle": "@gdb",
-  "role": "OpenAI 联合创始人",
-  "avatarUrl": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_200x200.jpg",
-  "publishedAt": "2026-12-01T04:24:00+08:00",
-  "summary": "CapCut 插件登陆 ChatGPT：边聊天边用 AI 生成、剪辑视频，可调用海量模板与素材库。",
-  "originalText": "CapCut plugin in ChatGPT for creating great videos:",
-  "likes": 457,
-  "reposts": 32,
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "sourceVerified": true,
-  "sourceNote": "",
-  "sourceUrl": "https://x.com/gdb/status/2127498902857236819",
   "timeVerified": true
  }
 ]

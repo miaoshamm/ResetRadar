@@ -148,5 +148,11 @@
   "provider": "openai",
   "title": "Codex 全局额度重置落地",
   "detail": "Tibo 确认本次 Codex 全局重置已全部完成（传播稍慢）；同时承诺明天 EOD 前再次重置，不再给具体时间。"
+ },
+ {
+  "at": "2026-12-03T15:47:00+08:00",
+  "provider": "openai",
+  "title": "Codex 全局额度重置再次落地",
+  "detail": "Tibo 发帖称其 dot 已确认重置完成（My dot just confirmed that the reset is done）；此前 12月2日承诺的第二次重置已兑现。"
  }
 ]

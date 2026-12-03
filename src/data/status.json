@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-03T15:21:00+08:00",
+ "updatedAt": "2026-12-03T16:21:00+08:00",
  "providers": {
   "openai": {
-   "probability24h": 85,
-   "probabilityReason": "Tibo 12月2日 12:44 确认本次 Codex 全局重置已全部完成，并承诺明天 EOD 前再次重置（北京时间 12月4日 15:59 前）；凌晨 01:56 与 05:22 连发 👀 与“搞坏的东西变少了”的重置暗示，截至本轮拉取尚未确认落地。",
-   "summary": "Codex 全局重置已落地；Tibo 承诺 12月4日 15:59 前再重置一次，凌晨连发重置暗示。",
-   "lastResetAt": "2026-12-02T12:44:00+08:00",
-   "lastResetTitle": "Codex 全局额度重置落地"
+   "probability24h": 15,
+   "probabilityReason": "Tibo 15:47 确认本次 Codex 全局重置已完成，此前承诺的第二次重置已经落地，且未再给出新的重置承诺，短期内再重置概率压低。",
+   "summary": "Tibo 承诺的第二次 Codex 全局重置已于 15:47 落地，暂无新的重置承诺。",
+   "lastResetAt": "2026-12-03T15:47:00+08:00",
+   "lastResetTitle": "Codex 全局额度重置再次落地"
   },
   "google": {
    "probability24h": 15,
