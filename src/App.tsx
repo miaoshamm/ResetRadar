@@ -316,7 +316,7 @@ export default function ResetRadar() {
     } catch { /* 存储不可用时静默跳过 */ }
   }, [showToast]);
 
-  // 检测数据刷新：每 60 秒拉一次 data/status.json，updatedAt 变了就提示用户刷新
+  // 检测数据刷新：每 10 秒拉一次 data/status.json，updatedAt 变了就提示用户刷新
   useEffect(() => {
     let stopped = false;
     const checkForUpdate = async () => {
@@ -331,7 +331,7 @@ export default function ResetRadar() {
       } catch { /* 检测失败时静默跳过，下轮再试 */ }
     };
     checkForUpdate();
-    const timer = window.setInterval(checkForUpdate, 60_000);
+    const timer = window.setInterval(checkForUpdate, 10_000);
     const onVisible = () => { if (!document.hidden) checkForUpdate(); };
     document.addEventListener("visibilitychange", onVisible);
     return () => {
