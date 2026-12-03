@@ -410,13 +410,13 @@ export default function ResetRadar() {
       {toast && <div role="status" className="fixed bottom-20 left-1/2 z-50 -translate-x-1/2 sm:bottom-5 rounded-full bg-[#1d9bf0] px-4 py-2.5 text-xs font-semibold text-white shadow-xl">{toast}</div>}
 
       {newUpdatedAt && newUpdatedAt !== dismissedFor && (
-        <div role="alert" className="fixed inset-x-0 bottom-16 z-50 mx-auto flex w-[calc(100%-2rem)] max-w-md items-center gap-3 rounded-2xl border border-[var(--line)] bg-[var(--surface)] px-4 py-3 shadow-xl sm:bottom-6">
+        <div role="alert" className="fixed inset-x-0 top-3 z-50 mx-auto flex w-[calc(100%-2rem)] max-w-lg items-center gap-3 rounded-2xl border border-[var(--line)] bg-[var(--surface)] px-5 py-4 shadow-2xl sm:top-4">
           <div className="min-w-0 flex-1">
-            <div className="text-sm font-bold">检测到新数据</div>
-            <div className="mt-0.5 truncate text-xs text-[var(--muted)]">数据已更新，点击刷新查看最新动态</div>
+            <div className="text-base font-extrabold">检测到新数据</div>
+            <div className="mt-0.5 truncate text-sm text-[var(--muted)]">数据已更新，点击刷新查看最新动态</div>
           </div>
-          <button onClick={refreshNow} className="shrink-0 rounded-full bg-blue-500 px-3.5 py-2 text-xs font-bold text-white transition hover:bg-blue-600">立即刷新</button>
-          <button onClick={() => setDismissedFor(newUpdatedAt)} aria-label="稍后提醒" className="shrink-0 rounded-full p-2 text-[var(--muted)] transition hover:bg-[var(--hover)]"><X size={16} /></button>
+          <button onClick={refreshNow} className="shrink-0 rounded-full bg-blue-500 px-4 py-2.5 text-sm font-bold text-white transition hover:bg-blue-600">立即刷新</button>
+          <button onClick={() => setDismissedFor(newUpdatedAt)} aria-label="稍后提醒" className="shrink-0 rounded-full p-2 text-[var(--muted)] transition hover:bg-[var(--hover)]"><X size={18} /></button>
         </div>
       )}
 
