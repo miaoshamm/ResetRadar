@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "prebuild": "mkdir -p public/data && cp src/data/status.json public/data/status.json",
     "build": "tsc -b && vite build",
     "preview": "vite preview"
   },

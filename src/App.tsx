@@ -303,6 +303,48 @@ function SidebarLink({ active, icon: Icon, label, count, onClick }: {
 export default function ResetRadar() {
   const { mode, setMode, isDark } = useTheme();
   const { message: toast, show: showToast } = useToast();
+  const [newUpdatedAt, setNewUpdatedAt] = useState("");
+  const [dismissedFor, setDismissedFor] = useState("");
+
+  // 刷新后提示：经提示条点“立即刷新”会先写 sessionStorage，加载后弹一次确认
+  useEffect(() => {
+    try {
+      if (sessionStorage.getItem("resetradar-just-refreshed") === "1") {
+        sessionStorage.removeItem("resetradar-just-refreshed");
+        showToast(`已更新到最新数据（更新于 ${formatBeijingTime(STATUS.updatedAt).slice(11, 16)}）`);
+      }
+    } catch { /* 存储不可用时静默跳过 */ }
+  }, [showToast]);
+
+  // 检测数据刷新：每 60 秒拉一次 data/status.json，updatedAt 变了就提示用户刷新
+  useEffect(() => {
+    let stopped = false;
+    const checkForUpdate = async () => {
+      if (document.hidden) return;
+      try {
+        const res = await fetch(`${import.meta.env.BASE_URL}data/status.json?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) return;
+        const data = (await res.json()) as { updatedAt?: string };
+        if (!stopped && data.updatedAt && data.updatedAt !== STATUS.updatedAt) {
+          setNewUpdatedAt(data.updatedAt);
+        }
+      } catch { /* 检测失败时静默跳过，下轮再试 */ }
+    };
+    checkForUpdate();
+    const timer = window.setInterval(checkForUpdate, 60_000);
+    const onVisible = () => { if (!document.hidden) checkForUpdate(); };
+    document.addEventListener("visibilitychange", onVisible);
+    return () => {
+      stopped = true;
+      window.clearInterval(timer);
+      document.removeEventListener("visibilitychange", onVisible);
+    };
+  }, []);
+
+  const refreshNow = useCallback(() => {
+    try { sessionStorage.setItem("resetradar-just-refreshed", "1"); } catch { /* 存储不可用时静默跳过 */ }
+    window.location.reload();
+  }, []);
   const [posts, setPosts] = useState<Post[]>(INITIAL_POSTS);
   const [activeNav, setActiveNav] = useState<NavKey>("feed");
   const [selectedHandle, setSelectedHandle] = useState("");
@@ -366,6 +408,17 @@ export default function ResetRadar() {
       `}</style>
 
       {toast && <div role="status" className="fixed bottom-20 left-1/2 z-50 -translate-x-1/2 sm:bottom-5 rounded-full bg-[#1d9bf0] px-4 py-2.5 text-xs font-semibold text-white shadow-xl">{toast}</div>}
+
+      {newUpdatedAt && newUpdatedAt !== dismissedFor && (
+        <div role="alert" className="fixed inset-x-0 bottom-16 z-50 mx-auto flex w-[calc(100%-2rem)] max-w-md items-center gap-3 rounded-2xl border border-[var(--line)] bg-[var(--surface)] px-4 py-3 shadow-xl sm:bottom-6">
+          <div className="min-w-0 flex-1">
+            <div className="text-sm font-bold">检测到新数据</div>
+            <div className="mt-0.5 truncate text-xs text-[var(--muted)]">数据已更新，点击刷新查看最新动态</div>
+          </div>
+          <button onClick={refreshNow} className="shrink-0 rounded-full bg-blue-500 px-3.5 py-2 text-xs font-bold text-white transition hover:bg-blue-600">立即刷新</button>
+          <button onClick={() => setDismissedFor(newUpdatedAt)} aria-label="稍后提醒" className="shrink-0 rounded-full p-2 text-[var(--muted)] transition hover:bg-[var(--hover)]"><X size={16} /></button>
+        </div>
+      )}
 
       <div className="mx-auto flex max-w-[1320px] justify-center">
         {/* Left navigation */}
