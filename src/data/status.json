@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-12-04T23:27:56+08:00",
+ "updatedAt": "2026-12-04T23:50:03+08:00",
  "providers": {
   "openai": {
    "probability24h": 15,
-   "probabilityReason": "Tibo 12月3日 15:47 确认第二次 Codex 全局重置已落地，暂无新的重置承诺；本轮 Grok 余额耗尽（402），FinchView 核查 OpenAI 组 6 个账号中的 5 个（Tibo、OpenAIDevs、OpenAI、sama、romainhuet 均无新动态，内容为 Dots、黑客松与插件迁移），@gdb 未查到，短期内再重置概率保持低位。",
+   "probabilityReason": "Tibo 12月3日 15:47 确认第二次 Codex 全局重置已落地，暂无新的重置承诺；本轮 FinchView 核查 OpenAI 组 5 个账号（Tibo、OpenAIDevs、OpenAI、sama、romainhuet），最新动态为 Dots 上线 Plus/欧盟、黑客松奖金与插件迁移，均无重置信号；@gdb 因 FinchView 429 后触发机器人墙未核查，短期内再重置概率保持低位。",
    "summary": "Tibo 承诺的第二次 Codex 全局重置已于 15:47 落地，暂无新的重置承诺。",
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地"
   },
   "google": {
    "probability24h": 15,
-   "probabilityReason": "12月1日已全量重置 Antigravity Gemini 额度，短期再重置可能性低；本轮 FinchView 核查 Google 组 8 个账号中的 3 个（Varun、DeepMind、GeminiApp），DeepMind 12月1日 CellGemma 发布帖因早于本站 100 条窗口下限未入库，无重置信号；@GoogleAI、@GoogleAIStudio、@OfficialLoganK、@demishassabis、@sundarpichai 因限流未查到。",
+   "probabilityReason": "12月1日已全量重置 Antigravity Gemini 额度，短期再重置可能性低；本轮 FinchView 核查 Google 组仅 Varun 一人，最新为 12月3日 Antigravity 设置搜索功能上线，无重置信号；GoogleDeepMind、GeminiApp、GoogleAI、GoogleAIStudio、OfficialLoganK、demishassabis、sundarpichai 共 7 个账号因 FinchView 429 后触发机器人墙未核查（冷却至 12月5日 02:54）。",
    "summary": "Google 12月1日为全部 Antigravity 用户重置 Gemini 额度，同时宣布 Gemini 3.8 Flash 与 Argon 下线。",
    "lastResetAt": "2026-12-01T14:19:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置"
   },
   "anthropic": {
    "probability24h": 10,
-   "probabilityReason": "最近一次重置是 11月9日的 Fable 订阅时长重置；11 月 10 日全量重置有效期至 12 月 10 日（已确认），暂无新重置暗示；本轮 FinchView 核查 Anthropic 组 7 个账号中的 4 个（ClaudeDevs、claudeai、AnthropicAI、lydiahallie 均无新帖），@bcherny、@DarioAmodei 因限流未查到；@alexalbert__ 页两条限额相关内容经核实均为 10 月 30 日旧闻（Max 更名 Ultra、Fable 重置发放），非新动态。",
+   "probabilityReason": "最近一次重置是 11月9日的 Fable 订阅时长重置；11 月 10 日全量重置有效期至 12 月 10 日（已确认），暂无新重置暗示；本轮 FinchView 核查 Anthropic 组 2 个账号（ClaudeDevs、claudeai），最新为日本黑客松获奖、Terraform provider 公测与 Claude 上线 Apple Watch，均无重置信号；lydiahallie、AnthropicAI、bcherny、DarioAmodei、alexalbert__ 共 5 个账号因 FinchView 429 后触发机器人墙未核查（冷却至 12月5日 02:54）。",
    "summary": "Anthropic 提醒 11 月 10 日发放的全量重置有效期至 12 月 10 日，暂无新重置动静。",
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置"
