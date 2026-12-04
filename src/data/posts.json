@@ -566,6 +566,26 @@
   "sourceNote": ""
  },
  {
+  "id": "claudedevs-built-with-claude-japan-20261203",
+  "provider": "anthropic",
+  "providerLabel": "Claude",
+  "category": "person",
+  "author": "ClaudeDevs",
+  "handle": "@ClaudeDevs",
+  "role": "Claude 官方开发者账号",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/2044472418815893504/xf14RxM8_200x200.png",
+  "publishedAt": "2026-12-03T12:00:00+08:00",
+  "summary": "ClaudeDevs 公布 Built with Claude Japan 2026 黑客松获奖名单，225 个参赛项目涵盖物流、游戏无障碍、珠宝工艺等方向。",
+  "originalText": "Meet the winners of Built with Claude Japan 2026! Builders submitted 225 projects, from tools for small trucking companies to accessible gaming.",
+  "likes": 236,
+  "reposts": 17,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": ""
+ },
+ {
   "id": "openai-pqc-joint-statement-20261203",
   "provider": "openai",
   "providerLabel": "ChatGPT / Codex",
@@ -2143,27 +2163,5 @@
   "originalText": "sources: global reset timing … how resets work (no stacking, banked resets kept)",
   "sourceUrl": "https://x.com/CodexUpdate/status/2127804637390770182",
   "sourceNote": "传闻待核验：第三方账号转发 Tibo 的全局重置预告，并附重置规则说明链接。"
- },
- {
-  "bookmarked": false,
-  "liked": false,
-  "reposted": false,
-  "likes": 0,
-  "reposts": 0,
-  "avatarUrl": "",
-  "category": "person",
-  "providerLabel": "ChatGPT / Codex",
-  "sourceVerified": false,
-  "timeVerified": true,
-  "id": "jjt169-tibo-varun-reset-20261201",
-  "provider": "openai",
-  "author": "Joe Tay",
-  "handle": "@jJT169",
-  "role": "普通用户",
-  "publishedAt": "2026-12-01T22:16:00+08:00",
-  "summary": "第三方用户并列记录 Tibo 与 Varun 的重置公告：Codex 全局重置约在 PST 下午 4 点，Antigravity 的 Gemini 额度正在为全部用户重置。",
-  "originalText": "Tibo: Codex global reset tomorrow around 4pm PST, 8am SGT on 2 Dec. Varun: Gemini quota on Antigravity is resetting now for all users, and some models are leaving.",
-  "sourceUrl": "https://x.com/jJT169/status/2127768857603666371",
-  "sourceNote": "传闻待核验：第三方用户并列记录 Tibo 与 Varun 的重置公告。"
  }
 ]
