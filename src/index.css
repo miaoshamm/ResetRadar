@@ -14,3 +14,8 @@
 html, body, #root { min-height: 100%; }
 
 body { margin: 0; }
+
+/* 衬线展示字体：仅用于大标题与概率大数字，正文保持无衬线 */
+.font-display {
+  font-family: "Noto Serif SC", "Songti SC", "STSong", "SimSun", Georgia, serif;
+}
