@@ -84,6 +84,27 @@
   "sourceUrl": null
  },
  {
+  "id": "demishassabis-infinity-machine-book-20261204",
+  "provider": "google",
+  "providerLabel": "Google",
+  "category": "person",
+  "author": "Demis Hassabis",
+  "handle": "@demishassabis",
+  "role": "Google DeepMind CEO",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_200x200.jpg",
+  "publishedAt": "2026-12-04T12:00:00+08:00",
+  "summary": "Demis 祝贺《The Infinity Machine》作者 Sebastian Mallaby 获得《金融时报》年度商业图书奖，感谢对方讲述 DeepMind 与现代 AI 崛起的故事。",
+  "originalText": "Huge congrats @scmallaby on winning @FT's Business Book of the Year for 'The Infinity Machine'!! I really enjoyed all the hours we spent in deep conversation for the book - thank you for telling the @GoogleDeepMind story and the rise of modern AI with such verve, care and rigour!",
+  "likes": 619,
+  "reposts": 62,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": null
+ },
+ {
   "id": "thsottiaux-reset-done-dot-20261203",
   "provider": "openai",
   "providerLabel": "Codex",
@@ -2136,27 +2157,5 @@
   "sourceVerified": true,
   "sourceNote": "",
   "sourceUrl": "https://x.com/sundarpichai/status/2127810568619012413"
- },
- {
-  "id": "googledeepmind-cellgemma-20261202",
-  "provider": "google",
-  "providerLabel": "Google",
-  "category": "person",
-  "author": "Google DeepMind",
-  "handle": "@GoogleDeepMind",
-  "role": "Google DeepMind 官方账号",
-  "avatarUrl": "https://pbs.twimg.com/profile_images/1695024885070737408/-M-HSH5P_200x200.jpg",
-  "publishedAt": "2026-12-02T01:01:57+08:00",
-  "timeVerified": true,
-  "summary": "DeepMind 发布开源模型 CellGemma，可预测人体细胞对药物的反应，帮助科学家在进实验室前虚拟筛选数千种疗法。",
-  "originalText": "We're releasing CellGemma, a new open model that predicts how human cells react to medicines. Built on Gemma 4, it helps scientists screen thousands of treatments virtually before heading into the wet lab.",
-  "likes": 3388,
-  "reposts": 384,
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "sourceVerified": true,
-  "sourceNote": "",
-  "sourceUrl": "https://x.com/GoogleDeepMind/status/2127810443485851867"
  }
 ]
