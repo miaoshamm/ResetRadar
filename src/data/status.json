@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-12-05T06:20:39+08:00",
+ "updatedAt": "2026-12-05T06:48:00+08:00",
  "providers": {
   "openai": {
    "probability24h": 15,
-   "probabilityReason": "Tibo 12月3日 15:47 确认第二次 Codex 全局重置已落地，暂无新的重置承诺；本轮 Grok 未登录走 FinchView 兜底；已核查 thsottiaux、_mohansolo、OpenAI、OpenAIDevs、ClaudeDevs、GoogleDeepMind、claudeai，均无新的重置信号；其余 13 个账号（GeminiApp、GoogleAI、GoogleAIStudio、AnthropicAI、bcherny、alexalbert__、sama、gdb、romainhuet、demishassabis、sundarpichai、OfficialLoganK、lydiahallie）因 FinchView 机器人墙冷却至 10:33 未核查。",
+   "probabilityReason": "Tibo 12月3日 15:47 确认第二次 Codex 全局重置已落地，暂无新的重置承诺；本轮 Grok 未登录走 FinchView 兜底；已核查 thsottiaux、_mohansolo、OpenAI、OpenAIDevs、ClaudeDevs、GoogleDeepMind、claudeai，均无新的重置信号，新增 2 条 ClaudeDevs 桌面应用改进帖子；其余 13 个账号（GeminiApp、GoogleAI、GoogleAIStudio、AnthropicAI、bcherny、alexalbert__、sama、gdb、romainhuet、demishassabis、sundarpichai、OfficialLoganK、lydiahallie）因 FinchView 机器人墙冷却至 10:33 未核查。",
    "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地，暂无新的重置承诺。",
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地"
   },
   "google": {
    "probability24h": 15,
-   "probabilityReason": "12月1日已全量重置 Antigravity Gemini 额度，短期再重置可能性低；本轮 Grok 未登录走 FinchView 兜底；已核查 thsottiaux、_mohansolo、OpenAI、OpenAIDevs、ClaudeDevs、GoogleDeepMind、claudeai，均无新的重置信号；其余 13 个账号（GeminiApp、GoogleAI、GoogleAIStudio、AnthropicAI、bcherny、alexalbert__、sama、gdb、romainhuet、demishassabis、sundarpichai、OfficialLoganK、lydiahallie）因 FinchView 机器人墙冷却至 10:33 未核查。",
+   "probabilityReason": "12月1日已全量重置 Antigravity Gemini 额度，短期再重置可能性低；本轮 Grok 未登录走 FinchView 兜底；已核查 thsottiaux、_mohansolo、OpenAI、OpenAIDevs、ClaudeDevs、GoogleDeepMind、claudeai，均无新的重置信号，新增 2 条 ClaudeDevs 桌面应用改进帖子；其余 13 个账号（GeminiApp、GoogleAI、GoogleAIStudio、AnthropicAI、bcherny、alexalbert__、sama、gdb、romainhuet、demishassabis、sundarpichai、OfficialLoganK、lydiahallie）因 FinchView 机器人墙冷却至 10:33 未核查。",
    "summary": "Google 12月1日为全部 Antigravity 用户重置 Gemini 额度，同时宣布 Gemini 3.8 Flash 与 Argon 下线；本周新增 CellGemma 开源模型。",
    "lastResetAt": "2026-12-01T14:19:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置"
   },
   "anthropic": {
    "probability24h": 10,
-   "probabilityReason": "最近一次重置是 11月9日的 Fable 订阅时长重置；11 月 10 日全量重置有效期至 12 月 10 日（已确认），暂无新重置暗示；本轮 Grok 未登录走 FinchView 兜底；已核查 thsottiaux、_mohansolo、OpenAI、OpenAIDevs、ClaudeDevs、GoogleDeepMind、claudeai，均无新的重置信号；其余 13 个账号（GeminiApp、GoogleAI、GoogleAIStudio、AnthropicAI、bcherny、alexalbert__、sama、gdb、romainhuet、demishassabis、sundarpichai、OfficialLoganK、lydiahallie）因 FinchView 机器人墙冷却至 10:33 未核查。",
+   "probabilityReason": "最近一次重置是 11月9日的 Fable 订阅时长重置；11 月 10 日全量重置有效期至 12 月 10 日（已确认），暂无新重置暗示；本轮 Grok 未登录走 FinchView 兜底；已核查 thsottiaux、_mohansolo、OpenAI、OpenAIDevs、ClaudeDevs、GoogleDeepMind、claudeai，均无新的重置信号，新增 2 条 ClaudeDevs 桌面应用改进帖子；其余 13 个账号（GeminiApp、GoogleAI、GoogleAIStudio、AnthropicAI、bcherny、alexalbert__、sama、gdb、romainhuet、demishassabis、sundarpichai、OfficialLoganK、lydiahallie）因 FinchView 机器人墙冷却至 10:33 未核查。",
    "summary": "Anthropic 提醒 11 月 10 日发放的全量重置有效期至 12 月 10 日，暂无新重置动静。",
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置"
