@@ -1,5 +1,26 @@
 [
  {
+  "id": "officiallogank-gemini-4-sf-celebration-20261204",
+  "provider": "google",
+  "providerLabel": "Google",
+  "category": "person",
+  "author": "Logan Kilpatrick",
+  "handle": "@OfficialLoganK",
+  "role": "Gemini 产品负责人",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/1943787288955084800/QOl7OJMc_200x200.jpg",
+  "publishedAt": "2026-12-04T12:00:00+08:00",
+  "summary": "Logan 邀请大家 12 月 10 日到旧金山参加 Gemini 4 系列庆祝活动，可与团队见面并体验演示。",
+  "originalText": "Join us in SF on December 10th for a celebration of Gemini 4 [Argon, Carbon, Hydrogen, Neon], come meet folks from the team, get swag, and enjoy a night filled with some of our coolest IRL demos. See you there : )",
+  "likes": 1100,
+  "reposts": 38,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": null
+ },
+ {
   "id": "thsottiaux-reset-done-dot-20261203",
   "provider": "openai",
   "providerLabel": "Codex",
@@ -2141,27 +2162,5 @@
   "sourceVerified": true,
   "sourceNote": "",
   "sourceUrl": "https://x.com/gdb/status/2127807105923215416"
- },
- {
-  "bookmarked": false,
-  "liked": false,
-  "reposted": false,
-  "likes": 0,
-  "reposts": 0,
-  "avatarUrl": "",
-  "category": "person",
-  "providerLabel": "ChatGPT / Codex",
-  "sourceVerified": false,
-  "timeVerified": true,
-  "id": "codexupdate-reset-rules-link-20261202",
-  "provider": "openai",
-  "author": "CodexUpdate",
-  "handle": "@CodexUpdate",
-  "role": "第三方额度追踪",
-  "publishedAt": "2026-12-02T00:38:00+08:00",
-  "summary": "第三方账号转发 Tibo 的全局重置预告，并附重置规则说明（全局重置不消耗 banked reset、不可叠加）。",
-  "originalText": "sources: global reset timing … how resets work (no stacking, banked resets kept)",
-  "sourceUrl": "https://x.com/CodexUpdate/status/2127804637390770182",
-  "sourceNote": "传闻待核验：第三方账号转发 Tibo 的全局重置预告，并附重置规则说明链接。"
  }
 ]
