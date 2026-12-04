@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-12-05T00:52:00+08:00",
+ "updatedAt": "2026-12-05T01:30:00+08:00",
  "providers": {
   "openai": {
    "probability24h": 15,
-   "probabilityReason": "Tibo 12月3日 15:47 确认第二次 Codex 全局重置已落地，暂无新的重置承诺；本轮 FinchView 核查 OpenAI 组 6 个账号（Tibo、OpenAIDevs、OpenAI、sama、gdb、romainhuet），最新动态为 Dots 上线 Plus/欧盟与 CarPlay、黑客松奖金与插件迁移，均无重置信号；短期内再重置概率保持低位。",
-   "summary": "Tibo 承诺的第二次 Codex 全局重置已于 15:47 落地，暂无新的重置承诺。",
+   "probabilityReason": "Tibo 12月3日 15:47 确认第二次 Codex 全局重置已落地，暂无新的重置承诺；本轮 FinchView 核查 OpenAI 组 Tibo、OpenAIDevs、OpenAI、sama、gdb，新增 Dots 本地电脑技巧与 Astra 桌面摄像头两条转发，均无重置信号；Grok 余额耗尽（402）不可用；短期内再重置概率保持低位。",
+   "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地，暂无新的重置承诺。",
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地"
   },
   "google": {
    "probability24h": 15,
-   "probabilityReason": "12月1日已全量重置 Antigravity Gemini 额度，短期再重置可能性低；本轮 FinchView 仅核查 Google 组 Varun 一人，最新为 12月3日 Antigravity 设置搜索功能上线，无重置信号；GoogleDeepMind、GeminiApp、GoogleAI、GoogleAIStudio、OfficialLoganK、demishassabis、sundarpichai 共 7 个账号因 FinchView 429 未核查。",
-   "summary": "Google 12月1日为全部 Antigravity 用户重置 Gemini 额度，同时宣布 Gemini 3.8 Flash 与 Argon 下线。",
+   "probabilityReason": "12月1日已全量重置 Antigravity Gemini 额度，短期再重置可能性低；本轮 FinchView 核查 Google 组 Varun、GoogleDeepMind、GeminiApp、GoogleAI、GoogleAIStudio、OfficialLoganK、demishassabis、sundarpichai，新增 CellGemma 发布与本周回顾等动态，无重置信号。",
+   "summary": "Google 12月1日为全部 Antigravity 用户重置 Gemini 额度，同时宣布 Gemini 3.8 Flash 与 Argon 下线；本周新增 CellGemma 开源模型。",
    "lastResetAt": "2026-12-01T14:19:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置"
   },
   "anthropic": {
    "probability24h": 10,
-   "probabilityReason": "最近一次重置是 11月9日的 Fable 订阅时长重置；11 月 10 日全量重置有效期至 12 月 10 日（已确认），暂无新重置暗示；本轮 FinchView 核查 Anthropic 组 2 个账号（ClaudeDevs、claudeai），最新为日本黑客松获奖、Terraform provider 公测与 Claude 上线 Apple Watch，均无重置信号；lydiahallie、AnthropicAI、bcherny、DarioAmodei、alexalbert__ 共 5 个账号因 FinchView 429 未核查。",
+   "probabilityReason": "最近一次重置是 11月9日的 Fable 订阅时长重置；11 月 10 日全量重置有效期至 12 月 10 日（已确认），暂无新重置暗示；本轮 FinchView 核查 Anthropic 组 ClaudeDevs、claudeai、lydiahallie、AnthropicAI、bcherny、DarioAmodei、alexalbert__，新增 Lydia 的 400k auto-compact 默认上线动态，与用量管理有关但非重置；短期内再重置概率保持低位。",
    "summary": "Anthropic 提醒 11 月 10 日发放的全量重置有效期至 12 月 10 日，暂无新重置动静。",
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置"
