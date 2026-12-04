@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useMemo, useState } from "react";
+import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   Activity, AlertTriangle, Bookmark, CalendarDays, Check, CheckCircle2,
   ChevronLeft, ChevronRight, Copy, Heart, Menu, MessageSquareText, Monitor, Moon, Radio,
@@ -78,6 +78,13 @@ const PROVIDER_BORDER: Record<Provider, string> = {
   anthropic: "border-l-orange-500",
 };
 
+// 信号脉冲点用的厂商色（十六进制，供行内样式使用）
+const PROVIDER_DOT: Record<Provider, string> = {
+  openai: "#10b981",
+  google: "#3b82f6",
+  anthropic: "#f97316",
+};
+
 const PROVIDER_ICON_PATHS: Record<Provider, string> = {
   openai: "M9.205 8.658v-2.26c0-.19.072-.333.238-.428l4.543-2.616c.619-.357 1.356-.523 2.117-.523 2.854 0 4.662 2.212 4.662 4.566 0 .167 0 .357-.024.547l-4.71-2.759a.797.797 0 00-.856 0l-5.97 3.473zm10.609 8.8V12.06c0-.333-.143-.57-.429-.737l-5.97-3.473 1.95-1.118a.433.433 0 01.476 0l4.543 2.617c1.309.76 2.189 2.378 2.189 3.948 0 1.808-1.07 3.473-2.76 4.163zM7.802 12.703l-1.95-1.142c-.167-.095-.239-.238-.239-.428V5.899c0-2.545 1.95-4.472 4.591-4.472 1 0 1.927.333 2.712.928L8.23 5.067c-.285.166-.428.404-.428.737v6.898zM12 15.128l-2.795-1.57v-3.33L12 8.658l2.795 1.57v3.33L12 15.128zm1.796 7.23c-1 0-1.927-.332-2.712-.927l4.686-2.712c.285-.166.428-.404.428-.737v-6.898l1.974 1.142c.167.095.238.238.238.428v5.233c0 2.545-1.974 4.472-4.614 4.472zm-5.637-5.303l-4.544-2.617c-1.308-.761-2.188-2.378-2.188-3.948A4.482 4.482 0 014.21 6.327v5.423c0 .333.143.571.428.738l5.947 3.449-1.95 1.118a.432.432 0 01-.476 0zm-.262 3.9c-2.688 0-4.662-2.021-4.662-4.519 0-.19.024-.38.047-.57l4.686 2.71c.286.167.571.167.856 0l5.97-3.448v2.26c0 .19-.07.333-.237.428l-4.543 2.616c-.619.357-1.356.523-2.117.523zm5.899 2.83a5.947 5.947 0 005.827-4.756C22.287 18.339 24 15.84 24 13.296c0-1.665-.713-3.282-1.998-4.448.119-.5.19-.999.19-1.498 0-3.401-2.759-5.947-5.946-5.947-.642 0-1.26.095-1.88.31A5.962 5.962 0 0010.205 0a5.947 5.947 0 00-5.827 4.757C1.713 5.447 0 7.945 0 10.49c0 1.666.713 3.283 1.998 4.448-.119.5-.19 1-.19 1.499 0 3.401 2.759 5.946 5.946 5.946.642 0 1.26-.095 1.88-.309a5.96 5.96 0 004.162 1.713z",
   google: "M20.616 10.835a14.147 14.147 0 01-4.45-3.001 14.111 14.111 0 01-3.678-6.452.503.503 0 00-.975 0 14.134 14.134 0 01-3.679 6.452 14.155 14.155 0 01-4.45 3.001c-.65.28-1.318.505-2.002.678a.502.502 0 000 .975c.684.172 1.35.397 2.002.677a14.147 14.147 0 014.45 3.001 14.112 14.112 0 013.679 6.453.502.502 0 00.975 0c.172-.685.397-1.351.677-2.003a14.145 14.145 0 013.001-4.45 14.113 14.113 0 016.453-3.678.503.503 0 000-.975 13.245 13.245 0 01-2.003-.678z",
@@ -143,6 +150,118 @@ function useCountUp(target: number, duration = 600) {
     return () => cancelAnimationFrame(raf);
   }, [target, duration]);
   return value;
+}
+
+/** 滚动显现：进入视口时淡入上浮一次；减弱动效偏好下直接显示 */
+function Reveal({ children, className = "" }: { children: React.ReactNode; className?: string }) {
+  const ref = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    if (typeof IntersectionObserver === "undefined" || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      el.classList.add("is-visible");
+      return;
+    }
+    const io = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) { entry.target.classList.add("is-visible"); io.disconnect(); }
+      }
+    }, { threshold: 0.1 });
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
+  return <div ref={ref} className={`reveal ${className}`}>{children}</div>;
+}
+
+/** 章节编号眉题：Waft 式 12px 全大写拉丁字母 + 宽字母间距 + 细横线 */
+function SectionEyebrow({ no, label }: { no: string; label: string }) {
+  return (
+    <div className="mb-1.5 flex items-center gap-2 text-[11px] font-bold tracking-[0.22em] text-[var(--muted)]">
+      <span className="font-mono">{no}</span>
+      <span aria-hidden className="h-px w-6 bg-[var(--muted)] opacity-50" />
+      <span>{label}</span>
+    </div>
+  );
+}
+
+/** 「一次重置是怎么发生的」三步演示：真实事件 2026-12-02 / 12-03 Codex 第二次重置 */
+const RESET_JOURNEY_STEPS = [
+  {
+    key: "announced",
+    label: "宣布",
+    time: "12月2日 12:44",
+    title: "Tibo 承诺：明天 EOD 前再重置一次",
+    body: "第一次 Codex 全局重置落地后，Tibo 发帖确认全部完成，并承诺 12月3日下班前再重置一次，不再给具体时间。",
+    prob: "概率 → 85%",
+  },
+  {
+    key: "effective",
+    label: "生效",
+    time: "12月3日 15:47",
+    title: "Tibo：dot 已确认重置完成",
+    body: "“My dot just confirmed that the reset is done.”第二次重置正式落地。",
+    prob: "概率 85% · 待复核",
+  },
+  {
+    key: "credited",
+    label: "到账",
+    time: "12月3日 16:21",
+    title: "额度恢复，提醒邮件发出",
+    body: "概率从 85% 回落到 15%，「已重置」提醒邮件发给 2 位订阅者。",
+    prob: "概率 85% → 15%",
+  },
+];
+
+function ResetJourney() {
+  const [step, setStep] = useState(0);
+  const [autoPlayed, setAutoPlayed] = useState(false);
+  const rootRef = useRef<HTMLDivElement>(null);
+  const userPicked = useRef(false);
+  // 滚动进入视口时自动播放一次；用户点过步骤后不再自动切换；减弱动效偏好下不自动播放
+  useEffect(() => {
+    const el = rootRef.current;
+    if (!el || autoPlayed) return;
+    if (typeof IntersectionObserver === "undefined" || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const timers: number[] = [];
+    const io = new IntersectionObserver((entries) => {
+      if (!entries.some((e) => e.isIntersecting)) return;
+      io.disconnect();
+      setAutoPlayed(true);
+      if (userPicked.current) return;
+      timers.push(window.setTimeout(() => { if (!userPicked.current) setStep(1); }, 900));
+      timers.push(window.setTimeout(() => { if (!userPicked.current) setStep(2); }, 1800));
+    }, { threshold: 0.3 });
+    io.observe(el);
+    return () => { io.disconnect(); timers.forEach((t) => window.clearTimeout(t)); };
+  }, [autoPlayed]);
+  const current = RESET_JOURNEY_STEPS[step];
+  return (
+    <div ref={rootRef} className="rounded-2xl border border-[var(--line)] p-4">
+      <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
+        <h3 className="font-display text-sm font-extrabold">一次重置是怎么发生的</h3>
+        <span className="text-[10px] text-[var(--muted)]">真实记录 · 2026-12-02 / 12-03 Codex</span>
+      </div>
+      <div className="mt-4 flex items-center">
+        {RESET_JOURNEY_STEPS.map((s, i) => (
+          <React.Fragment key={s.key}>
+            <button onClick={() => { userPicked.current = true; setStep(i); }} aria-current={i === step} className="flex shrink-0 flex-col items-center gap-1.5">
+              <span className={`grid h-7 w-7 place-items-center rounded-full border text-[11px] font-black ${i < step ? "border-emerald-500 bg-emerald-500 text-white" : i === step ? "border-blue-500 bg-blue-500 text-white" : "border-[var(--line)] text-[var(--muted)]"}`}>{i < step ? "✓" : i + 1}</span>
+              <span className={`text-[11px] font-bold ${i === step ? "text-[var(--text)]" : "text-[var(--muted)]"}`}>{s.label}</span>
+            </button>
+            {i < RESET_JOURNEY_STEPS.length - 1 && <span aria-hidden className={`mx-2 mb-5 h-px flex-1 ${i < step ? "bg-emerald-500" : "bg-[var(--line)]"}`} />}
+          </React.Fragment>
+        ))}
+      </div>
+      <div className="mt-3 rounded-xl bg-[var(--surface-2)] p-3">
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="font-mono text-[11px] text-[var(--muted)]">{current.time}</span>
+          <span className="rounded-full bg-blue-500/10 px-2 py-0.5 text-[10px] font-bold text-blue-500">{current.prob}</span>
+        </div>
+        <p className="mt-2 text-xs font-bold leading-5">{current.title}</p>
+        <p className="mt-1 text-xs leading-6 text-[var(--muted)]">{current.body}</p>
+      </div>
+    </div>
+  );
 }
 
 function useTheme() {
@@ -445,7 +564,16 @@ export default function ResetRadar() {
         :root[data-theme="dark"][data-tone="alert"] .hero-glow{background:linear-gradient(180deg,rgba(245,158,11,.20),transparent 70%)}
         .tone-pulse{animation:tone-breathe 2.4s ease-in-out infinite}
         @keyframes tone-breathe{0%,100%{opacity:.35}50%{opacity:1}}
-        @media (prefers-reduced-motion: reduce){.tone-pulse{animation:none}}
+        .reveal{opacity:0;transform:translateY(12px);transition:opacity .5s ease-out,transform .5s ease-out}
+        .reveal.is-visible{opacity:1;transform:none}
+        .radar-parallax{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+        .radar-sweep{position:absolute;right:-70px;top:-150px;width:340px;height:340px;border-radius:50%;background:conic-gradient(from 0deg,rgba(29,155,240,.08),transparent 100deg);-webkit-mask:radial-gradient(circle,#000 0%,transparent 68%);mask:radial-gradient(circle,#000 0%,transparent 68%);animation:radar-spin 60s linear infinite}
+        @keyframes radar-spin{to{transform:rotate(360deg)}}
+        .signal-dot{position:absolute;top:12px;right:12px;width:8px;height:8px;border-radius:9999px}
+        .signal-dot::after{content:"";position:absolute;inset:0;border-radius:9999px;background:inherit;animation:signal-ping 2.4s ease-out infinite}
+        @keyframes signal-ping{0%{transform:scale(1);opacity:.7}70%,100%{transform:scale(2.6);opacity:0}}
+        .postmark{width:76px;height:76px;border-radius:9999px;border:2px solid #1d9bf0;color:#1d9bf0;display:grid;place-items:center;transform:rotate(-8deg);box-shadow:inset 0 0 0 3px var(--surface-2),inset 0 0 0 5px rgba(29,155,240,.4)}
+        @media (prefers-reduced-motion: reduce){.tone-pulse{animation:none}.reveal{opacity:1;transform:none;transition:none}.radar-sweep{animation:none}.signal-dot::after{animation:none}}
       `}</style>
 
       {toast && <div role="status" className="fixed bottom-20 left-1/2 z-50 -translate-x-1/2 sm:bottom-5 rounded-full bg-[#1d9bf0] px-4 py-2.5 text-xs font-semibold text-white shadow-xl">{toast}</div>}
@@ -510,7 +638,7 @@ export default function ResetRadar() {
 
           </header>
 
-          {activeNav === "feed" && <OverviewCards />}
+          {activeNav === "feed" && <OverviewCards flashKey={newUpdatedAt} />}
 
           {activeNav === "feed" && <div className="px-4 pt-4 lg:hidden"><SubscribeCard /></div>}
 
@@ -520,7 +648,10 @@ export default function ResetRadar() {
                 {selectedHandle && <button onClick={() => setSelectedHandle("")} className="mb-2.5 inline-flex items-center gap-1 rounded-full bg-blue-500/10 px-3 py-1.5 text-[11px] font-semibold text-blue-500">账号：{selectedHandle}<X size={14} /></button>}
                 <div className="relative"><Search size={16} className="absolute left-3 top-1/2 -translate-y-1/2 text-[var(--muted)]" /><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="搜索帖子、人物、模型或关键词" className="w-full rounded-full bg-[var(--surface-2)] py-2.5 pl-9 pr-9 text-xs outline-none ring-0 placeholder:text-[var(--muted)] focus:ring-1 focus:ring-blue-500" />{query && <button onClick={() => setQuery("")} className="absolute right-3 top-1/2 -translate-y-1/2 text-[var(--muted)]"><X size={16} /></button>}</div>
               </div>
-              <div className="flex items-center justify-between px-4 py-3"><h2 className="font-display text-sm font-extrabold">{activeNav === "bookmarks" ? "已收藏情报" : "最新动态"}</h2></div>
+              <Reveal className="px-4 py-3">
+                <SectionEyebrow no={activeNav === "bookmarks" ? "05" : "01"} label={activeNav === "bookmarks" ? "SAVED" : "LIVE FEED"} />
+                <h2 className="font-display text-sm font-extrabold">{activeNav === "bookmarks" ? "已收藏情报" : "最新动态"}</h2>
+              </Reveal>
               {visiblePosts.length ? visiblePosts.map((post) => <PostCard key={post.id} post={post} onAction={toggleAction} onSelectAuthor={(handle) => { setSelectedHandle(handle); setActiveNav("feed"); }} onToast={showToast} />) : <EmptyState title="暂无最新帖子 / 重置事件" description="没有符合的内容，试试清除搜索词。" onClear={() => { setQuery(""); setSelectedHandle(""); }} />}
             </>
           ) : null}
@@ -576,7 +707,13 @@ function SubscribeCard() {
       <div className="mb-2 flex items-center gap-2"><Mail size={15} className="text-blue-500" /><h3 className="text-sm font-extrabold">重置邮件提醒</h3></div>
       <p className="text-xs leading-5 text-[var(--muted)]">任一家 24h 重置概率达到 75% 时，第一时间发邮件提醒你，提前安排额度，别让订阅费白白作废。</p>
       {state === "done" ? (
-        <p className="mt-3 rounded-lg bg-emerald-500/10 px-3 py-2 text-xs font-semibold text-emerald-500">{already ? "这个邮箱已经订阅过了" : "还差一步：确认邮件已经发到你的邮箱，点里面的确认链接才算订阅成功（链接 24 小时有效）"}</p>
+        <div className="mt-3 rounded-2xl border border-[var(--line)] bg-[var(--surface)] p-4 text-center">
+          <div className="postmark mx-auto">
+            <span className="text-center leading-none"><span className="block text-xl font-black">✓</span><span className="mt-1 block text-[7px] font-bold tracking-[0.18em]">RADAR</span></span>
+          </div>
+          <p className="font-display mt-3 text-sm font-extrabold">已接住，概率到 75% 就写信给你。</p>
+          <p className="mt-1.5 text-[11px] leading-5 text-[var(--muted)]">{already ? "这个邮箱已经订阅过了" : "还差一步：确认邮件已经发到你的邮箱，点里面的确认链接才算订阅成功（链接 24 小时有效）"}</p>
+        </div>
       ) : (
         <>
           <div className="mt-3 flex gap-2">
@@ -591,12 +728,29 @@ function SubscribeCard() {
   );
 }
 
-function OverviewCards() {
+function OverviewCards({ flashKey }: { flashKey: string }) {
   const nextUpdate = formatBeijingTime(new Date(new Date(STATUS.updatedAt).getTime() + 1 * 3600 * 1000).toISOString());
   const maxProb = Math.max(STATUS.providers.google.probability24h, STATUS.providers.openai.probability24h, STATUS.providers.anthropic.probability24h);
   const headline = maxProb >= 75 ? "快重置了，先把额度蹬完。" : maxProb >= 50 ? "有人快重置了，盯紧一点。" : "额度还稳，慢慢用。";
+  // 雷达扫描层视差：随滚动微移 ≤24px，rAF 节流；减弱动效偏好下静止
+  const parallaxRef = useRef<HTMLSpanElement>(null);
+  useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    let raf = 0;
+    const onScroll = () => {
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(() => {
+        const el = parallaxRef.current;
+        if (!el) return;
+        el.style.transform = `translateY(${Math.min(24, Math.max(0, window.scrollY * 0.1))}px)`;
+      });
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => { window.removeEventListener("scroll", onScroll); cancelAnimationFrame(raf); };
+  }, []);
   return (
     <section className="hero-glow relative border-b border-[var(--line)] px-4 pb-3 pt-4">
+      <span ref={parallaxRef} aria-hidden className="radar-parallax"><span className="radar-sweep" /></span>
       {maxProb >= 75 && <span aria-hidden className="tone-pulse absolute inset-x-0 top-0 h-[2px] bg-amber-500" />}
       <h2 className="font-display text-[22px] font-black leading-snug tracking-tight sm:text-2xl">{headline}</h2>
       <div className="mb-2.5 mt-1.5 flex items-center justify-between gap-2">
@@ -605,7 +759,7 @@ function OverviewCards() {
       </div>
       <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
         {(["google", "openai", "anthropic"] as Provider[]).map((key) => (
-          <HeroCard key={key} provider={key} />
+          <HeroCard key={key} provider={key} flashKey={flashKey} />
         ))}
       </div>
       <p className="mt-2 text-[10px] leading-4 text-[var(--muted)]">{`社区估算 · 每小时更新，下一次约 ${nextUpdate.slice(11, 16)}`}</p>
@@ -613,12 +767,14 @@ function OverviewCards() {
   );
 }
 
-function HeroCard({ provider }: { provider: Provider }) {
+function HeroCard({ provider, flashKey }: { provider: Provider; flashKey: string }) {
   const st = STATUS.providers[provider];
   const value = useCountUp(st.probability24h);
   const tone = probToneClass(st.probability24h);
   return (
-    <div className="rounded-2xl border border-[var(--line)] bg-[var(--surface-2)] p-3">
+    <div className="relative rounded-2xl border border-[var(--line)] bg-[var(--surface-2)] p-3">
+      {/* 信号脉冲点：厂商色圆点 + 扩散环，表示正在监测；数据更新时 key 变化，动画重启动闪一次 */}
+      <span aria-hidden key={flashKey} className="signal-dot" style={{ backgroundColor: PROVIDER_DOT[provider] }} />
       <span className="flex items-center gap-1.5"><ProviderMark provider={provider} /><span className="truncate text-[11px] font-bold">{PROVIDERS[provider].name}</span></span>
       <span className={`font-display mt-2 block text-[48px] font-black leading-none sm:text-[64px] ${tone.text}`}>~{value}%</span>
       <span className="mt-2 block h-[6px] overflow-hidden rounded-full bg-black/10 dark:bg-white/15"><span className={`block h-full rounded-full ${tone.bar}`} style={{ width: `${st.probability24h}%` }} /></span>
@@ -633,14 +789,14 @@ function EmptyState({ title, description, onClear }: { title: string; descriptio
 }
 
 function PeopleView({ followed, onToggle, onSelect }: { followed: Record<string, boolean>; onToggle: (handle: string) => void; onSelect: (handle: string) => void }) {
-  return <section className="p-4"><h2 className="font-display text-base font-extrabold">关键人物雷达</h2><p className="mt-1 text-xs text-[var(--muted)]">点击人物查看其动态。</p><div className="mt-4 grid gap-2.5 sm:grid-cols-2">{PEOPLE.map((person) => <div key={person.handle} className="flex items-center gap-3 rounded-2xl border border-[var(--line)] p-3"><button onClick={() => onSelect(person.handle)} className="flex min-w-0 flex-1 items-center gap-3 text-left"><Avatar name={person.name} provider={person.provider} avatarUrl={person.avatarUrl} /><span className="min-w-0"><span className="block truncate text-xs font-bold">{person.name}</span><span className="mt-0.5 block truncate font-mono text-[10px] text-[var(--muted)]">{person.handle}</span><span className="mt-1 block truncate text-[10px] text-[var(--muted)]">{person.role}</span></span></button><button onClick={() => onToggle(person.handle)} className={`shrink-0 rounded-full border px-3 py-1.5 text-[10px] font-bold ${followed[person.handle] ? "border-[var(--line)] text-[var(--muted)]" : "border-blue-500 bg-blue-500 text-white"}`}>{followed[person.handle] ? "已关注" : "关注"}</button></div>)}</div></section>;
+  return <section className="p-4"><Reveal><SectionEyebrow no="02" label="PEOPLE RADAR" /><h2 className="font-display text-base font-extrabold">关键人物雷达</h2><p className="mt-1 text-xs text-[var(--muted)]">点击人物查看其动态。</p></Reveal><div className="mt-4 grid gap-2.5 sm:grid-cols-2">{PEOPLE.map((person) => <div key={person.handle} className="flex items-center gap-3 rounded-2xl border border-[var(--line)] p-3"><button onClick={() => onSelect(person.handle)} className="flex min-w-0 flex-1 items-center gap-3 text-left"><Avatar name={person.name} provider={person.provider} avatarUrl={person.avatarUrl} /><span className="min-w-0"><span className="block truncate text-xs font-bold">{person.name}</span><span className="mt-0.5 block truncate font-mono text-[10px] text-[var(--muted)]">{person.handle}</span><span className="mt-1 block truncate text-[10px] text-[var(--muted)]">{person.role}</span></span></button><button onClick={() => onToggle(person.handle)} className={`shrink-0 rounded-full border px-3 py-1.5 text-[10px] font-bold ${followed[person.handle] ? "border-[var(--line)] text-[var(--muted)]" : "border-blue-500 bg-blue-500 text-white"}`}>{followed[person.handle] ? "已关注" : "关注"}</button></div>)}</div></section>;
 }
 
 function ProbabilityView() {
   const items = (["openai", "google", "anthropic"] as Provider[]).map((provider) => ({ provider, st: STATUS.providers[provider] }));
-  return <section className="space-y-3 p-4"><div><h2 className="font-display text-base font-extrabold">24h 重置概率</h2><p className="mt-1 text-xs leading-5 text-[var(--muted)]">{`社区估算，不代表官方承诺 · 更新于 ${formatBeijingTime(STATUS.updatedAt)}`}</p></div>{items.map(({ provider, st }) => {
+  return <section className="space-y-3 p-4"><Reveal><SectionEyebrow no="03" label="PROBABILITY" /><div><h2 className="font-display text-base font-extrabold">24h 重置概率</h2><p className="mt-1 text-xs leading-5 text-[var(--muted)]">{`社区估算，不代表官方承诺 · 更新于 ${formatBeijingTime(STATUS.updatedAt)}`}</p></div></Reveal><ResetJourney />{items.map(({ provider, st }) => {
     const tone = probToneClass(st.probability24h);
-    return <div key={provider} className="rounded-2xl border border-[var(--line)] p-4"><div className="flex items-center gap-2"><ProviderMark provider={provider} /><strong className="flex-1 text-sm">{PROVIDERS[provider].product}</strong><strong className={`font-display text-lg ${tone.text}`}>~{st.probability24h}%</strong></div><div className="mt-3 h-1.5 overflow-hidden rounded-full bg-black/10 dark:bg-white/15"><div className={`h-full rounded-full ${tone.bar}`} style={{ width: `${st.probability24h}%` }} /></div><p className="mt-3 text-xs font-semibold leading-6">{st.summary}</p><p className="mt-1 text-xs leading-6 text-[var(--muted)]">判断依据：{st.probabilityReason}</p><p className="mt-1 text-[11px] leading-5 text-[var(--muted)]">最近一次重置：{st.lastResetTitle} · {formatBeijingDate(st.lastResetAt)}</p></div>;
+    return <Reveal key={provider}><div className="rounded-2xl border border-[var(--line)] p-4"><div className="flex items-center gap-2"><ProviderMark provider={provider} /><strong className="flex-1 text-sm">{PROVIDERS[provider].product}</strong><strong className={`font-display text-lg ${tone.text}`}>~{st.probability24h}%</strong></div><div className="mt-3 h-1.5 overflow-hidden rounded-full bg-black/10 dark:bg-white/15"><div className={`h-full rounded-full ${tone.bar}`} style={{ width: `${st.probability24h}%` }} /></div><p className="mt-3 text-xs font-semibold leading-6">{st.summary}</p><p className="mt-1 text-xs leading-6 text-[var(--muted)]">判断依据：{st.probabilityReason}</p><p className="mt-1 text-[11px] leading-5 text-[var(--muted)]">最近一次重置：{st.lastResetTitle} · {formatBeijingDate(st.lastResetAt)}</p></div></Reveal>;
   })}</section>;
 }
 
@@ -731,7 +887,7 @@ function HistoryView() {
 
   return (
     <section className="p-4">
-      <h2 className="font-display text-base font-extrabold">重置日历</h2>
+      <Reveal><SectionEyebrow no="04" label="RESET CALENDAR" /><h2 className="font-display text-base font-extrabold">重置日历</h2></Reveal>
       <p className="mt-1 text-xs text-[var(--muted)]">仿 GitHub 贡献图的热力日历：每格是一天，颜色越深表示三家当天重置次数越多。点击格子查看当天详情。{`本站自 ${firstDataKey} 起收录，此前日期为未收录状态。`}所有时间统一为北京时间 UTC+8。</p>
 
       <div className="mt-4 rounded-2xl border border-[var(--line)] p-3">
