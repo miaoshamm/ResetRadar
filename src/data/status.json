@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-12-05T03:48:00+08:00",
+ "updatedAt": "2026-12-05T04:22:00+08:00",
  "providers": {
   "openai": {
    "probability24h": 15,
-   "probabilityReason": "Tibo 12月3日 15:47 确认第二次 Codex 全局重置已落地，暂无新的重置承诺；本轮 FinchView 核查 OpenAI 组 Tibo、OpenAIDevs、sama，均无重置信号，新增 Responses API 迁移技能与 Codex CLI 云端功能动态；@OpenAI、@gdb、@romainhuet 因 429/机器人墙未核查；Grok 余额耗尽不可用；短期内再重置概率保持低位。",
+   "probabilityReason": "Tibo 12月3日 15:47 确认第二次 Codex 全局重置已落地，暂无新的重置承诺；本轮 FinchView 核查 Tibo、OpenAIDevs、sama，均无重置信号，新增插件 MCP 源允许列表提醒；Grok 余额耗尽不可用；短期内再重置概率保持低位。",
    "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地，暂无新的重置承诺。",
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地"
   },
   "google": {
    "probability24h": 15,
-   "probabilityReason": "12月1日已全量重置 Antigravity Gemini 额度，短期再重置可能性低；本轮 FinchView 核查 Google 组 GoogleAI、demishassabis、sundarpichai，新增本周回顾、Gemini 4 Neon 搜索上线等动态，无重置信号；@_mohansolo、@GoogleDeepMind、@GeminiApp、@GoogleAIStudio、@OfficialLoganK 因 429/机器人墙未核查。",
+   "probabilityReason": "12月1日已全量重置 Antigravity Gemini 额度，短期再重置可能性低；本轮 FinchView 核查 GoogleDeepMind、GoogleAI、Varun Mohan，新增 CellGemma 开源模型与本周回顾，无重置信号；@GeminiApp、@OfficialLoganK 因 FinchView 429 未核查，冷却至 10:33。",
    "summary": "Google 12月1日为全部 Antigravity 用户重置 Gemini 额度，同时宣布 Gemini 3.8 Flash 与 Argon 下线；本周新增 CellGemma 开源模型。",
    "lastResetAt": "2026-12-01T14:19:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置"
   },
   "anthropic": {
    "probability24h": 10,
-   "probabilityReason": "最近一次重置是 11月9日的 Fable 订阅时长重置；11 月 10 日全量重置有效期至 12 月 10 日（已确认），暂无新重置暗示；本轮 FinchView 核查 Anthropic 组 claudeai、lydiahallie，ClaudeDevs 12 月 4 日新增 Changes 面板视觉回归对比动态，无重置信号；@ClaudeDevs、@AnthropicAI、@bcherny、@DarioAmodei、@alexalbert__ 因 429/机器人墙未核查；短期内再重置概率保持低位。",
+   "probabilityReason": "最近一次重置是 11月9日的 Fable 订阅时长重置；11 月 10 日全量重置有效期至 12 月 10 日（已确认），暂无新重置暗示；本轮 FinchView 核查 claudeai、ClaudeDevs，新增 Claude Code 桌面应用改进与 Apple Watch 动态，无重置信号；@lydiahallie 因 FinchView 429 未核查，冷却至 10:33。",
    "summary": "Anthropic 提醒 11 月 10 日发放的全量重置有效期至 12 月 10 日，暂无新重置动静。",
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置"
