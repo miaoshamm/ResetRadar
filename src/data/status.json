@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-12-04T16:20:00+08:00",
+ "updatedAt": "2026-12-04T17:48:00+08:00",
  "providers": {
   "openai": {
    "probability24h": 15,
-   "probabilityReason": "Tibo 12月3日 15:47 确认第二次 Codex 全局重置已落地，暂无新的重置承诺；本轮 Grok 余额耗尽，FinchView 核查 @thsottiaux、@OpenAI、@OpenAIDevs 均无新动态（最新仍为 12 月 3 日帖子），短期内再重置概率保持低位。",
+   "probabilityReason": "Tibo 12月3日 15:47 确认第二次 Codex 全局重置已落地，暂无新的重置承诺；本轮 Grok 余额耗尽，FinchView 核查 @thsottiaux、@OpenAI、@OpenAIDevs、@sama 均无新动态（最新帖子已入库），短期内再重置概率保持低位。",
    "summary": "Tibo 承诺的第二次 Codex 全局重置已于 15:47 落地，暂无新的重置承诺。",
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地"
   },
   "google": {
    "probability24h": 15,
-   "probabilityReason": "12月1日已全量重置 Antigravity Gemini 额度，短期再重置可能性低；本轮 FinchView 核查 @_mohansolo 无新动态（最新仍为 12 月 3 日帖子），@GoogleDeepMind、@GeminiApp 未及核查（FinchView 机器人墙拦截，冷却至 12 月 5 日 10:33），未见新的官方重置消息。",
+   "probabilityReason": "12月1日已全量重置 Antigravity Gemini 额度，短期再重置可能性低；本轮 FinchView 核查 @_mohansolo、@OfficialLoganK、@GoogleAIStudio 均无新动态（最新帖子已入库），@GoogleDeepMind、@GeminiApp 未核查（FinchView 机器人墙拦截，冷却至 12 月 5 日 10:33），未见新的官方重置消息。",
    "summary": "Google 12月1日为全部 Antigravity 用户重置 Gemini 额度，同时宣布 Gemini 3.8 Flash 与 Argon 下线。",
    "lastResetAt": "2026-12-01T14:19:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置"
   },
   "anthropic": {
    "probability24h": 10,
-   "probabilityReason": "最近一次重置是 11月9日的 Fable 订阅时长重置；11 月 10 日全量重置有效期至 12 月 10 日（已确认），暂无新重置暗示；本轮 FinchView 核查 @ClaudeDevs、@claudeai、@lydiahallie 均无新动态（最新仍为 12 月 3 日帖子）。",
+   "probabilityReason": "最近一次重置是 11月9日的 Fable 订阅时长重置；11 月 10 日全量重置有效期至 12 月 10 日（已确认），暂无新重置暗示；本轮 FinchView 核查 @ClaudeDevs、@claudeai、@lydiahallie 均无新动态（最新帖子已入库）。",
    "summary": "Anthropic 提醒 11 月 10 日发放的全量重置有效期至 12 月 10 日，暂无新重置动静。",
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置"
