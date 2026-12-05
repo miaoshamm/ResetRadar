@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-12-05T15:57:44+08:00",
+ "updatedAt": "2026-12-05T16:21:14+08:00",
  "providers": {
   "openai": {
    "probability24h": 15,
-   "probabilityReason": "Tibo 12月3日 15:47 确认第二次 Codex 全局重置已落地，暂无新的重置承诺；本轮 TwitterAPI.io 额度耗尽（402），FinchView 兜底核查 OpenAI 组 6 个账号全部可查，无新帖、无重置信号；公开追踪站 codex.si-resets.com 交叉核对：最新重置仍为 12月3日。",
+   "probabilityReason": "Tibo 12月3日 15:47 确认第二次 Codex 全局重置已落地，暂无新的重置承诺；本轮 Grok 余额耗尽（402），FinchView 直接核查 Tibo、@OpenAI、@romainhuet 无新帖，@OpenAIDevs、@sama、@gdb 遇 429/超时未核查；FinchView 随后进入机器人墙冷却至 12月6日 11:31；公开追踪站交叉核对：最新重置仍为 12月3日。",
    "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地，暂无新的重置承诺。",
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地"
   },
   "google": {
    "probability24h": 15,
-   "probabilityReason": "12月1日已全量重置 Antigravity Gemini 额度，短期再重置可能性低；本轮 TwitterAPI.io 额度耗尽（402），FinchView 兜底核查 Google 组 3 个账号可查（Varun、GeminiApp、Demis），无新帖、无重置承诺；@GoogleDeepMind、@GoogleAI、@GoogleAIStudio、@OfficialLoganK、@sundarpichai 因 FinchView 机器人墙冷却至 19:57 未核查；公开渠道交叉核对无新重置事件。",
+   "probabilityReason": "12月1日已全量重置 Antigravity Gemini 额度，短期再重置可能性低；本轮 Grok 余额耗尽（402），FinchView 直接核查 Varun、@GoogleAI 无新帖，@GoogleDeepMind、@GeminiApp 遇 429 未核查；FinchView 随后进入机器人墙冷却至 12月6日 11:31；公开渠道交叉核对无新重置事件。",
    "summary": "Google 12月1日为全部 Antigravity 用户重置 Gemini 额度，同时宣布 Gemini 3.8 Flash 与 Argon 下线；本周新增 CellGemma 开源模型；12月5日 Sundar 称 Neon 上线两周 API token 超 100T，Antigravity 日活涨超 60%。",
    "lastResetAt": "2026-12-01T14:19:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置"
   },
   "anthropic": {
    "probability24h": 10,
-   "probabilityReason": "最近一次重置是 11月9日的 Fable 订阅时长重置；11 月 10 日全量重置有效期至 12 月 10 日（已确认），暂无新重置暗示；本轮 TwitterAPI.io 额度耗尽（402），FinchView 兜底核查 Anthropic 组 2 个账号可查（@ClaudeDevs、@claudeai），无新帖、无重置动静；@lydiahallie、@AnthropicAI、@bcherny、@DarioAmodei、@alexalbert__ 因 FinchView 机器人墙冷却至 19:57 未核查；公开渠道交叉核对无新重置事件。",
+   "probabilityReason": "最近一次重置是 11月9日的 Fable 订阅时长重置；11 月 10 日全量重置有效期至 12 月 10 日（已确认），暂无新重置暗示；本轮 Grok 余额耗尽（402），FinchView 直接核查 @ClaudeDevs、@claudeai、@AnthropicAI 无新帖，@DarioAmodei 超时未核查；FinchView 随后进入机器人墙冷却至 12月6日 11:31；公开渠道交叉核对无新重置事件。",
    "summary": "Anthropic 提醒 11 月 10 日发放的全量重置有效期至 12 月 10 日，暂无新重置动静。",
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置"
