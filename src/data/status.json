@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-12-05T12:51:00+08:00",
+ "updatedAt": "2026-12-05T13:25:00+08:00",
  "providers": {
   "openai": {
    "probability24h": 15,
-   "probabilityReason": "Tibo 12月3日 15:47 确认第二次 Codex 全局重置已落地，暂无新的重置承诺；本轮 TwitterAPI.io 仍额度耗尽（402），FinchView 兜底核查 @thsottiaux、@OpenAI、@romainhuet 无新动态，@OpenAIDevs、@sama、@gdb 因 FinchView 429/冷却未核查；追踪站交叉核对无新重置事件；Grok 已退役。",
+   "probabilityReason": "Tibo 12月3日 15:47 确认第二次 Codex 全局重置已落地，暂无新的重置承诺；本轮 Grok 登录正常但余额耗尽（402），FinchView 兜底核查 @thsottiaux、@OpenAIDevs、@romainhuet 无新重置动态，@OpenAI 因 FinchView 机器人墙未核查，@sama、@gdb 未核查；追踪站交叉核对无新重置事件。",
    "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地，暂无新的重置承诺。",
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地"
   },
   "google": {
    "probability24h": 15,
-   "probabilityReason": "12月1日已全量重置 Antigravity Gemini 额度，短期再重置可能性低；本轮 TwitterAPI.io 额度耗尽走 FinchView 兜底，核查 @_mohansolo、@GeminiApp、@GoogleAIStudio 无重置相关新动态，@GoogleDeepMind、@GoogleAI、@OfficialLoganK、@demishassabis、@sundarpichai 因 FinchView 429/冷却未核查；追踪站交叉核对无新重置事件。",
+   "probabilityReason": "12月1日已全量重置 Antigravity Gemini 额度，短期再重置可能性低；本轮 Grok 余额耗尽走 FinchView 兜底，@_mohansolo、@GeminiApp 因 FinchView 机器人墙/冷却（至 12月6日 11:31）未核查，其余 Google 账号未核查；追踪站交叉核对无新重置事件。",
    "summary": "Google 12月1日为全部 Antigravity 用户重置 Gemini 额度，同时宣布 Gemini 3.8 Flash 与 Argon 下线；本周新增 CellGemma 开源模型；12月5日 Sundar 称 Neon 上线两周 API token 超 100T，Antigravity 日活涨超 60%。",
    "lastResetAt": "2026-12-01T14:19:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置"
   },
   "anthropic": {
    "probability24h": 10,
-   "probabilityReason": "最近一次重置是 11月9日的 Fable 订阅时长重置；11 月 10 日全量重置有效期至 12 月 10 日（已确认），暂无新重置暗示；本轮 TwitterAPI.io 额度耗尽走 FinchView 兜底，核查 @ClaudeDevs、@claudeai 无新动态，@lydiahallie、@AnthropicAI、@bcherny、@DarioAmodei、@alexalbert__ 因 FinchView 429/冷却未核查。",
+   "probabilityReason": "最近一次重置是 11月9日的 Fable 订阅时长重置；11 月 10 日全量重置有效期至 12 月 10 日（已确认），暂无新重置暗示；本轮 Grok 余额耗尽走 FinchView 兜底，核查 @ClaudeDevs、@claudeai 无新动态，@lydiahallie、@AnthropicAI、@bcherny、@DarioAmodei、@alexalbert__ 未核查；追踪站交叉核对无新重置事件。",
    "summary": "Anthropic 提醒 11 月 10 日发放的全量重置有效期至 12 月 10 日，暂无新重置动静。",
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置"
