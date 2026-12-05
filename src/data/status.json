@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-12-05T10:24:00+08:00",
+ "updatedAt": "2026-12-05T10:56:00+08:00",
  "providers": {
   "openai": {
    "probability24h": 15,
-   "probabilityReason": "Tibo 12月3日 15:47 确认第二次 Codex 全局重置已落地，暂无新的重置承诺；本轮 Grok 余额耗尽（402）不可用，FinchView 核查 Tibo 无新帖，@OpenAI、@OpenAIDevs、@sama、@gdb、@romainhuet 因 FinchView 429 机器人墙未核查（冷却至 10:33）；第三方追踪站显示今日无新重置。",
+   "probabilityReason": "Tibo 12月3日 15:47 确认第二次 Codex 全局重置已落地，暂无新的重置承诺；本轮 TwitterAPI.io 主通道核查 OpenAI 组 6 个账号全部正常，无重置相关新动态，新增 @OpenAIDevs 转发的 API playgrounds 上线帖（产品动态）；Grok 已退役。",
    "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地，暂无新的重置承诺。",
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地"
   },
   "google": {
    "probability24h": 15,
-   "probabilityReason": "12月1日已全量重置 Antigravity Gemini 额度，短期再重置可能性低；本轮 FinchView 核查 Varun 无新帖、GeminiApp 仅转发 11 月 30 日旧帖，@GoogleDeepMind、@GoogleAI、@GoogleAIStudio、@OfficialLoganK、@demishassabis、@sundarpichai 因 FinchView 429 机器人墙未核查（冷却至 10:33）；第三方追踪站显示今日无新重置。",
+   "probabilityReason": "12月1日已全量重置 Antigravity Gemini 额度，短期再重置可能性低；本轮 TwitterAPI.io 核查 Google 组 6 个账号正常，Varun 周末大版本更新与 Neon 动态均为产品更新、无重置承诺，新增 @GeminiApp 转发的 Chrome 更新回顾；@demishassabis API 额度耗尽后经 FinchView 兜底核查无新动态，@sundarpichai 因 API 额度耗尽、FinchView 429 未核查。",
    "summary": "Google 12月1日为全部 Antigravity 用户重置 Gemini 额度，同时宣布 Gemini 3.8 Flash 与 Argon 下线；本周新增 CellGemma 开源模型；12月5日 Sundar 称 Neon 上线两周 API token 超 100T，Antigravity 日活涨超 60%。",
    "lastResetAt": "2026-12-01T14:19:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置"
   },
   "anthropic": {
    "probability24h": 10,
-   "probabilityReason": "最近一次重置是 11月9日的 Fable 订阅时长重置；11 月 10 日全量重置有效期至 12 月 10 日（已确认），暂无新重置暗示；本轮 FinchView 核查 ClaudeDevs、claudeai 无新帖，@AnthropicAI 仅有 11 月 19 日旧帖，@lydiahallie、@bcherny、@DarioAmodei、@alexalbert__ 因 FinchView 429 机器人墙未核查（冷却至 10:33）；第三方追踪站显示今日无新重置。",
+   "probabilityReason": "最近一次重置是 11月9日的 Fable 订阅时长重置；11 月 10 日全量重置有效期至 12 月 10 日（已确认），暂无新重置暗示；本轮 TwitterAPI.io 核查 @ClaudeDevs、@claudeai 无重置相关新动态，新增 @bcherny 转发的 Claude artifacts 桌面应用帖；@lydiahallie、@AnthropicAI、@bcherny、@DarioAmodei、@alexalbert__ 因 API 额度耗尽改走 FinchView 兜底，其中 @AnthropicAI、@bcherny、@DarioAmodei 已核查无重置动态，@lydiahallie 因 429、@alexalbert__ 因抓取超时未核查。",
    "summary": "Anthropic 提醒 11 月 10 日发放的全量重置有效期至 12 月 10 日，暂无新重置动静。",
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置"
