@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-12-05T18:56:00+08:00",
+ "updatedAt": "2026-12-05T19:24:00+08:00",
  "providers": {
   "openai": {
    "probability24h": 15,
-   "probabilityReason": "TwitterAPI.io 额度耗尽（402）仍未恢复，本轮全量回退 FinchView：直接核查 @thsottiaux、@OpenAI 无新帖，最新仍为 12月3日 Tibo 确认的第二次 Codex 全局重置已落地；追踪站交叉核对最新重置仍为 12月3日 07:47 UTC，无新重置信号；其余 OpenAI 组账号（@OpenAIDevs、@sama、@gdb、@romainhuet）本轮未核查，以 12月5日 15:48 全量快照为准。",
+   "probabilityReason": "Grok 余额耗尽（402）仍未恢复，本轮回退 FinchView：直接核查 @thsottiaux、@OpenAI、@OpenAIDevs、@sama、@romainhuet 均无新帖，最新仍为 12月3日 Tibo 确认的第二次 Codex 全局重置已落地；第三方追踪站交叉核对最新重置仍为 12月3日 07:47 UTC，无新重置信号；其余 OpenAI 组账号本轮未逐个核查，以 12月5日 15:48 全量快照为准。",
    "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地，暂无新的重置承诺。",
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地"
   },
   "google": {
    "probability24h": 15,
-   "probabilityReason": "TwitterAPI.io 额度耗尽（402）仍未恢复，本轮全量回退 FinchView：直接核查 @_mohansolo、@sundarpichai 无新帖，最新为 12月5日 Antigravity 周末大更新与 Neon 势头帖；@GeminiApp 的 FinchView 页面仅显示一条 11月30日旧转发，未能完整确认最新动态；其余 Google 组账号本轮未核查，以 12月5日 15:48 全量快照为准；最新重置仍为 12月1日 Varun 宣布的全量 Gemini 额度重置。",
+   "probabilityReason": "Grok 余额耗尽（402）仍未恢复，本轮回退 FinchView：直接核查 @_mohansolo、@sundarpichai、@OfficialLoganK、@GoogleDeepMind、@GeminiApp 均无新帖，最新为 12月5日 Antigravity 周末大更新与 Neon 势头帖；第三方追踪站交叉核对最新重置仍为 12月1日 Varun 宣布的全量 Gemini 额度重置；其余 Google 组账号本轮未逐个核查，以 12月5日 15:48 全量快照为准。",
    "summary": "Google 12月1日为全部 Antigravity 用户重置 Gemini 额度，同时宣布 Gemini 3.8 Flash 与 Argon 下线；本周新增 CellGemma 开源模型；12月5日 Sundar 称 Neon 上线两周 API token 超 100T，Antigravity 日活涨超 60%。",
    "lastResetAt": "2026-12-01T14:19:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置"
   },
   "anthropic": {
    "probability24h": 10,
-   "probabilityReason": "TwitterAPI.io 额度耗尽（402）仍未恢复，本轮全量回退 FinchView：直接核查 @ClaudeDevs、@claudeai 无新帖，最新为 12月5日桌面应用改进汇总与个人财务功能全量上线；其余 Anthropic 组账号本轮未核查，以 12月5日 15:48 全量快照为准；11月10日发放的全量重置有效期至 12月10日，暂无新重置动静。",
+   "probabilityReason": "Grok 余额耗尽（402）仍未恢复，本轮回退 FinchView：直接核查 @ClaudeDevs、@claudeai、@lydiahallie、@bcherny 均无新帖，最新为 12月5日桌面应用改进汇总与个人财务功能全量上线；其余 Anthropic 组账号本轮未逐个核查，以 12月5日 15:48 全量快照为准；11月10日发放的全量重置有效期至 12月10日，暂无新重置动静。",
    "summary": "Anthropic 提醒 11 月 10 日发放的全量重置有效期至 12 月 10 日，暂无新重置动静。",
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置"
