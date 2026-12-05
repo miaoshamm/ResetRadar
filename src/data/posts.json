@@ -1,5 +1,26 @@
 [
  {
+  "id": "openai-cryptography-joint-statement-20261205",
+  "provider": "openai",
+  "providerLabel": "ChatGPT / Codex",
+  "category": "person",
+  "author": "OpenAI",
+  "handle": "@OpenAI",
+  "role": "OpenAI 官方",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+  "publishedAt": "2026-12-05T12:00:00+08:00",
+  "summary": "OpenAI 与 Anthropic 发布联合声明，介绍密码学领域的最新进展。",
+  "originalText": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "likes": 4600,
+  "reposts": 761,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": null
+ },
+ {
   "id": "openaidevs-led-cube-stanford-20261205",
   "provider": "openai",
   "providerLabel": "ChatGPT / Codex",
@@ -2096,26 +2117,5 @@
   "bookmarked": false,
   "sourceVerified": true,
   "sourceNote": ""
- },
- {
-  "id": "openaidevs-responses-migration-skill-20261202",
-  "provider": "openai",
-  "providerLabel": "ChatGPT / Codex",
-  "category": "person",
-  "author": "OpenAI Developers",
-  "handle": "@OpenAIDevs",
-  "role": "OpenAI 官方开发者账号",
-  "avatarUrl": "https://pbs.twimg.com/profile_images/2022002720971096064/l3Kyt4qt_200x200.jpg",
-  "publishedAt": "2026-12-02T12:00:00+08:00",
-  "summary": "ChatGPT 与 Codex 的 OpenAI Developers 插件新增内置技能，可把现有 LLM 应用迁移到 Responses API。",
-  "originalText": "The OpenAI Developers plugin for ChatGPT and Codex now has a new skill built in to migrate existing LLM apps to the OpenAI Responses API.",
-  "likes": 0,
-  "reposts": 0,
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "sourceVerified": true,
-  "sourceNote": "",
-  "sourceUrl": null
  }
 ]
