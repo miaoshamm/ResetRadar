@@ -154,5 +154,11 @@
   "provider": "openai",
   "title": "Codex 全局额度重置再次落地",
   "detail": "Tibo 发帖称其 dot 已确认重置完成（My dot just confirmed that the reset is done）；此前 12月2日承诺的第二次重置已兑现。"
+ },
+ {
+  "at": "2026-12-06T06:05:00+08:00",
+  "provider": "google",
+  "title": "Antigravity Gemini 额度全量重置",
+  "detail": "Varun Mohan 宣布 Antigravity 周活跃用户达 500 万，并为所有用户重置 Gemini 额度。"
  }
 ]
