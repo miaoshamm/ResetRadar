@@ -1,5 +1,26 @@
 [
  {
+  "id": "mohansolo-quota-visualization-20261206",
+  "provider": "google",
+  "providerLabel": "Gemini / Antigravity",
+  "category": "person",
+  "author": "Varun Mohan",
+  "handle": "@_mohansolo",
+  "role": "Antigravity 负责人",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/1658293192549339138/V0Y7u33__200x200.jpg",
+  "publishedAt": "2026-12-06T12:00:00+08:00",
+  "summary": "Varun 宣布 Antigravity 设置中新增上下文窗口用量与额度可视化功能，可直观查看各模型额度消耗情况。",
+  "originalText": "Small but highly requested feature - you can now go to settings and enable visualizing context window usage and quota in Antigravity! Larger context window doesn't mean better quality and can purely increase quota usage but we wanted to increase transparency in the app.",
+  "likes": 6,
+  "reposts": 0,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": null
+ },
+ {
   "id": "sama-interesting-phenomenon-20261206",
   "provider": "openai",
   "providerLabel": "ChatGPT / Codex",
@@ -2086,27 +2107,5 @@
   "sourceVerified": true,
   "sourceNote": "",
   "sourceUrl": "https://x.com/OpenAI/status/2128235894683648028"
- },
- {
-  "id": "thsottiaux-reset-hint-eyes-20261203",
-  "provider": "openai",
-  "providerLabel": "Codex",
-  "category": "person",
-  "author": "Tibo",
-  "handle": "@thsottiaux",
-  "role": "ChatGPT / Codex",
-  "avatarUrl": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
-  "publishedAt": "2026-12-03T01:56:29+08:00",
-  "timeVerified": true,
-  "summary": "Tibo 只发了一个 👀 表情，被重置追踪站归为重置相关暗示，但未明确说明是否重置。",
-  "originalText": "👀",
-  "likes": 472,
-  "reposts": 0,
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "sourceVerified": false,
-  "sourceNote": "传闻待核验：Tibo 仅发 👀 表情暗示重置，未明确说明。",
-  "sourceUrl": "https://x.com/thsottiaux/status/2128186557094097294"
  }
 ]
