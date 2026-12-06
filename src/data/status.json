@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-12-06T20:21:00+08:00",
+ "updatedAt": "2026-12-06T20:54:00+08:00",
  "providers": {
   "openai": {
    "probability24h": 15,
-   "probabilityReason": "Grok 登录态正常但余额耗尽（402）；FinchView 核查 @thsottiaux、@OpenAI、@romainhuet：Tibo 最新仍为 12月3日重置确认帖，今日无新重置承诺；@OpenAI 最新为 12月2日 dots 全球上线帖；追踪站 codex.si-resets.com 确认最新官方重置仍为 12月3日 07:47 UTC；@sama、@gdb、@OpenAIDevs 的 12月6日新帖已在上一轮入库，FinchView 随后进入机器人墙冷却未再核查；维持 15% 不变。",
+   "probabilityReason": "TwitterAPI.io 额度耗尽（402），本轮全量回退 FinchView；FinchView 文本抓取核查 @thsottiaux、@romainhuet：Tibo 最新仍为 12月3日重置确认帖，Romain 最新为 12月3日 CarPlay 帖，均无新重置承诺；追踪站 codex.si-resets.com 确认最新官方重置仍为 12月3日 07:47 UTC；@OpenAI、@sama、@gdb、@OpenAIDevs 因 FinchView 机器人墙未核查（冷却至 12月7日 00:52）；维持 15% 不变。",
    "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地，暂无新的重置承诺。",
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地"
   },
   "google": {
    "probability24h": 15,
-   "probabilityReason": "同上通道核查；FinchView 核查 @_mohansolo：Varun 12月6日 06:05 的 Gemini 额度重置帖仍为最新，其后无新重置承诺；追踪站 gemini-resets.com 确认最新重置仍为 12月5日 22:05 UTC；@GoogleDeepMind、@GeminiApp 因 FinchView 429/机器人墙未核查，冷却至 12月7日 12:29；维持 15% 不变。",
+   "probabilityReason": "同上通道核查；FinchView 文本抓取核查 @_mohansolo：Varun 最新仍为 12月6日 06:05 的 Gemini 额度重置帖，其后无新重置承诺；@GoogleDeepMind、@GeminiApp、@GoogleAI、@GoogleAIStudio、@OfficialLoganK、@demishassabis、@sundarpichai 因 FinchView 机器人墙未核查（冷却至 12月7日 00:52）；维持 15% 不变。",
    "summary": "Google 12月6日再次为全部 Antigravity 用户重置 Gemini 额度，Antigravity 周活跃用户达 500 万。",
    "lastResetAt": "2026-12-06T06:05:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置"
   },
   "anthropic": {
    "probability24h": 10,
-   "probabilityReason": "同上通道核查；FinchView 核查 @ClaudeDevs、@claudeai、@lydiahallie：最新均为 12月5日产品动态，无新重置动静；@AnthropicAI 因 FinchView 429/机器人墙未核查；11月10日发放的全量重置有效期至 12月10日 14:00 PT（北京时间 12月11日 06:00），维持 10% 不变。",
+   "probabilityReason": "同上通道核查；FinchView 文本抓取核查 @ClaudeDevs、@claudeai、@lydiahallie：最新均为 12月5日产品动态，无新重置动静；@AnthropicAI、@bcherny、@DarioAmodei、@alexalbert__ 因 FinchView 机器人墙未核查（冷却至 12月7日 00:52）；11月10日发放的全量重置有效期至 12月10日 14:00 PT（北京时间 12月11日 06:00），维持 10% 不变。",
    "summary": "Anthropic 提醒 11 月 10 日发放的全量重置有效期至 12 月 10 日，暂无新重置动静。",
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置"
