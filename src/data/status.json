@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-12-06T17:28:12+08:00",
+ "updatedAt": "2026-12-06T17:50:09+08:00",
  "providers": {
   "openai": {
    "probability24h": 15,
-   "probabilityReason": "Grok 登录有效但余额耗尽（402），改走 FinchView 直接核查 21 个账号中的 15 个；公开追踪站 aireset.me / si-reset.com / aiticker.site 交叉核对：最新官方确认重置仍为 12月3日 07:47 UTC，Tibo 此后无新重置承诺，本轮新增 12 条 OpenAI 相关帖子均为 dots 产品动态，无重置信号，维持 15% 不变。",
+   "probabilityReason": "本轮双通道均不可用：TwitterAPI.io 额度耗尽（402），FinchView 机器人墙冷却至 12月7日 00:52；21 个账号均未直接核查。公开追踪站 aireset.me / si-reset.com / codex.si-resets.com / aiticker.site 交叉核对：最新官方确认重置仍为 12月3日 07:47 UTC，Tibo 此后无新重置承诺，今日无新重置，维持 15% 不变。",
    "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地，暂无新的重置承诺。",
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地"
   },
   "google": {
    "probability24h": 15,
-   "probabilityReason": "同上通道核查；Varun 12月6日 06:05 的 Gemini 额度重置刚落地约 11 小时，追踪站确认其后无新重置，本轮新增 3 条 Google 相关帖子均为产品动态，无新的重置承诺，维持 15% 不变。",
+   "probabilityReason": "同上通道核查；Varun 12月6日 06:05 的 Gemini 额度重置刚落地约 12 小时，追踪站确认其后无新重置承诺，维持 15% 不变。",
    "summary": "Google 12月6日再次为全部 Antigravity 用户重置 Gemini 额度，Antigravity 周活跃用户达 500 万。",
    "lastResetAt": "2026-12-06T06:05:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置"
   },
   "anthropic": {
    "probability24h": 10,
-   "probabilityReason": "同上通道核查；11月10日发放的全量重置有效期至 12月10日 14:00 PT（北京时间 12月11日 06:00），本轮 Anthropic 组无新帖、无新重置动静，维持 10% 不变。",
+   "probabilityReason": "同上通道核查；11月10日发放的全量重置有效期至 12月10日 14:00 PT（北京时间 12月11日 06:00），追踪站确认无新重置动静，维持 10% 不变。",
    "summary": "Anthropic 提醒 11 月 10 日发放的全量重置有效期至 12 月 10 日，暂无新重置动静。",
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置"
