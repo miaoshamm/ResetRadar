@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-12-06T09:22:00+08:00",
+ "updatedAt": "2026-12-06T09:55:00+08:00",
  "providers": {
   "openai": {
    "probability24h": 15,
-   "probabilityReason": "Grok 余额耗尽（402），FinchView 核查 @thsottiaux、@OpenAI、@OpenAIDevs、@sama 均无新帖，最新仍为 12月3日 Tibo 确认的第二次 Codex 全局重置已落地；无新的重置承诺。其余账号本轮遇 FinchView 机器人墙未核查，冷却至 11:31。",
+   "probabilityReason": "TwitterAPI.io 额度仍耗尽（402）；FinchView 核查 @thsottiaux、@OpenAI、@OpenAIDevs、@sama、@gdb、@romainhuet 均无新帖，最新仍为 12月3日 Tibo 确认的第二次 Codex 全局重置已落地；无新的重置承诺。",
    "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地，暂无新的重置承诺。",
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地"
   },
   "google": {
    "probability24h": 15,
-   "probabilityReason": "Varun 12月6日 06:05 宣布的 Antigravity Gemini 全量重置（追踪站交叉核实：重置 #19，仍为最新一次）已落地，Sundar 转发称也会享受这次重置；重置刚落地，短期内再重置概率压低，维持 15% 不变。Grok 余额耗尽（402），FinchView 核查 @_mohansolo 无新帖；其余 Google 账号本轮遇机器人墙未核查，冷却至 11:31。",
+   "probabilityReason": "Varun 12月6日 06:05 宣布的 Antigravity Gemini 全量重置（重置 #19，仍为最新一次）已落地，Sundar 转发称也会享受这次重置；重置刚落地，短期内再重置概率压低，维持 15% 不变。TwitterAPI.io 额度仍耗尽（402）；FinchView 核查 @_mohansolo、@GeminiApp、@GoogleAI、@GoogleAIStudio、@OfficialLoganK、@demishassabis、@sundarpichai 均无新帖；@GoogleDeepMind 遇 429/机器人墙未核查，FinchView 冷却至 12月7日 00:52。",
    "summary": "Google 12月6日再次为全部 Antigravity 用户重置 Gemini 额度，Antigravity 周活跃用户达 500 万。",
    "lastResetAt": "2026-12-06T06:05:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置"
   },
   "anthropic": {
    "probability24h": 10,
-   "probabilityReason": "Grok 余额耗尽（402）；FinchView 核查 @ClaudeDevs、@claudeai 均无新帖，最新仍为 12月5日 Claude 个人财务功能全量上线；11月10日发放的全量重置有效期至 12月10日；其余账号本轮遇 FinchView 机器人墙未核查，冷却至 11:31。",
+   "probabilityReason": "TwitterAPI.io 额度仍耗尽（402）；FinchView 核查 @ClaudeDevs、@claudeai、@lydiahallie、@bcherny、@DarioAmodei、@alexalbert__ 均无新帖，最新仍为 12月5日 Claude 个人财务功能全量上线；11月10日发放的全量重置有效期至 12月10日；@AnthropicAI 页面仅显示置顶旧帖、疑似截断未核查。",
    "summary": "Anthropic 提醒 11 月 10 日发放的全量重置有效期至 12 月 10 日，暂无新重置动静。",
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置"
