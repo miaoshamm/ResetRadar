@@ -1,5 +1,26 @@
 [
  {
+  "id": "openai-dots-plus-pro-worldwide-20261207",
+  "provider": "openai",
+  "providerLabel": "ChatGPT / Codex",
+  "category": "person",
+  "author": "OpenAI",
+  "handle": "@OpenAI",
+  "role": "OpenAI 官方",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+  "publishedAt": "2026-12-07T12:00:00+08:00",
+  "summary": "OpenAI 宣布 Dots 已在全球 Plus、Pro、Business 与 Enterprise 套餐上线，欧盟、英国等地也包含在内，正在 ChatGPT 中陆续推送。",
+  "originalText": "Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide. Yes, even for the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein. Rolling out now in ChatGPT.",
+  "likes": 16400,
+  "reposts": 1400,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": null
+ },
+ {
   "id": "mohansolo-quota-visualization-20261206",
   "provider": "google",
   "providerLabel": "Gemini / Antigravity",
@@ -2085,27 +2106,5 @@
   "sourceVerified": false,
   "sourceNote": "传闻待核验：Tibo 称搞坏的东西变少了，未明确说明是否重置。",
   "sourceUrl": "https://x.com/thsottiaux/status/2128238343527989714"
- },
- {
-  "id": "openai-salesforce-partnership-20261203",
-  "provider": "openai",
-  "providerLabel": "ChatGPT / Codex",
-  "category": "person",
-  "author": "OpenAI",
-  "handle": "@OpenAI",
-  "role": "OpenAI 官方",
-  "avatarUrl": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
-  "publishedAt": "2026-12-03T05:12:32+08:00",
-  "timeVerified": true,
-  "summary": "OpenAI 扩大与 Salesforce 的合作：增强版 Salesforce 插件进 ChatGPT 与 dots，Salesforce 全员用上 ChatGPT Enterprise 与 Codex，GPT-Live 驱动 Slack 语音。",
-  "originalText": "We’re expanding our partnership with @Salesforce. The enhanced Salesforce plugin brings sales, marketing and revenue operations workflows to ChatGPT and dots, our proactive agents. Teams can delegate work to ChatGPT and dots, respond to customers faster and move deals forward—all within existing Salesforce permissions and approval processes. Salesforce will also make ChatGPT Enterprise and Codex available to all its developers and knowledge workers. Our GPT-Live models will power Slack Voice, and Salesforce will join our Daybreak program as a partner and customer to strengthen the security of its products.",
-  "likes": 971,
-  "reposts": 86,
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "sourceVerified": true,
-  "sourceNote": "",
-  "sourceUrl": "https://x.com/OpenAI/status/2128235894683648028"
  }
 ]
