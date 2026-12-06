@@ -1,5 +1,26 @@
 [
  {
+  "id": "sama-interesting-phenomenon-20261206",
+  "provider": "openai",
+  "providerLabel": "ChatGPT / Codex",
+  "category": "person",
+  "author": "Sam Altman",
+  "handle": "@sama",
+  "role": "OpenAI CEO",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_200x200.jpg",
+  "publishedAt": "2026-12-06T12:00:00+08:00",
+  "summary": "Sam Altman 发帖称这是一个有趣的现象，并配图。",
+  "originalText": "This is an interesting phenomenon:",
+  "likes": 5000,
+  "reposts": 171,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": null
+ },
+ {
   "id": "gdb-taste-vision-agency-20261206",
   "provider": "openai",
   "providerLabel": "ChatGPT / Codex",
@@ -2087,27 +2108,5 @@
   "sourceVerified": false,
   "sourceNote": "传闻待核验：Tibo 仅发 👀 表情暗示重置，未明确说明。",
   "sourceUrl": "https://x.com/thsottiaux/status/2128186557094097294"
- },
- {
-  "id": "thsottiaux-dots-plus-plans-20261203",
-  "provider": "openai",
-  "providerLabel": "Codex",
-  "category": "person",
-  "author": "Tibo",
-  "handle": "@thsottiaux",
-  "role": "ChatGPT / Codex",
-  "avatarUrl": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
-  "publishedAt": "2026-12-03T01:30:49+08:00",
-  "timeVerified": true,
-  "summary": "Tibo 转发 OpenAI 的 Dots 上线公告：欧盟与 Plus 用户也能用 Dots 了，且已包含在套餐内。",
-  "originalText": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!).",
-  "likes": 0,
-  "reposts": 0,
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "sourceVerified": true,
-  "sourceNote": "",
-  "sourceUrl": "https://x.com/thsottiaux/status/2128180097371021400"
  }
 ]
