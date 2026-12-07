@@ -4,23 +4,23 @@
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
    "probability24h": 10,
-   "probabilityReason": "Grok 登录已过期（未认证），TwitterAPI.io 额度耗尽（402，仍需用户充值）；FinchView 虚拟机直连 23 个账号全部 403，浏览器端 6 个账号页全部被 Cloudflare Turnstile 拦截（9 次验证均未通过），@ClaudeDevs、@lydiahallie 本轮均未核查；11月10日全量重置有效期至 12月10日 14:00 PT（北京时间 12月11日 06:00），未见新重置公告；维持 10% 不变。",
+   "probabilityReason": "TwitterAPI.io 额度耗尽（402，仍需用户充值）；FinchView 浏览器端被机器人墙拦截并进入冷却期至 12月8日 01:54，@ClaudeDevs、@claudeai 等 23 个账号本轮均未直接核查；11月10日全量重置有效期至 12月10日 14:00 PT（北京时间 12月11日 06:00），未见新重置公告；维持 10% 不变。",
    "summary": "Anthropic 提醒 11 月 10 日发放的全量重置有效期至 12 月 10 日，暂无新重置动静。"
   },
   "google": {
    "lastResetAt": "2026-12-06T06:05:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置",
    "probability24h": 15,
-   "probabilityReason": "Grok 登录已过期（未认证），TwitterAPI.io 额度耗尽（402，仍需用户充值）；FinchView 虚拟机直连 23 个账号全部 403，浏览器端 6 个账号页全部被 Cloudflare Turnstile 拦截（9 次验证均未通过），@_mohansolo、@GoogleDeepMind 本轮均未核查；追踪站 gemini-resets.com 仍显示上次 Gemini 重置为 12月6日 06:05，无新重置；上次全量重置仍为 12月6日 06:05；维持 15% 不变。",
+   "probabilityReason": "TwitterAPI.io 额度耗尽（402，仍需用户充值）；FinchView 浏览器端被机器人墙拦截并进入冷却期至 12月8日 01:54，@_mohansolo 等 23 个账号本轮均未直接核查；追踪站 gemini-resets.com 仍显示上次 Gemini 重置为 12月6日 06:05，无新重置；另第三方追踪站显示 Varun 今日 04:16 有一条“额度/限制变动”记录，原帖内容未核实（x.com 无法直读），不计入；维持 15% 不变。",
    "summary": "Google 12月6日再次为全部 Antigravity 用户重置 Gemini 额度，Antigravity 周活跃用户达 500 万。"
   },
   "openai": {
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地",
    "probability24h": 15,
-   "probabilityReason": "Grok 登录已过期（未认证），TwitterAPI.io 额度耗尽（402，仍需用户充值）；FinchView 虚拟机直连 23 个账号全部 403，浏览器端 6 个账号页全部被 Cloudflare Turnstile 拦截（9 次验证均未通过），@thsottiaux、@OpenAIDevs 本轮均未核查；追踪站 codex.si-resets.com 仍显示上次 Codex 重置为 12月3日，无新重置；上次重置仍为 12月3日 15:47；维持 15% 不变。",
+   "probabilityReason": "TwitterAPI.io 额度耗尽（402，仍需用户充值）；FinchView 浏览器端被机器人墙拦截并进入冷却期至 12月8日 01:54，@thsottiaux 等 23 个账号本轮均未直接核查；追踪站 codex.si-resets.com 仍显示上次 Codex 重置为 12月3日 15:47，无新重置公告；维持 15% 不变。",
    "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地，暂无新的重置承诺。"
   }
  },
- "updatedAt": "2026-12-07T13:33:00+08:00"
+ "updatedAt": "2026-12-07T13:48:00+08:00"
 }
