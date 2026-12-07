@@ -21,6 +21,27 @@
   "sourceUrl": null
  },
  {
+  "id": "sama-dot-save-money-plus-20261207",
+  "provider": "openai",
+  "providerLabel": "ChatGPT / Codex",
+  "category": "person",
+  "author": "Sam Altman",
+  "handle": "@sama",
+  "role": "OpenAI CEO",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_200x200.jpg",
+  "publishedAt": "2026-12-07T12:00:00+08:00",
+  "summary": "Sam Altman 称让 Plus 用户的 dot 帮忙省钱（取消闲置订阅、争取退款、谈低价等），省下的钱很可能超过 ChatGPT 订阅费。",
+  "originalText": "If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will have a good chance of saving more money than the cost of ChatGPT!",
+  "likes": 17100,
+  "reposts": 511,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": null
+ },
+ {
   "id": "mohansolo-quota-visualization-20261206",
   "provider": "google",
   "providerLabel": "Gemini / Antigravity",
@@ -2084,27 +2105,5 @@
   "sourceVerified": true,
   "sourceNote": "",
   "sourceUrl": "https://x.com/OpenAI/status/2128337212819357795"
- },
- {
-  "id": "thsottiaux-reset-hint-break-things-20261203",
-  "provider": "openai",
-  "providerLabel": "Codex",
-  "category": "person",
-  "author": "Tibo",
-  "handle": "@thsottiaux",
-  "role": "ChatGPT / Codex",
-  "avatarUrl": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
-  "publishedAt": "2026-12-03T05:22:16+08:00",
-  "timeVerified": true,
-  "summary": "Tibo 发帖称“至少我们搞坏的东西变少了”，被重置追踪站归为重置相关动态，但未明确说明是否重置。",
-  "originalText": "At least we break things less",
-  "likes": 685,
-  "reposts": 0,
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "sourceVerified": false,
-  "sourceNote": "传闻待核验：Tibo 称搞坏的东西变少了，未明确说明是否重置。",
-  "sourceUrl": "https://x.com/thsottiaux/status/2128238343527989714"
  }
 ]
