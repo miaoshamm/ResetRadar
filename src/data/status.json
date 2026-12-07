@@ -4,23 +4,23 @@
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
    "probability24h": 10,
-   "probabilityReason": "Grok 余额仍耗尽（402）；FinchView 本轮可用，已核查 ClaudeDevs 与 @claudeai，最新帖分别为 12月5日 Claude Code 桌面应用改进汇总与 12月3日 Apple Watch 上线，无新重置；11月10日发放的银行重置有效期至 12月11日 06:00（北京时间）。维持 10% 不变。",
+   "probabilityReason": "Grok 余额仍耗尽（402）；VM 直连 FinchView 全部 403，但经浏览器核查 ClaudeDevs 与 @claudeai，最新帖分别为 12月5日 Claude Code 桌面应用改进汇总与个人财务全量上线，均已入库，无新重置；11月10日发放的银行重置有效期至 12月11日 06:00（北京时间）。维持 10% 不变。",
    "summary": "Anthropic 提醒 11 月 10 日发放的全量重置有效期至 12 月 10 日，暂无新重置动静。"
   },
   "google": {
    "lastResetAt": "2026-12-06T06:05:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置",
    "probability24h": 15,
-   "probabilityReason": "Grok 余额仍耗尽（402）；FinchView 本轮可用，已核查 Varun Mohan，最新帖为 12月7日软件工厂闲聊，无新重置；追踪站 gemini-resets.com 显示最新重置仍为 12月6日 06:05（北京时间，12月5日 22:05 UTC）。维持 15% 不变。",
+   "probabilityReason": "Grok 余额仍耗尽（402）；VM 直连 FinchView 全部 403，但经浏览器核查 Varun Mohan，最新帖为 12月7日软件工厂闲聊（已入库），无新重置；追踪站 gemini-resets.com 显示最新重置仍为 12月6日 06:05（北京时间，12月5日 22:05 UTC）。维持 15% 不变。",
    "summary": "Google 12月6日再次为全部 Antigravity 用户重置 Gemini 额度，Antigravity 周活跃用户达 500 万。"
   },
   "openai": {
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地",
    "probability24h": 15,
-   "probabilityReason": "Grok 余额仍耗尽（402，需用户充值）；FinchView 本轮可用，已核查 Tibo，最新帖仍为 12月3日黑客松奖金帖，无新重置；追踪站 codex-resets.site 显示今日无官方重置信号，上次重置仍为 12月3日 15:47（北京时间）。维持 15% 不变。",
+   "probabilityReason": "Grok 余额仍耗尽（402，需用户充值）；VM 直连 FinchView 全部 403，但经浏览器核查 Tibo 与 @OpenAI 最新帖仍为 12月3日，无新重置；追踪站 codex-resets.site 显示今日无官方重置信号，上次重置仍为 12月3日 15:47（北京时间）。维持 15% 不变。",
    "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地，暂无新的重置承诺。"
   }
  },
- "updatedAt": "2026-12-08T04:49:10+08:00"
+ "updatedAt": "2026-12-08T05:24:00+08:00"
 }
