@@ -4,23 +4,23 @@
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
    "probability24h": 10,
-   "probabilityReason": "TwitterAPI.io 仍额度耗尽（402），本轮全量回退 FinchView；ClaudeDevs、claudeai 已核查无新帖，最新分别为桌面应用小改进帖与个人财务全量上线帖，均已入库；其余 Anthropic 组账号因 FinchView 机器人墙冷却未核查；追踪站 claude-resets.com 最新重置仍为 11月10日银行重置，有效期至 12月11日 06:00（北京时间）。维持 10% 不变。",
+   "probabilityReason": "Grok 余额耗尽（402）走 FinchView 兜底；ClaudeDevs 已核查无新帖，最新仍为 12月5日桌面应用小改进帖（已入库）；claudeai 及其他 Anthropic 组账号因 FinchView 429/机器人墙进入冷却期（至 12月9日 15:29 北京时间）未核查；追踪站 claude-resets.com 最新重置仍为 11月10日银行重置，有效期至 12月11日 06:00（北京时间）。维持 10% 不变。",
    "summary": "Anthropic 11 月 10 日发放的全量银行重置有效期至 12 月 11 日 06:00（北京时间），暂无新重置动静。"
   },
   "google": {
    "lastResetAt": "2026-12-06T06:05:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置",
    "probability24h": 15,
-   "probabilityReason": "TwitterAPI.io 仍额度耗尽（402），本轮全量回退 FinchView；_mohansolo 已核查无新帖，最新仍为 12月7日“软件工厂”帖；其余 Google 组账号因 FinchView 机器人墙冷却未核查；追踪站 gemini-resets.com 今日无重置，上次重置仍为 12月5日（北京时间 12月6日 06:05）。维持 15% 不变。",
+   "probabilityReason": "Grok 余额耗尽（402）走 FinchView 兜底；_mohansolo 已核查无新帖，最新仍为 12月7日“软件工厂”帖（已入库）；其余 Google 组账号因 FinchView 429/机器人墙进入冷却期（至 12月9日 15:29 北京时间）未核查；追踪站 gemini-resets.com 今日无重置，上次重置仍为 12月5日（北京时间 12月6日 06:05）。维持 15% 不变。",
    "summary": "Google 12月6日再次为全部 Antigravity 用户重置 Gemini 额度，Antigravity 周活跃用户达 500 万。"
   },
   "openai": {
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地",
    "probability24h": 15,
-   "probabilityReason": "TwitterAPI.io 仍额度耗尽（402），本轮全量回退 FinchView；thsottiaux、OpenAI 已核查无新帖，Tibo 最新仍为 12月8日“big”帖、OpenAI 最新为 Dots 全球上线帖，均已入库；OpenAIDevs、sama 等其余账号因 FinchView 429/机器人墙进入冷却期（至 12月9日 07:55）未核查；追踪站 codex-resets.com 最新重置仍为 12月3日 15:47。维持 15% 不变。",
+   "probabilityReason": "Grok 余额耗尽（402）走 FinchView 兜底；thsottiaux 已核查无新帖，最新仍为 12月8日“big”帖（已入库）；OpenAIDevs、OpenAI、sama 等其余账号因 FinchView 429/机器人墙进入冷却期（至 12月9日 15:29 北京时间）未核查；追踪站 codex-resets.com 最新重置仍为 12月3日 15:47。维持 15% 不变。",
    "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地，暂无新的重置承诺。"
   }
  },
- "updatedAt": "2026-12-08T20:49:44+08:00"
+ "updatedAt": "2026-12-08T21:25:00+08:00"
 }
