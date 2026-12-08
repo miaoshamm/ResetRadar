@@ -242,6 +242,27 @@
   "sourceUrl": "https://x.com/thsottiaux/status/2130179017429209463"
  },
  {
+  "id": "mohansolo-nano-banana-3-20261208",
+  "provider": "google",
+  "providerLabel": "Gemini / Antigravity",
+  "category": "person",
+  "author": "Varun Mohan",
+  "handle": "@_mohansolo",
+  "role": "Antigravity 负责人",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/1658293192549339138/V0Y7u33__200x200.jpg",
+  "publishedAt": "2026-12-08T12:00:00+08:00",
+  "summary": "Varun 宣布 Nano Banana 3 已向所有 Antigravity 套餐推出，图像与设计生成能力大幅提升，并藏有一个彩蛋。",
+  "originalText": "Nano banana 3 is rolling out to all plans of Antigravity with a nice easter egg 🍌 Enjoy generating some great images and designs, truly a step function improvement!",
+  "likes": 323,
+  "reposts": 14,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": null
+ },
+ {
   "id": "openaidevs-capture-plugin-install-20261207",
   "provider": "openai",
   "providerLabel": "ChatGPT / Codex",
@@ -2107,25 +2128,5 @@
   "sourceVerified": true,
   "sourceNote": "",
   "sourceUrl": null
- },
- {
-  "id": "claudeai-aws-ai-factories-20261203",
-  "provider": "anthropic",
-  "providerLabel": "Claude",
-  "category": "person",
-  "author": "Claude",
-  "handle": "@claudeai",
-  "role": "Claude 官方产品账号",
-  "avatarUrl": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_200x200.jpg",
-  "publishedAt": "2026-12-03T12:00:00+08:00",
-  "summary": "Claude 首次可通过 AWS AI Factories 在客户数据中心本地运行，提示词与输出不出内网；新模型将随 AWS 区域上线同步提供。",
-  "originalText": "Claude is now available on premises through AWS AI Factories in approved geographies. Organizations can run Claude in their own data centers, so prompts and outputs stay in their data centers. AWS builds and runs the infrastructure.",
-  "likes": 1800,
-  "reposts": 125,
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "sourceVerified": true,
-  "sourceNote": ""
  }
 ]
