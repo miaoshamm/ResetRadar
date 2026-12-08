@@ -1,5 +1,26 @@
 [
  {
+  "id": "thsottiaux-big-on-slack-20261208",
+  "provider": "openai",
+  "providerLabel": "Codex",
+  "category": "person",
+  "author": "Tibo",
+  "handle": "@thsottiaux",
+  "role": "ChatGPT / Codex",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+  "publishedAt": "2026-12-08T12:00:00+08:00",
+  "summary": "Tibo 发帖称有人在 Slack 上说“big”，他表示赞同，未提及具体事项，与重置无关。",
+  "originalText": "Someone said \"big\" on slack, and I agree",
+  "likes": 835,
+  "reposts": 22,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": null
+ },
+ {
   "id": "openaidevs-codex-capture-plugin-20261208",
   "provider": "openai",
   "providerLabel": "ChatGPT / Codex",
@@ -2086,25 +2107,5 @@
   "sourceVerified": true,
   "sourceNote": "",
   "sourceUrl": null
- },
- {
-  "id": "mohansolo-settings-search-20261203",
-  "provider": "google",
-  "providerLabel": "Gemini / Antigravity",
-  "category": "person",
-  "author": "Varun Mohan",
-  "handle": "@_mohansolo",
-  "role": "Antigravity 负责人",
-  "avatarUrl": "https://pbs.twimg.com/profile_images/1658293192549339138/V0Y7u33__200x200.jpg",
-  "publishedAt": "2026-12-03T12:00:00+08:00",
-  "summary": "Varun 称 Antigravity 新增的设置搜索是很好的体验改进，并称不会让设置复杂到只能这样用，预告明天还有更多更新。",
-  "originalText": "Very nice quality of life improvement for Antigravity! We won't make settings so complicated that this is the only way to use it though 🙂 Lots more to come tomorrow 👀",
-  "likes": 118,
-  "reposts": 3,
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "sourceVerified": true,
-  "sourceNote": ""
  }
 ]
