@@ -4,23 +4,23 @@
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
    "probability24h": 10,
-   "probabilityReason": "TwitterAPI.io 本轮 402 额度耗尽，全量回退 FinchView；ClaudeDevs、claudeai 已核查，最新为 Claude Code 桌面端改进与 QuickBooks 接入公告，均已入库，无重置内容；lydiahallie、AnthropicAI、bcherny、DarioAmodei、alexalbert__ 因 FinchView 429/机器人墙未核查；aireset.me 确认截至 12月7日 Anthropic 未宣布 11月10日之后的新的免费重置，免费全量重置有效期至 12月11日 06:00（北京时间）。维持 10% 不变。",
+   "probabilityReason": "Grok 本轮核查全部 Anthropic 组账号：ClaudeDevs、claudeai、lydiahallie、AnthropicAI、bcherny、DarioAmodei、alexalbert__ 均无新重置公告；第三方追踪提醒 11月10日的一次性免费全量重置将于 12月11日 06:00（北京时间）到期，并非新重置。维持 10% 不变。",
    "summary": "Anthropic 11 月 10 日发放的全量银行重置有效期至 12 月 11 日 06:00（北京时间），暂无新重置动静。"
   },
   "google": {
    "lastResetAt": "2026-12-06T06:05:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置",
    "probability24h": 15,
-   "probabilityReason": "TwitterAPI.io 本轮 402 额度耗尽，全量回退 FinchView；_mohansolo 已核查，最新为软件工厂感慨帖（已入库），无新重置；GoogleDeepMind、GeminiApp、GoogleAI、GoogleAIStudio、OfficialLoganK、demishassabis、sundarpichai 因 FinchView 429/机器人墙未核查；gemini-resets.com 确认今日（12月8日 UTC）无重置，上次为 12月5日。维持 15% 不变。",
+   "probabilityReason": "Grok 本轮核查全部 Google 组账号：Varun、GoogleDeepMind、GeminiApp、GoogleAI、GoogleAIStudio、Logan、Demis、Sundar 均无重置公告；第三方概率站预测本周 Antigravity 重置概率 75%，但无官方佐证，仅作传闻记录。维持 15% 不变。",
    "summary": "Google 12月6日再次为全部 Antigravity 用户重置 Gemini 额度，Antigravity 周活跃用户达 500 万。"
   },
   "openai": {
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地",
    "probability24h": 15,
-   "probabilityReason": "TwitterAPI.io 本轮 402 额度耗尽，全量回退 FinchView；FinchView 随后遇 429/机器人墙进入冷却（至 12月9日 07:55），thsottiaux、OpenAIDevs、OpenAI、sama、gdb、romainhuet 本轮未核查；aireset.me 与 limitdigest.com 交叉核对确认最新 Codex 重置仍为 12月3日 15:47，Tibo 此后未宣布新重置。维持 15% 不变。",
+   "probabilityReason": "Grok 本轮核查全部 OpenAI 组账号：Tibo、OpenAIDevs、OpenAI、sama、gdb、romainhuet 均无重置公告；两份第三方日报确认 Codex 自 12月3日后再无新的全量重置。维持 15% 不变。",
    "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地，暂无新的重置承诺。"
   }
  },
- "updatedAt": "2026-12-08T23:51:21+08:00"
+ "updatedAt": "2026-12-09T00:21:39+08:00"
 }
