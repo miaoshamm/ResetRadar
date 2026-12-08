@@ -4,23 +4,23 @@
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
    "probability24h": 10,
-   "probabilityReason": "Grok 余额耗尽（402）走 FinchView 兜底；已核查 claudeai 与 ClaudeDevs（最新均为 12月5日帖，已入库）、lydiahallie（最新仍为 12月4日视觉回归帖）；追踪站 claude-resets.com 最新重置仍为 11月10日银行重置，有效期至 12月11日 06:00（北京时间）。维持 10% 不变。",
+   "probabilityReason": "TwitterAPI.io 仍 402 额度耗尽不可用；FinchView 已核查 claudeai，最新帖仍为 12月5日个人财务全量上线，无重置相关；ClaudeDevs 本轮 FinchView 文本抓取超时、浏览器端又遇机器人墙（冷却至 23:55 UTC），未核查；追踪站 claude-resets.com 最新重置仍为 11月10日银行重置，有效期至 12月11日 06:00（北京时间）。维持 10% 不变。",
    "summary": "Anthropic 11 月 10 日发放的全量银行重置有效期至 12 月 11 日 06:00（北京时间），暂无新重置动静。"
   },
   "google": {
    "lastResetAt": "2026-12-06T06:05:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置",
    "probability24h": 15,
-   "probabilityReason": "Grok 余额耗尽（402）走 FinchView 兜底；已核查 _mohansolo（最新仍为 12月7日软件工厂帖）、GoogleDeepMind（最新为 CellGemma，已入库）、GeminiApp 与 OfficialLoganK（最新仍为 12月5日帖，无重置信号）；追踪站 gemini-resets.com 最新重置仍为 12月6日 06:05（北京时间）。维持 15% 不变。",
+   "probabilityReason": "TwitterAPI.io 仍 402 额度耗尽不可用；FinchView 已核查 _mohansolo，最新帖仍为 12月7日软件工厂帖，无新重置；追踪站 gemini-resets.com 最新重置仍为 12月6日 06:05（北京时间）。GoogleDeepMind、GeminiApp 等其余 Google 组账号因 FinchView 限流（429）本轮未核查。维持 15% 不变。",
    "summary": "Google 12月6日再次为全部 Antigravity 用户重置 Gemini 额度，Antigravity 周活跃用户达 500 万。"
   },
   "openai": {
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地",
    "probability24h": 15,
-   "probabilityReason": "Grok 余额耗尽（402）走 FinchView 兜底；已核查 thsottiaux（最新仍为 12月3日重置确认帖）、OpenAIDevs（新增 Capture 插件相关帖 3 条，无重置信号）、sama（最新仍为 12月7日 dot 省钱帖）；追踪站 codex-resets.site 今日无官方重置信号，上次重置仍为 12月3日 15:47（北京时间）。维持 15% 不变。",
+   "probabilityReason": "TwitterAPI.io 仍 402 额度耗尽不可用；FinchView 已核查 thsottiaux，最新帖仍为 12月3日重置确认帖，无新重置信号（另有一条未标注日期的 $1M 回复帖，未见重置相关，因无可核实日期未入库）；追踪站 codex-resets.site 今日无官方重置信号，上次重置仍为 12月3日 15:47（北京时间）。OpenAIDevs、OpenAI、sama 因 FinchView 限流（429）本轮未核查。维持 15% 不变。",
    "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地，暂无新的重置承诺。"
   }
  },
- "updatedAt": "2026-12-08T11:23:49+08:00"
+ "updatedAt": "2026-12-08T11:51:37+08:00"
 }
