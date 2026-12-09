@@ -4,23 +4,23 @@
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
    "probability24h": 10,
-   "probabilityReason": "本轮 Grok 核查 ClaudeDevs、claudeai、DarioAmodei，无重置公告；第三方倒计时称 11月10日银行免费完整重置有效期至 12月11日 06:00（北京时间），临近过期，仍待官方核验。维持 10% 不变。",
+   "probabilityReason": "本轮 Grok 核查 ClaudeDevs、claudeai、DarioAmodei 等账号，无重置公告；第三方重述 11月10日发放的免费完整重置将于 12月10日 14:00 PT（北京时间 12月11日 06:00）到期，提醒在到期前用掉；维持 10% 不变。",
    "summary": "Anthropic 11 月 10 日发放的全量银行重置有效期至 12 月 11 日 06:00（北京时间），暂无新重置动静。"
   },
   "google": {
    "lastResetAt": "2026-12-06T06:05:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置",
    "probability24h": 15,
-   "probabilityReason": "本轮 Grok 核查 _mohansolo 等 Google 账号，无重置公告，动态集中在 Nano Banana 3 发布；第三方追踪称 Antigravity 或在 CLI 加入 banked reset 手动兑换（未核验），有用户称未等到 Gemini 重置；最新重置仍为 12月6日 06:05。维持 15% 不变。",
+   "probabilityReason": "本轮 Grok 核查 _mohansolo 等 Google 账号，无重置公告，动态集中在 Nano Banana 3 发布与 Antigravity 上线；第三方称 Insiders 构建出现 banked reset 领取接口（未核验），另有未经核实的「Antigravity 上限提高 3 倍」说法与 API 限速解读相冲突；最新重置仍为 12月6日 06:05。维持 15% 不变。",
    "summary": "Google 12月6日再次为全部 Antigravity 用户重置 Gemini 额度，Antigravity 周活跃用户达 500 万。"
   },
   "openai": {
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地",
    "probability24h": 20,
-   "probabilityReason": "本轮 Grok 核查 thsottiaux、OpenAIDevs、OpenAI，无官方重置公告或承诺；第三方称群传「今晚额度一起重置」为瞎传，hajimetwi3 称周重置可能临近（传闻，未经官方核验）；距 12月3日重置已 6 天，临近周周期，维持 20% 不变。",
-   "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地；第三方追踪者称周重置可能临近，但暂无官方承诺。"
+   "probabilityReason": "本轮 Grok 核查 thsottiaux、OpenAIDevs、OpenAI 等账号，无官方重置公告或承诺；Tibo 称 Slack 上有人讲「big」但未提额度或重置；第三方付费重置机制解读与额度消耗过快的用户反馈不构成官方信号；距 12月3日重置已 6 天，临近周周期，维持 20% 不变。",
+   "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地；本轮无官方重置动静，距上次重置已 6 天、临近周周期。"
   }
  },
- "updatedAt": "2026-12-09T09:22:03+08:00"
+ "updatedAt": "2026-12-09T10:21:02+08:00"
 }
