@@ -4,23 +4,23 @@
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
    "probability24h": 10,
-   "probabilityReason": "本轮 Grok 余额耗尽（402）、FinchView 直连 403、TwitterAPI.io 额度仍耗尽；经浏览器通道核查 @ClaudeDevs、@claudeai 最新均为 12月9日异步工具/Explore 页面帖（已入库），无新重置信号；追踪站 claude-resets.com 确认最新重置仍为 11月10日银行重置，有效期至 12月11日 06:00（北京时间），维持 10% 不变。",
+   "probabilityReason": "本轮 TwitterAPI.io 仍 402 额度耗尽，FinchView 直连 Cloudflare 403；经浏览器通道核查 @ClaudeDevs、@claudeai 最新均为 12月9日异步工具/Explore 页面帖（已入库），无新重置信号；追踪站 claude-resets.com 确认最新重置仍为 11月10日银行重置，有效期至 12月11日 06:00（北京时间），维持 10% 不变。",
    "summary": "Anthropic 11 月 10 日发放的全量银行重置有效期至 12 月 11 日 06:00（北京时间），本轮核查未发现新动静。"
   },
   "google": {
    "lastResetAt": "2026-12-06T06:05:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置",
    "probability24h": 15,
-   "probabilityReason": "本轮 Grok 余额耗尽（402）、FinchView 直连 403、TwitterAPI.io 额度仍耗尽；经浏览器通道核查 @_mohansolo 最新仍为 Nano Banana 3 全量推出帖，追踪站 gemini-resets.com 确认最新 Gemini 重置仍为 12月6日 06:05（第 19 次）；距今约 4 天，维持 15% 不变。",
+   "probabilityReason": "本轮 TwitterAPI.io 仍 402 额度耗尽，FinchView 直连 Cloudflare 403；经浏览器通道核查 @_mohansolo 最新仍为 Nano Banana 3 全量推出帖，追踪站 gemini-resets.com 确认最新 Gemini 重置仍为 12月6日 06:05（第 19 次）；距今约 4 天，维持 15% 不变。",
    "summary": "Google 12月6日再次为全部 Antigravity 用户重置 Gemini 额度；本轮核查无新重置信号。"
   },
   "openai": {
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地",
    "probability24h": 20,
-   "probabilityReason": "本轮 Grok 余额耗尽（402）、FinchView 直连 403、TwitterAPI.io 额度仍耗尽；经浏览器通道核查 @thsottiaux 最新仍为 12月8日“big”帖，追踪站 codex-resets.site 显示无官方重置信号、距上次重置 6.6 天；上次 Codex 重置 12月3日、距今约 7 天，临近周周期，维持 20% 不变。",
+   "probabilityReason": "本轮 TwitterAPI.io 仍 402 额度耗尽，FinchView 直连 Cloudflare 403；经浏览器通道核查 @thsottiaux 最新仍为 12月8日“big”帖，无重置承诺或落地；追踪站 codex-resets.site 显示无官方重置信号、距上次重置 6.6 天；上次 Codex 重置 12月3日、距今约 7 天，临近周周期，维持 20% 不变。",
    "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地；本轮核查无新重置信号，距上次重置已约 7 天、临近周周期。"
   }
  },
- "updatedAt": "2026-12-10T05:24:03+08:00"
+ "updatedAt": "2026-12-10T05:52:00+08:00"
 }
