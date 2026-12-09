@@ -4,23 +4,23 @@
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
    "probability24h": 10,
-   "probabilityReason": "本轮 TwitterAPI.io 额度耗尽（全部 402），FinchView 核查 ClaudeDevs、claudeai 无新帖（最新分别为智能体框架反模式博文、QuickBooks 集成）；其余账号因 FinchView 429/机器人墙未核查；11月10日发放的免费完整重置将于 12月11日 06:00（北京时间）到期；维持 10% 不变。",
+   "probabilityReason": "本轮 Grok 核查 ClaudeDevs、claudeai、lydiahallie、AnthropicAI、DarioAmodei 均无额度重置公告；第三方称全员免费重置的说法实为 11月10日发放的那次，将于 12月11日 06:00（北京时间）到期；维持 10% 不变。",
    "summary": "Anthropic 11 月 10 日发放的全量银行重置有效期至 12 月 11 日 06:00（北京时间），暂无新重置动静。"
   },
   "google": {
    "lastResetAt": "2026-12-06T06:05:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置",
    "probability24h": 15,
-   "probabilityReason": "本轮 TwitterAPI.io 额度耗尽（全部 402），FinchView 核查 _mohansolo 无新帖（最新为 12月9日 Nano Banana 3 全量上线，已入库）；GeminiApp 等其余账号因 FinchView 429/机器人墙未核查；第三方用户称昨日再次重置的传闻互相矛盾、官方无公告；最新重置仍为 12月6日 06:05，距今 3 天，维持 15% 不变。",
-   "summary": "Google 12月6日再次为全部 Antigravity 用户重置 Gemini 额度，Antigravity 周活跃用户达 500 万。"
+   "probabilityReason": "本轮 Grok 核查 _mohansolo、GoogleDeepMind、GeminiApp 等均无重置公告，Nano Banana 3 已全面上线；第三方用户称今日 Pro 额度见底后大家都得到一次重置，官方无公告、与昨日传闻同样待核验；最新重置仍为 12月6日 06:05，距今 3 天，维持 15% 不变。",
+   "summary": "Google 12月6日再次为全部 Antigravity 用户重置 Gemini 额度，Antigravity 周活跃用户达 500 万；Nano Banana 3 已全面上线。"
   },
   "openai": {
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地",
    "probability24h": 20,
-   "probabilityReason": "本轮 TwitterAPI.io 额度耗尽（全部 402），FinchView 核查 thsottiaux 无新帖（最新仍为 12月8日“big on slack”）；OpenAIDevs、OpenAI、sama 因 FinchView 429/机器人墙未核查；距 12月3日重置已 6 天，临近周周期，维持 20% 不变。",
+   "probabilityReason": "本轮 Grok 核查 thsottiaux、OpenAI、OpenAIDevs、sama 均无额度重置公告（最新为 12月8日 Tibo 的 Slack 含糊预告）；第三方追踪账号称 Pro 100/500 额度翻倍、ChatGPT 与 Codex 共用额度池，待核验；距 12月3日重置已 6 天，临近周周期，维持 20% 不变。",
    "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地；本轮无官方重置动静，距上次重置已 6 天、临近周周期。"
   }
  },
- "updatedAt": "2026-12-09T13:51:50+08:00"
+ "updatedAt": "2026-12-09T14:21:03+08:00"
 }
