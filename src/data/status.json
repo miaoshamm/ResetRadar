@@ -4,23 +4,23 @@
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
    "probability24h": 10,
-   "probabilityReason": "本轮 TwitterAPI.io 额度耗尽（402）不可用；FinchView 核查 @claudeai：最新为 12月8日 QuickBooks 相关帖，无新重置信号；@ClaudeDevs 因 FinchView 机器人墙/冷却未核查；claudereset.org 显示今日无重置公告，11月10日发放的全量银行重置有效期至 12月11日 06:00（北京时间），维持 10% 不变。",
+   "probabilityReason": "本轮 Grok 余额耗尽（402）不可用；FinchView 核查 @claudeai：最新为 12月8日 QuickBooks 相关帖，无新重置信号；@ClaudeDevs 遭 429 限流后触发机器人墙未核查；aireset.me 显示今日无重置公告，11月10日发放的全量银行重置有效期至 12月11日 06:00（北京时间），维持 10% 不变。",
    "summary": "Anthropic 11 月 10 日发放的全量银行重置有效期至 12 月 11 日 06:00（北京时间），本轮核查未发现新动静。"
   },
   "google": {
    "lastResetAt": "2026-12-06T06:05:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置",
    "probability24h": 15,
-   "probabilityReason": "本轮 TwitterAPI.io 额度耗尽（402）不可用；FinchView 核查 @_mohansolo：最新仍为 12月8日 Nano Banana 3 帖，无新重置信号；gemini-resets.com 显示今日无重置，最新重置仍为 12月6日 06:05，距今约 3.8 天，维持 15% 不变。",
+   "probabilityReason": "本轮 Grok 余额耗尽（402）不可用；FinchView 核查 @_mohansolo 遭 429 限流后触发机器人墙、冷却至 12月10日 19:25（北京时间）未核查；aireset.me 确认最新 Gemini 重置仍为 12月6日 06:05，距今约 3.6 天，维持 15% 不变。",
    "summary": "Google 12月6日再次为全部 Antigravity 用户重置 Gemini 额度；本轮核查无新动静，追踪站显示今日无重置。"
   },
   "openai": {
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地",
    "probability24h": 20,
-   "probabilityReason": "本轮 TwitterAPI.io 额度耗尽（402）不可用；FinchView 核查 @thsottiaux：最新仍为 12月8日「big on slack」帖，无新重置信号；codex-resets.site 今日无官方重置信号，上次重置 12月3日已 6 天、临近周周期，维持 20% 不变。",
+   "probabilityReason": "本轮 Grok 余额耗尽（402）不可用；FinchView 核查 @thsottiaux：最新仍为 12月8日「big on slack」帖，无新重置信号；aireset.me（今日 09:05 北京时间核查）确认最新 Codex 重置仍为 12月3日，上次重置已 6 天、临近周周期，维持 20% 不变。",
    "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地；本轮核查无新重置信号，距上次重置已 6 天、临近周周期。"
   }
  },
- "updatedAt": "2026-12-09T22:53:00+08:00"
+ "updatedAt": "2026-12-09T23:21:00+08:00"
 }
