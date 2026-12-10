@@ -1,5 +1,26 @@
 [
  {
+  "id": "claudeai-changelog-20261210",
+  "provider": "anthropic",
+  "providerLabel": "Claude",
+  "category": "person",
+  "author": "Claude",
+  "handle": "@claudeai",
+  "role": "Claude 官方产品账号",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_200x200.jpg",
+  "publishedAt": "2026-12-10T12:00:00+08:00",
+  "summary": "Claude 推出统一 changelog，可在一处查看 Claude 应用、Claude Code 与 Claude Platform 的更新，并可按产品或发布阶段筛选、订阅 RSS。",
+  "originalText": "Claude now has a changelog.\n\nSee what's new across the Claude apps, Claude Code, and the Claude Platform in one place. Filter by product or launch stage, or subscribe by RSS.",
+  "likes": 2000,
+  "reposts": 106,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": null
+ },
+ {
   "id": "thsottiaux-big-slack-20261210",
   "provider": "openai",
   "providerLabel": "OpenAI",
@@ -2152,27 +2173,5 @@
   "sourceVerified": true,
   "sourceNote": "",
   "sourceUrl": "https://x.com/GeminiApp/status/2130354931924148633"
- },
- {
-  "likes": 0,
-  "reposts": 0,
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "sourceVerified": true,
-  "sourceNote": "",
-  "timeVerified": true,
-  "id": "sundarpichai-nano-banana-3-20261209",
-  "provider": "google",
-  "providerLabel": "Gemini / Antigravity",
-  "category": "person",
-  "author": "Sundar Pichai",
-  "handle": "@sundarpichai",
-  "role": "Google CEO",
-  "avatarUrl": "https://pbs.twimg.com/profile_images/2051799620062429184/AL8CoAUG_200x200.jpg",
-  "publishedAt": "2026-12-09T01:30:00+08:00",
-  "summary": "Sundar Pichai 介绍 Nano Banana 3 的局部编辑、透明背景、HEX 颜色与字体、跨轮角色一致等能力，已在 Gemini App 与搜索中推出。",
-  "originalText": "Nano Banana 3 brings local edits, transparent backgrounds, HEX colors and fonts, and consistent characters across turns — rolling out in the Gemini app and Search.",
-  "sourceUrl": "https://x.com/sundarpichai/status/2130354457565421885"
  }
 ]
