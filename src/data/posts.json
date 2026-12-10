@@ -42,6 +42,27 @@
   "sourceUrl": null
  },
  {
+  "id": "thsottiaux-big-slack-20261210",
+  "provider": "openai",
+  "providerLabel": "OpenAI",
+  "category": "person",
+  "author": "Tibo",
+  "handle": "@thsottiaux",
+  "role": "ChatGPT / Codex",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+  "publishedAt": "2026-12-10T12:00:00+08:00",
+  "summary": "Tibo 称 Slack 里有人说“big”，他表示赞同，未说明具体内容。",
+  "originalText": "Someone said \"big\" on slack, and I agree",
+  "likes": 6900,
+  "reposts": 179,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": null
+ },
+ {
   "id": "river-yang-antigravity-reset-claim-20261209",
   "provider": "google",
   "providerLabel": "Gemini / Antigravity",
@@ -2151,27 +2172,5 @@
   "sourceNote": "传闻待核验：第三方用户称 Google 同一周内重置了所有人的 Gemini 额度两次，无官方佐证。",
   "sourceUrl": "https://x.com/lloydjf7/status/2130311772007735405",
   "timeVerified": true
- },
- {
-  "likes": 0,
-  "reposts": 0,
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "sourceVerified": false,
-  "sourceNote": "第三方追踪线索待核验：社区反馈称 Antigravity 额外重置后倒计时重计为完整 7 天，官方更新日志未说明",
-  "timeVerified": true,
-  "id": "ymtuanlive-antigravity-reset-timer-20261208",
-  "provider": "google",
-  "providerLabel": "Gemini / Antigravity",
-  "category": "person",
-  "author": "ymtuanlive",
-  "handle": "@ymtuanlive",
-  "role": "第三方账号",
-  "avatarUrl": "",
-  "publishedAt": "2026-12-08T22:40:00+08:00",
-  "summary": "第三方账号转述社区反馈：Antigravity 额外重置时，有用户剩余约 50%、距刷新还有 2 天，补满后倒计时被重计为完整 7 天，官方更新日志未说明。",
-  "originalText": "Community feedback: when Antigravity grants an extra reset, one user had about 50% left with 2 days to refresh — after the top-up the countdown restarted as a full 7 days; the official changelog doesn't explain this.",
-  "sourceUrl": "https://x.com/ymtuanlive/status/2130311570991575181"
  }
 ]
