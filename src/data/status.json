@@ -4,23 +4,23 @@
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
    "probability24h": 10,
-   "probabilityReason": "本轮 TwitterAPI.io 仍 402 额度耗尽，FinchView 读到 @ClaudeDevs：12月10日发托管代理自动模式支持自定义工具帖（已入库），@claudeai 遇机器人墙未核查，均无重置信号；11月10日银行重置有效期至 12月11日 06:00（北京时间），维持 10% 不变。",
+   "probabilityReason": "本轮 FinchView 核查 @claudeai（最新为 12月9日 Explore 页面发布帖，已入库）、@lydiahallie（最新为 12月9日转发 Explore 帖，已入库）无重置信号；@ClaudeDevs 遇 429/机器人墙未核查；11月10日银行重置有效期至 12月11日 06:00（北京时间），维持 10% 不变。",
    "summary": "Anthropic 11 月 10 日发放的全量银行重置有效期至 12 月 11 日 06:00（北京时间），本轮核查未发现新动静。"
   },
   "google": {
    "lastResetAt": "2026-12-06T06:05:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置",
    "probability24h": 15,
-   "probabilityReason": "本轮 TwitterAPI.io 仍 402 额度耗尽，FinchView 读到 @_mohansolo 后触发 429/机器人墙（冷却至 11:53）：Varun 最新为 12月9日转发 Logan 的 Ultra 跨平台试点帖，无重置信号；追踪站 gemini-resets.com 确认今日无重置、最新仍为 12月5日（Varun 发帖），12月5日重置后 7 天计时器约在 12月12日到期，维持 15% 不变。",
+   "probabilityReason": "本轮 FinchView 核查 @_mohansolo（最新为 12月9日转发 Logan 的 Ultra 跨平台试点帖与 12月8日 Nano Banana 3 帖，均已入库）、@GeminiApp、@GoogleDeepMind（最新均为 Nano Banana 3 相关，已入库）无重置信号；追踪站 gemini-resets.com 确认今日无重置、最新仍为 12月5日（Varun 发帖，12月6日 06:05 落地），距今约 4 天，维持 15% 不变。",
    "summary": "Google 12月6日再次为全部 Antigravity 用户重置 Gemini 额度；本轮核查无新重置信号。"
   },
   "openai": {
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地",
    "probability24h": 20,
-   "probabilityReason": "本轮 TwitterAPI.io 仍 402 额度耗尽，FinchView 读到 @thsottiaux 后触发 429/机器人墙（冷却至 11:53）：Tibo 最新仍为 12月8日“big”帖（GPT-6.3 传闻，非重置承诺），无重置信号；追踪站 codexlimits.com / quotawire.com 确认最新 Codex 重置仍为 12月3日，距今约 7 天、临近平均间隔 8.2 天，维持 20% 不变。",
+   "probabilityReason": "本轮 Grok 用量余额耗尽（402，登录态正常、非登录过期），FinchView 核查 @thsottiaux（最新仍为 12月8日“big”帖）、@OpenAIDevs（最新为 12月9日 M5Stack/Codex 硬件帖，均已入库）无重置信号；@OpenAI 遇 429/机器人墙未核查；追踪站 codexlimits.com 确认最新 Codex 重置仍为 12月3日（检测值 07:27 UTC），距今约 7 天、临近平均间隔 8.2 天，维持 20% 不变。",
    "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地；本轮核查无新重置信号，距上次重置已约 7 天。"
   }
  },
- "updatedAt": "2026-12-10T09:51:37+08:00"
+ "updatedAt": "2026-12-10T10:27:00+08:00"
 }
