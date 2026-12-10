@@ -4,23 +4,23 @@
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
    "probability24h": 10,
-   "probabilityReason": "Grok Build 用量余额耗尽（402）不可用，本轮回退 FinchView；@ClaudeDevs、@lydiahallie、@claudeai、@AnthropicAI、@bcherny、@DarioAmodei、@alexalbert__ 本轮未核查（FinchView 429/冷却至 19:25）；aireset.me 显示 Claude 免费全量重置将于北京时间 12月11日 06:00 到期，维持 10% 不变。",
+   "probabilityReason": "TwitterAPI.io 额度耗尽（Credits is not enough），本轮全量回退 FinchView；核查 @ClaudeDevs 无新动态（最新两条 12月10日自动模式帖已入库）；@claudeai、@lydiahallie、@AnthropicAI、@bcherny、@DarioAmodei、@alexalbert__ 本轮未核查（FinchView 429）；aireset.me 显示 Claude 免费全量重置将于北京时间 12月11日 06:00 到期，维持 10% 不变。",
    "summary": "Anthropic 11 月 10 日发放的全量银行重置有效期至 12 月 11 日 06:00（北京时间），本轮核查未发现新动静。"
   },
   "google": {
    "lastResetAt": "2026-12-06T06:05:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置",
    "probability24h": 15,
-   "probabilityReason": "Grok Build 用量余额耗尽（402）不可用，本轮回退 FinchView；核查 @_mohansolo 无新动态（最新仍为 12月9日转发 Logan Ultra 跨 harness 试点帖，12月8日 Nano Banana 3 帖已入库）；aireset.me 交叉核对最新重置仍为 12月5日（12月6日 06:05 北京时间落地），距上次重置约 4 天；其余 Google 组账号本轮未核查（FinchView 429/冷却至 19:25），维持 15% 不变。",
+   "probabilityReason": "TwitterAPI.io 额度耗尽（Credits is not enough），本轮全量回退 FinchView；核查 @_mohansolo 无新动态（最新仍为 12月9日转发 Logan Ultra 跨 harness 试点帖，12月8日 Nano Banana 3 帖已入库）；aireset.me 交叉核对最新重置仍为 12月5日（12月6日 06:05 北京时间落地），距上次重置约 4 天；其余 Google 组账号本轮未核查（FinchView 429），维持 15% 不变。",
    "summary": "Google 12月6日再次为全部 Antigravity 用户重置 Gemini 额度；本轮核查无新重置信号。"
   },
   "openai": {
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地",
    "probability24h": 20,
-   "probabilityReason": "Grok Build 用量余额耗尽（402）不可用，本轮回退 FinchView；核查 @thsottiaux 无新动态（最新仍为 12月10日“big”帖，已入库）；aireset.me 交叉核对最新重置仍为 12月3日，Tibo 此后未再宣布重置，距上次重置约 7 天、临近平均间隔 8.2 天；@OpenAIDevs、@sama、@gdb、@romainhuet、@OpenAI 本轮未核查（FinchView 429/冷却至 19:25），维持 20% 不变。",
+   "probabilityReason": "TwitterAPI.io 额度耗尽（Credits is not enough），本轮全量回退 FinchView；核查 @thsottiaux 无新动态（最新仍为 12月10日“big”帖，已入库）；aireset.me 交叉核对最新重置仍为 12月3日，Tibo 此后未再宣布重置，距上次重置约 7 天、临近平均间隔 8.2 天；@OpenAIDevs、@sama、@gdb、@romainhuet、@OpenAI 本轮未核查（FinchView 429），维持 20% 不变。",
    "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地；本轮核查无新重置信号，距上次重置已约 7 天。"
   }
  },
- "updatedAt": "2026-12-10T16:25:00+08:00"
+ "updatedAt": "2026-12-10T16:48:00+08:00"
 }
