@@ -766,6 +766,27 @@
   "reposts": 1
  },
  {
+  "provider": "openai",
+  "providerLabel": "ChatGPT / Codex",
+  "category": "person",
+  "author": "OpenAI",
+  "handle": "@OpenAI",
+  "role": "OpenAI 官方",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+  "publishedAt": "2026-12-09T12:00:00+08:00",
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": null,
+  "id": "openai-chatgpt-energy-water-report-20261209",
+  "summary": "OpenAI 发布技术报告，披露回答一次典型 ChatGPT 或 Codex 查询的能耗、水耗与温室气体排放。",
+  "originalText": "We've gotten a lot of questions about how much power and water ChatGPT uses to answer your questions. So we studied it—and we've published a full technical report on the energy, water, and greenhouse gas emissions used to answer a typical ChatGPT or Codex query.",
+  "likes": 18500,
+  "reposts": 1700
+ },
+ {
   "likes": 0,
   "reposts": 0,
   "liked": false,
@@ -2150,27 +2171,5 @@
   "sourceVerified": true,
   "sourceNote": "",
   "sourceUrl": "https://x.com/OpenAIDevs/status/2130315899538477110"
- },
- {
-  "id": "lloydjf7-gemini-reset-twice-week-20261209",
-  "provider": "google",
-  "providerLabel": "Gemini / Antigravity",
-  "category": "person",
-  "author": "Lloyd Jose Fernandez",
-  "handle": "@lloydjf7",
-  "role": "第三方用户",
-  "avatarUrl": "",
-  "publishedAt": "2026-12-08T22:41:00+08:00",
-  "summary": "第三方用户称 Google 同一周内重置了所有人的 Gemini 额度两次。",
-  "originalText": "google reset everyone's gemini quota twice in the same week.",
-  "likes": 0,
-  "reposts": 0,
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "sourceVerified": false,
-  "sourceNote": "传闻待核验：第三方用户称 Google 同一周内重置了所有人的 Gemini 额度两次，无官方佐证。",
-  "sourceUrl": "https://x.com/lloydjf7/status/2130311772007735405",
-  "timeVerified": true
  }
 ]
