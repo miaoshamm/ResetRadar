@@ -4,23 +4,23 @@
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
    "probability24h": 10,
-   "probabilityReason": "Grok 登录已过期；FinchView 触发机器人墙冷却至今日 20:22，@ClaudeDevs 页面显示无帖子可显示；公开搜索交叉核对无新重置信号，11月10日发放的免费全量重置已于 12月10日 14:00（太平洋时间）到期。距上次重置已逾一月，无新重置信号，维持 10% 不变。",
+   "probabilityReason": "TwitterAPI.io 额度耗尽（402），FinchView 兜底 @ClaudeDevs 与 @claudeai 页面显示无帖子可显示、其余 Anthropic 账号因 FinchView 429 未核查；公开搜索交叉核对无新重置信号，11月10日发放的免费全量重置已于 12月10日 14:00（太平洋时间）到期。距上次重置已逾一月，无新重置信号，维持 10% 不变。",
    "summary": "Anthropic 11月10日发放的免费全量重置已于 12月10日到期；本轮数据源受限，无新重置动静。"
   },
   "google": {
    "lastResetAt": "2026-12-06T06:05:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置",
    "probability24h": 15,
-   "probabilityReason": "Grok 登录已过期；FinchView 触发机器人墙冷却至今日 20:22，@_mohansolo 页面未能读取；公开搜索交叉核对无新重置信号，最新仍为 12月5日 Varun Mohan 宣布的 500 万周活用户全量重置（12月6日 06:05 落地）。距上次重置约 5 天，无新重置承诺线索，维持 15% 不变。",
+   "probabilityReason": "TwitterAPI.io 额度耗尽（402），FinchView 兜底 @_mohansolo 页面显示无帖子可显示、其余 Google 账号因 FinchView 429 未核查；公开搜索交叉核对无新重置信号，最新仍为 12月5日 Varun Mohan 宣布的 500 万周活用户全量重置（12月6日 06:05 落地）。距上次重置约 5 天，无新重置承诺线索，维持 15% 不变。",
    "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；本轮数据源受限，交叉核对无新重置信号。"
   },
   "openai": {
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地",
    "probability24h": 20,
-   "probabilityReason": "Grok 登录已过期（需用户重新设备码登录）；FinchView 再次触发机器人墙、冷却至今日 20:22 北京时间，@thsottiaux 与 @ClaudeDevs 页面显示无帖子可显示；第三方追踪站交叉核对（rss.bz 最后核查 12月11日 03:38）无新重置信号，下一次重置未公布时间表。距上次 Codex 全局重置（12月3日 15:47）约 8 天，无新重置承诺线索，维持 20% 不变。",
+   "probabilityReason": "TwitterAPI.io 额度耗尽（402），FinchView 兜底 @thsottiaux 返回 404、其余 OpenAI 账号遇 404/429 未能读取；公开搜索交叉核对无新重置信号，下一次重置未公布时间表。距上次 Codex 全局重置（12月3日 15:47）约 8 天，无新重置承诺线索，维持 20% 不变。",
    "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地；本轮数据源受限，交叉核对无新重置信号。"
   }
  },
- "updatedAt": "2026-12-11T07:25:00+08:00"
+ "updatedAt": "2026-12-11T07:48:00+08:00"
 }
