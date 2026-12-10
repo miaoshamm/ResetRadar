@@ -4,23 +4,23 @@
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
    "probability24h": 10,
-   "probabilityReason": "本轮 TwitterAPI.io 仍返回 402（免费额度自 12月5日起耗尽，未充值），主通道不可用；FinchView 核查 @ClaudeDevs、@claudeai 无新动态（最新仍为 12月10日托管代理自动模式帖与 12月9日 Explore 帖，均已入库）；11月10日银行重置有效期至 12月11日 06:00（北京时间），@lydiahallie、@AnthropicAI、@bcherny、@DarioAmodei、@alexalbert__ 本轮未核查，维持 10% 不变。",
+   "probabilityReason": "本轮 Grok Build 用量余额耗尽（402），主通道不可用；FinchView 核查 @ClaudeDevs、@claudeai 无新动态（最新仍为 12月10日托管代理自动模式帖与 12月9日 Explore 帖，均已入库）；11月10日银行重置有效期至 12月11日 06:00（北京时间），@lydiahallie、@AnthropicAI、@bcherny、@DarioAmodei、@alexalbert__ 本轮因 FinchView 限流未核查，维持 10% 不变。",
    "summary": "Anthropic 11 月 10 日发放的全量银行重置有效期至 12 月 11 日 06:00（北京时间），本轮核查未发现新动静。"
   },
   "google": {
    "lastResetAt": "2026-12-06T06:05:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置",
    "probability24h": 15,
-   "probabilityReason": "本轮 TwitterAPI.io 仍返回 402（免费额度自 12月5日起耗尽，未充值），主通道不可用；FinchView 核查 @_mohansolo 无新动态（最新为 12月9日转发 Ultra 跨 harness 试点帖，12月8日 Nano Banana 3 帖已入库），追踪站 gemini-resets.com 确认今日无重置、最新仍为 12月5日（Varun 发帖，12月6日 06:05 落地），距今约 4 天；@GoogleDeepMind、@GeminiApp、@GoogleAI、@GoogleAIStudio、@OfficialLoganK、@demishassabis、@sundarpichai 本轮未核查，维持 15% 不变。",
+   "probabilityReason": "本轮 Grok Build 用量余额耗尽（402），主通道不可用；FinchView 核查 @_mohansolo 无新动态（最新仍为 12月9日转发 Logan Ultra 跨 harness 试点帖，12月8日 Nano Banana 3 帖已入库），距 12月6日 Gemini 全量重置约 4 天；@GeminiApp、@GoogleDeepMind、@GoogleAI、@GoogleAIStudio、@OfficialLoganK、@demishassabis、@sundarpichai 本轮因 FinchView 限流未核查，维持 15% 不变。",
    "summary": "Google 12月6日再次为全部 Antigravity 用户重置 Gemini 额度；本轮核查无新重置信号。"
   },
   "openai": {
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地",
    "probability24h": 20,
-   "probabilityReason": "本轮 TwitterAPI.io 仍返回 402（免费额度自 12月5日起耗尽，未充值），主通道不可用；FinchView 核查 @thsottiaux 无新动态（最新仍为 12月10日“big”帖，已入库），追踪站 codexlimits.com 确认最新 Codex 重置仍为 12月3日，距今约 7 天、临近平均间隔 8.2 天；@OpenAIDevs、@OpenAI、@sama、@gdb、@romainhuet 本轮未核查，维持 20% 不变。",
+   "probabilityReason": "本轮 Grok Build 用量余额耗尽（402），主通道不可用；FinchView 逐个核查 @thsottiaux、@OpenAIDevs、@OpenAI 无新动态（最新仍为 12月10日 Tibo“big”帖、12月9日 M5Stack 与能耗报告帖，均已入库），距 12月3日 Codex 重置已约 7 天、临近平均间隔 8.2 天；@sama、@gdb、@romainhuet 本轮因 FinchView 限流未核查，维持 20% 不变。",
    "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地；本轮核查无新重置信号，距上次重置已约 7 天。"
   }
  },
- "updatedAt": "2026-12-10T13:49:53+08:00"
+ "updatedAt": "2026-12-10T14:29:35+08:00"
 }
