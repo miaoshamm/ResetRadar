@@ -4,23 +4,23 @@
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
    "probability24h": 10,
-   "probabilityReason": "Grok 核查 Anthropic 组 7 个账号：24 小时内无额度重置公告；新增 Explore、Managed Agents 异步工具等产品动态；Claude 免费全量重置将于北京时间 12月11日 06:00 到期，维持 10% 不变。",
+   "probabilityReason": "TwitterAPI.io 额度耗尽（402）；FinchView 核查 @claudeai：最新为 Explore 上线帖（已收录），无新重置动态；@ClaudeDevs 等因 FinchView 机器人墙未核查；Claude 免费全量重置将于北京时间 12月11日 06:00 到期，维持 10% 不变。",
    "summary": "Anthropic 11 月 10 日发放的全量银行重置有效期至 12 月 11 日 06:00（北京时间），本轮核查未发现新动静。"
   },
   "google": {
    "lastResetAt": "2026-12-06T06:05:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置",
    "probability24h": 15,
-   "probabilityReason": "Grok 额度耗尽（402）后 Google 组改走 FinchView：@_mohansolo 最新仍为 12月9日转发 Logan 的 Ultra 跨 harness 试点帖，@OfficialLoganK 最新同为 12月9日该帖，无新重置；@GeminiApp、@GoogleDeepMind 本轮未核查（FinchView 冷却至 19:25）；aireset.me 最新重置仍为 12月5日（12月6日 06:05 落地），距上次重置约 4 天，维持 15% 不变。",
+   "probabilityReason": "TwitterAPI.io 额度耗尽（402）；FinchView 核查 @_mohansolo：最新仍为 12月9日转发 Logan 的 Ultra 跨 harness 试点帖，无新重置；其余 Google 组账号因 FinchView 429/机器人墙未核查；aireset.me 交叉核对最新重置仍为 12月5日 22:05 UTC（12月6日 06:05 落地），距上次重置约 4 天，维持 15% 不变。",
    "summary": "Google 12月6日再次为全部 Antigravity 用户重置 Gemini 额度；本轮核查无新重置信号。"
   },
   "openai": {
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地",
    "probability24h": 20,
-   "probabilityReason": "Grok 恢复可用，核查 OpenAI 组 6 个账号：24 小时内无额度重置公告；新增 5 条产品动态（GPT-6.2 Cyber、Factory 免费、Codex 社区一周年、能耗报告、Mazda Astra）；aireset.me 交叉核对最新重置仍为 12月3日，距上次重置约 7 天，维持 20% 不变。",
+   "probabilityReason": "TwitterAPI.io 额度耗尽（402），本轮全量回退 FinchView；FinchView 随后触发 429/机器人墙，@thsottiaux、@OpenAI、@OpenAIDevs 等未核查（冷却至 12月11日 15:57）；aireset.me 交叉核对：Tibo 最新重置确认仍为 12月3日 15:47，未宣布新重置；距上次重置约 7 天，维持 20% 不变。",
    "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地；本轮核查无新重置信号，距上次重置已约 7 天。"
   }
  },
- "updatedAt": "2026-12-10T17:24:10+08:00"
+ "updatedAt": "2026-12-10T17:53:00+08:00"
 }
