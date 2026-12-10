@@ -4,23 +4,23 @@
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
    "probability24h": 10,
-   "probabilityReason": "TwitterAPI.io 额度耗尽（402），FinchView 遇机器人墙冷却至今日 15:57，21 个监控账号本轮均未核查；公开重置追踪站交叉核对无新信号。11月10日发放的免费全量重置将于今日 06:00（北京时间）到期，无新重置信号，维持 10% 不变。",
+   "probabilityReason": "Grok 余额耗尽（402）无法搜索，FinchView 429 限流后进入冷却（至今日 20:22），本轮 7 个 Anthropic 监控账号均未核查；网页交叉核对无新重置信号。11月10日发放的免费全量重置将于今日 06:00（北京时间）到期，无新重置信号，维持 10% 不变。",
    "summary": "Anthropic 11月10日发放的免费全量重置有效期至今日 06:00（北京时间）；本轮数据源受限，无新重置动静。"
   },
   "google": {
    "lastResetAt": "2026-12-06T06:05:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置",
    "probability24h": 15,
-   "probabilityReason": "TwitterAPI.io 额度耗尽（402），FinchView 遇机器人墙冷却至今日 15:57，21 个监控账号本轮均未核查；公开重置追踪站交叉核对无新信号。距上次 Antigravity Gemini 额度重置（12月6日 06:05）约 5 天，无新重置承诺线索，维持 15% 不变。",
-   "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；本轮数据源受限，追踪站交叉核对无新重置信号。"
+   "probabilityReason": "Grok 余额耗尽（402）无法搜索，FinchView 429 限流后进入冷却（至今日 20:22），本轮 8 个 Google 监控账号均未核查；网页交叉核对无新重置信号，仅有 12月5日已知的 Gemini 全量重置报道。距上次 Antigravity Gemini 额度重置（12月6日 06:05）约 5 天，无新重置承诺线索，维持 15% 不变。",
+   "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；本轮数据源受限，交叉核对无新重置信号。"
   },
   "openai": {
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地",
    "probability24h": 20,
-   "probabilityReason": "TwitterAPI.io 额度耗尽（402），FinchView 遇机器人墙冷却至今日 15:57，21 个监控账号本轮均未核查；公开重置追踪站交叉核对无新信号。距上次 Codex 全局重置（12月3日 15:47）约 8 天，无新重置承诺线索，维持 20% 不变。",
-   "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地；本轮数据源受限，追踪站交叉核对无新重置信号。"
+   "probabilityReason": "Grok 余额耗尽（402）无法搜索，FinchView 429 限流后进入冷却（至今日 20:22），本轮仅核查 @thsottiaux 与 @OpenAIDevs 两账号，均无新帖；网页交叉核对无新重置信号。距上次 Codex 全局重置（12月3日 15:47）约 8 天，无新重置承诺线索，维持 20% 不变。",
+   "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地；本轮数据源受限，交叉核对无新重置信号。"
   }
  },
- "updatedAt": "2026-12-11T03:48:54+08:00"
+ "updatedAt": "2026-12-11T04:23:00+08:00"
 }
