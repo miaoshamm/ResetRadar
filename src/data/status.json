@@ -4,23 +4,23 @@
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
    "probability24h": 10,
-   "probabilityReason": "@claudeai 最新帖为推出统一 changelog，未提重置；Claude 免费全量重置将于北京时间 12月11日 06:00 到期，维持 10% 不变。",
+   "probabilityReason": "Grok 未登录（需重新设备码登录）；FinchView 兜底核查 @claudeai（最新统一 changelog 帖已入库）与 @ClaudeDevs（最新自动模式自定义工具帖已入库），无新重置信号；Claude 免费全量重置将于北京时间 12月11日 06:00 到期，维持 10% 不变。",
    "summary": "Anthropic 11月10日发放的免费全量重置有效期至 12月11日 06:00（北京时间）；本轮核查未发现新重置动静。"
   },
   "google": {
    "lastResetAt": "2026-12-06T06:05:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置",
    "probability24h": 15,
-   "probabilityReason": "Varun 最新帖仍为 Ultra 订阅可用于其他主流 harness，未提额度重置；距上次 Antigravity Gemini 额度重置（12月6日 06:05）约 5 天，维持 15% 不变。",
+   "probabilityReason": "Grok 未登录；FinchView 兜底核查 @_mohansolo（最新仍为 12月9日 Logan Ultra 试点转发，已入库），无新重置信号；其余 Google 组账号本轮未核查（FinchView 429 限流，冷却至北京时间 12月11日 20:22）；距上次 Antigravity Gemini 额度重置（12月6日 06:05）约 5 天，维持 15% 不变。",
    "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；本轮核查无新重置信号。"
   },
   "openai": {
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地",
    "probability24h": 20,
-   "probabilityReason": "Tibo 最新帖仍为 12月10日称 Slack 里有人说“big”，未提重置或承诺；距上次 Codex 全局重置（12月3日 15:47）约 7 天多，维持 20% 不变。",
+   "probabilityReason": "Grok 未登录；FinchView 兜底核查 @thsottiaux（最新仍为 12月10日 Slack“big”帖，已入库），无新重置信号；@OpenAI、@GeminiApp 等其余账号本轮未核查（FinchView 429 限流，冷却至北京时间 12月11日 20:22）；距上次 Codex 全局重置（12月3日 15:47）约 7 天多，维持 20% 不变。",
    "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地；本轮核查无新重置信号。"
   }
  },
- "updatedAt": "2026-12-11T00:48:00+08:00"
+ "updatedAt": "2026-12-11T01:21:00+08:00"
 }
