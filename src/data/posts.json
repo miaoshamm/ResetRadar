@@ -1099,6 +1099,27 @@
   "sourceUrl": "https://finchview.com/OpenAIDevs"
  },
  {
+  "id": "officiallogank-ultra-pilot-feedback-20261209",
+  "provider": "google",
+  "providerLabel": "Gemini / Antigravity",
+  "category": "person",
+  "author": "Logan Kilpatrick",
+  "handle": "@OfficialLoganK",
+  "role": "Gemini 产品负责人",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/1943787288955084800/QOl7OJMc_200x200.jpg",
+  "publishedAt": "2026-12-09T12:00:00+08:00",
+  "summary": "请用户在 Ultra 第三方 harness 试点期间反馈体验；按计划试点将于明年 1 月 9 日结束。",
+  "originalText": "Please send us feedback during the pilot! The plan of record is for this to end on January 9th early next year but I am excited to see what we learn from this.",
+  "likes": 495,
+  "reposts": 17,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": null
+ },
+ {
   "likes": 0,
   "reposts": 0,
   "liked": false,
@@ -2153,27 +2174,5 @@
   "summary": "Sundar Pichai 介绍 Nano Banana 3 的局部编辑、透明背景、HEX 颜色与字体、跨轮角色一致等能力，已在 Gemini App 与搜索中推出。",
   "originalText": "Nano Banana 3 brings local edits, transparent backgrounds, HEX colors and fonts, and consistent characters across turns — rolling out in the Gemini app and Search.",
   "sourceUrl": "https://x.com/sundarpichai/status/2130354457565421885"
- },
- {
-  "likes": 0,
-  "reposts": 0,
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "sourceVerified": false,
-  "sourceNote": "第三方追踪线索待核验：该账号引用帮助中心称 Pro 100/500 额度翻倍、ChatGPT 与 Codex 共用额度池。",
-  "timeVerified": true,
-  "id": "codexupdate-limit-doubled-20261209",
-  "provider": "openai",
-  "providerLabel": "Codex / ChatGPT",
-  "category": "person",
-  "author": "CodexUpdate",
-  "handle": "@CodexUpdate",
-  "role": "第三方追踪账号",
-  "avatarUrl": "",
-  "publishedAt": "2026-12-09T01:29:00+08:00",
-  "summary": "引用帮助中心称 Pro 100/500 的 Work 与 Codex 额度变为原先两倍，12 月起 ChatGPT 与 Codex 共用额度池；非官方公告，待核验。",
-  "originalText": "Pro 100/500 的 Work 与 Codex 额度变为原先两倍，且 12 月起 ChatGPT 与 Codex 共用额度池（Instant 除外）。",
-  "sourceUrl": "https://x.com/CodexUpdate/status/2130354025438834960"
  }
 ]
