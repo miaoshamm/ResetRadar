@@ -44,6 +44,33 @@
     "sourceUrl": "https://x.com/GoogleDeepMind/status/2131403865073274908"
   },
   {
+    "id": "thsottiaux-reset-8pm-pst-20261211",
+    "provider": "openai",
+    "providerLabel": "ChatGPT / Codex",
+    "category": "reset",
+    "author": "Tibo",
+    "handle": "@thsottiaux",
+    "role": "ChatGPT / Codex",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+    "publishedAt": "2026-12-11T12:00:00+08:00",
+    "summary": "Tibo 宣布重置将在 12月11日 20:00 PST 前落地（北京时间 12月12日 12:00 前），称 GPT-6.3 Astra 的 3 倍用量让重置效果也放大 3 倍，且当天是 OpenAI 11 周年。",
+    "originalText": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀\n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy.",
+    "likes": 3100,
+    "reposts": 169,
+    "liked": false,
+    "reposted": false,
+    "bookmarked": false,
+    "sourceVerified": true,
+    "sourceNote": "",
+    "sourceUrl": null,
+    "reset": {
+      "announcedAt": "2026-12-11T12:00:00+08:00",
+      "effectiveAt": "2026-12-12T12:00:00+08:00",
+      "probability24h": 85,
+      "probabilityReason": "Tibo 12月11日明确承诺重置在当天 20:00 PST 前落地（北京时间 12月12日 12:00 前），属官方代言人已承诺未落地重置，概率上调至 85%。"
+    }
+  },
+  {
     "id": "thsottiaux-gpt63-astra-launch-20261211",
     "provider": "openai",
     "providerLabel": "ChatGPT / Codex",
@@ -2130,27 +2157,5 @@
     "summary": "Dario Amodei 谈本周出现的州级 AI 安全法案，称将按《We Must Pace the Frontier, Part 2》的五项原则与立法者沟通。",
     "originalText": "We're starting to see state AI safety bills this week… Yesterday, several bills were announced in California, including the ASSURE Act, the Keep Human Control of AI Act, and others.",
     "sourceUrl": "https://x.com/DarioAmodei/status/2130409054237298715"
-  },
-  {
-    "likes": 0,
-    "reposts": 0,
-    "liked": false,
-    "reposted": false,
-    "bookmarked": false,
-    "sourceVerified": true,
-    "sourceNote": "",
-    "timeVerified": true,
-    "category": "person",
-    "id": "geminiapp-artist-styles-20261209",
-    "provider": "google",
-    "providerLabel": "Gemini / Antigravity",
-    "author": "Gemini App",
-    "handle": "@GeminiApp",
-    "role": "Gemini 官方产品账号",
-    "avatarUrl": "https://pbs.twimg.com/profile_images/1940093473564073984/jiafRcO0_200x200.png",
-    "publishedAt": "2026-12-09T05:06:00+08:00",
-    "summary": "Gemini 应用上线由艺术家与 Gemini 共同创作的视觉风格包，可直接调用或自定义分享。",
-    "originalText": "Introducing styles made by artists with Gemini… artist-created styles…",
-    "sourceUrl": "https://x.com/GeminiApp/status/2130408817766944946"
   }
 ]
