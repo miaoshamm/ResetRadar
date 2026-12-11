@@ -4,23 +4,23 @@
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
    "probability24h": 10,
-   "probabilityReason": "TwitterAPI.io 额度耗尽（402），本轮 FinchView 兜底：@ClaudeDevs、@claudeai、@AnthropicAI、@bcherny、@DarioAmodei、@alexalbert__ 均 404，未能直接核查；公开交叉核对（agentgid、aireset.me 12月11日更新）确认最近一次仍为 11月10日发放的免费全量重置，且已于 12月10日 14:00（太平洋时间）到期，无新发放。距上次重置已逾一月，无新重置信号，维持 10% 不变。",
-   "summary": "Anthropic 11月10日发放的免费全量重置已于 12月10日到期；本轮主通道额度耗尽、FinchView 覆盖有限，公开交叉核对无新重置信号。"
+   "probabilityReason": "Grok 余额耗尽（402），FinchView 机器人墙冷却至 20:22，未能直接核查 @ClaudeDevs、@claudeai 等；公开交叉核对（aireset.me、agentgid.com 12月11日更新）确认最近一次仍为 11月10日发放的免费全量重置，且已于 12月10日 22:00 UTC 到期，Anthropic 截至 12月11日未宣布新的免费重置。距上次重置已逾一月，无新重置信号，维持 10% 不变。",
+   "summary": "Anthropic 11月10日发放的免费全量重置已于 12月10日到期；本轮主通道余额耗尽、FinchView 冷却，公开交叉核对无新重置信号。"
   },
   "google": {
    "lastResetAt": "2026-12-06T06:05:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置",
    "probability24h": 15,
-   "probabilityReason": "TwitterAPI.io 额度耗尽（402），本轮 FinchView 兜底：@_mohansolo 页可打开但无帖子展示，其余 Google 组账号本轮轮换未排到；公开交叉核对确认最新仍为 12月5日 Varun Mohan 宣布的 500 万周活用户全量重置（12月6日 06:05 落地），无新重置信号。距上次重置约 5 天，维持 15% 不变。",
-   "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；本轮主通道额度耗尽、FinchView 覆盖有限，公开交叉核对无新重置信号。"
+   "probabilityReason": "Grok 余额耗尽（402），FinchView 机器人墙冷却至 20:22，未能直接核查 @_mohansolo；公开交叉核对（dev.to、andrew.ooo 12月11日更新）确认最新仍为 12月5日 Varun Mohan 宣布的 500 万周活用户全量重置（12月6日 06:05 落地），无新重置信号。距上次重置约 5 天，维持 15% 不变。",
+   "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；本轮主通道余额耗尽、FinchView 冷却，公开交叉核对无新重置信号。"
   },
   "openai": {
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地",
    "probability24h": 20,
-   "probabilityReason": "TwitterAPI.io 额度耗尽（402），本轮 FinchView 兜底：@thsottiaux 与 @OpenAIDevs 尝试失败（404/超时），未能直接核查；公开交叉核对（codex-reset.com 12月11日 13:36 北京时间计算、AIHOT 12月11日更新）确认最新仍为 12月3日 15:47 落地的 Codex 全局重置，无官方新重置信号。距上次重置约 8 天，维持 20% 不变。",
-   "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地；本轮主通道额度耗尽、FinchView 部分受限，公开交叉核对无新重置信号。"
+   "probabilityReason": "Grok 余额耗尽（402），FinchView 机器人墙冷却至 20:22、文本与 live 浏览器均无法打开 @thsottiaux，未能直接核查；公开交叉核对（codexlimits.com、bytefwd.com、opentherank.com 12月11日更新）确认最新仍为 12月3日 15:47 落地的 Codex 全局重置，无官方新重置信号。距上次重置约 8 天，维持 20% 不变。",
+   "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地；本轮主通道余额耗尽、FinchView 冷却，公开交叉核对无新重置信号。"
   }
  },
- "updatedAt": "2026-12-11T13:48:00+08:00"
+ "updatedAt": "2026-12-11T14:25:00+08:00"
 }
