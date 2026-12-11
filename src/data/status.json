@@ -4,23 +4,23 @@
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
    "probability24h": 10,
-   "probabilityReason": "TwitterAPI.io 额度耗尽（402），FinchView 兜底 @ClaudeDevs/@claudeai 404，其余 Anthropic 账号未核查；公开搜索交叉核对无新重置信号，11月10日发放的免费全量重置已于 12月10日 14:00（太平洋时间）到期。距上次重置已逾一月，无新重置信号，维持 10% 不变。",
-   "summary": "Anthropic 11月10日发放的免费全量重置已于 12月10日到期；本轮数据源受限，无新重置动静。"
+   "probabilityReason": "Grok Build 余额耗尽（402），改用 FinchView 兜底：@ClaudeDevs/@claudeai/@gdb/@romainhuet 无帖子可显示，@lydiahallie/@bcherny/@DarioAmodei/@AnthropicAI 无新重置相关动态；公开搜索交叉核对无新重置信号，11月10日发放的免费全量重置已于 12月10日 14:00（太平洋时间）到期。距上次重置已逾一月，无新重置信号，维持 10% 不变。",
+   "summary": "Anthropic 11月10日发放的免费全量重置已于 12月10日到期；本轮无新重置动静。"
   },
   "google": {
    "lastResetAt": "2026-12-06T06:05:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置",
    "probability24h": 15,
-   "probabilityReason": "TwitterAPI.io 额度耗尽（402），FinchView 兜底 @_mohansolo 无帖子可显示、@GoogleDeepMind 429 后停止硬刷，其余 Google 账号未核查；公开搜索交叉核对无新重置信号，最新仍为 12月5日 Varun Mohan 宣布的 500 万周活用户全量重置（12月6日 06:05 落地）。距上次重置约 5 天，无新重置承诺线索，维持 15% 不变。",
-   "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；本轮数据源受限，交叉核对无新重置信号。"
+   "probabilityReason": "Grok Build 余额耗尽（402），改用 FinchView 兜底：12月10日 Google 组新增 Transcribe 语音模型与 AlphaFold Kinome 动态，@_mohansolo/@GeminiApp/@GoogleAIStudio/@OfficialLoganK 无帖子可显示；公开搜索交叉核对无新重置信号，最新仍为 12月5日 Varun Mohan 宣布的 500 万周活用户全量重置（12月6日 06:05 落地）。距上次重置约 5 天，无新重置承诺线索，维持 15% 不变。",
+   "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；本轮无新重置信号。"
   },
   "openai": {
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地",
    "probability24h": 20,
-   "probabilityReason": "TwitterAPI.io 额度耗尽（402），FinchView 兜底 @thsottiaux 超时、@OpenAIDevs/@romainhuet 404、@OpenAI/@sama 429、@gdb 超时，OpenAI 组账号均未核查到帖子；公开搜索交叉核对无新官方重置信号，最新仍为 12月3日 15:47 的 Codex 全局重置。距上次重置约 8 天，无新重置承诺线索，维持 20% 不变。",
-   "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地；本轮数据源受限，交叉核对无新重置信号。"
+   "probabilityReason": "Grok Build 余额耗尽（402），改用 FinchView 兜底：@thsottiaux 12月10日两帖（改进征集、转发 Astra 冷冻电镜成果）均无重置信号，@OpenAI/@OpenAIDevs/@sama/@gdb/@romainhuet 无新帖可核查；公开搜索交叉核对无新官方重置信号，最新仍为 12月3日 15:47 的 Codex 全局重置。距上次重置约 8 天，无新重置承诺线索，维持 20% 不变。",
+   "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地；本轮无新重置信号。"
   }
  },
- "updatedAt": "2026-12-11T08:48:00+08:00"
+ "updatedAt": "2026-12-11T09:30:00+08:00"
 }
