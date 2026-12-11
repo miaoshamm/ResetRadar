@@ -1,5 +1,26 @@
 [
  {
+  "id": "googleai-weekly-recap-20261211",
+  "provider": "google",
+  "providerLabel": "Google",
+  "category": "person",
+  "author": "Google AI",
+  "handle": "@GoogleAI",
+  "role": "Google AI 官方账号",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/2057682346074058752/zTpu89C1_200x200.jpg",
+  "publishedAt": "2026-12-11T12:00:00+08:00",
+  "summary": "Google AI 发布本周回顾：Nano Banana 3、AlphaFold Kinome、Gemini agent 全球扩展、Ultra 第三方 harness 试点、Gemini Transcribe 1 与 Pomelli 新视频格式。",
+  "originalText": "Happy Friday 🎉 Here’s a look at this week’s announcements:\n\n— Nano Banana 3, our best and most precise image model yet, turns image generation into a true editing workflow\n\n— AlphaFold Kinome, our AI model from @GoogleDeepMind, predicts how cells process signals, bringing us one step closer to creating a virtual cell\n\n— We’ve expanded global access to the Gemini agent across @GoogleWorkspace and enterprise tools, with specialized agents called minis, expanded model choice, built-in governance, and simple onboarding\n\n— We’ve launched a new 30-day pilot that lets Google AI Ultra subscribers use their personal plan to access Gemini 4 models directly inside eligible third-party coding tools and agents\n\n— Gemini Transcribe 1 and Gemini Transcribe Live 1, our next generation of speech-to-text models, are designed for more accurate and robust transcription in real-world environments\n\n— Pomelli, our AI-powered marketing tool from @GoogleLabs, now supports three new video formats (multi-scene promo videos, highlight reels, and hands-on product demos)",
+  "likes": 30,
+  "reposts": 1,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": null
+ },
+ {
   "id": "romainhuet-chatgpt-codex-polish-20261211",
   "provider": "openai",
   "providerLabel": "ChatGPT / Codex",
@@ -2136,27 +2157,5 @@
   "summary": "Logan 认为物理工程基准取得进展，是个好基准。",
   "originalText": "cool to see progress on physical engineering benchmarks, this is a good one!",
   "sourceUrl": "https://x.com/OfficialLoganK/status/2130378875322388892"
- },
- {
-  "id": "claudedevs-unhobbling-agent-harnesses-20261209",
-  "provider": "anthropic",
-  "providerLabel": "Claude",
-  "category": "person",
-  "author": "ClaudeDevs",
-  "handle": "@ClaudeDevs",
-  "role": "Claude 官方开发者账号",
-  "avatarUrl": "https://pbs.twimg.com/profile_images/2044472418815893504/xf14RxM8_200x200.png",
-  "publishedAt": "2026-12-09T03:04:00+08:00",
-  "summary": "ClaudeDevs 发布新博文，盘点限制 Claude 表现的常见智能体框架反模式，并分享可用于查找和修复的 skill。",
-  "originalText": "Our new blog post covers common agent harness anti-patterns that can limit Claude's performance. We also share a skill to help you find and fix them.",
-  "likes": 1500,
-  "reposts": 88,
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "sourceVerified": true,
-  "sourceNote": "",
-  "sourceUrl": "https://x.com/ClaudeDevs/status/2130377920824877172",
-  "timeVerified": true
  }
 ]
