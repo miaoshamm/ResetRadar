@@ -1,5 +1,27 @@
 [
  {
+  "id": "geminiapp-dont-click-banana-20261212",
+  "provider": "google",
+  "providerLabel": "Google",
+  "category": "person",
+  "author": "Gemini App",
+  "handle": "@GeminiApp",
+  "role": "Gemini 官方产品账号",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/1940093473564073984/jiafRcO0_200x200.png",
+  "publishedAt": "2026-12-12T00:51:29+08:00",
+  "timeVerified": true,
+  "summary": "Gemini App 发布 Nano Banana 3 推广帖，戏称千万别点那根香蕉，并附 gemini.google 链接。",
+  "originalText": "Whatever you do, don’t click the banana 👉 gemini.google",
+  "likes": 657,
+  "reposts": 32,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": "https://x.com/GeminiApp/status/2131431690488909847"
+ },
+ {
   "id": "googledeepmind-canos-power-grid-20261211",
   "provider": "google",
   "providerLabel": "Google",
@@ -2133,28 +2155,6 @@
   "sourceVerified": true,
   "sourceNote": "",
   "sourceUrl": "https://x.com/AnthropicAI/status/2130380798281068685",
-  "timeVerified": true
- },
- {
-  "id": "anthropicai-dwarf-planet-milky-way-20261209",
-  "provider": "anthropic",
-  "providerLabel": "Claude",
-  "category": "person",
-  "author": "Anthropic",
-  "handle": "@AnthropicAI",
-  "role": "Anthropic 官方",
-  "avatarUrl": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
-  "publishedAt": "2026-12-09T03:15:37+08:00",
-  "summary": "Claude 选择沿银河方向搜索，而这通常是最难发现太阳系天体的区域。",
-  "originalText": "It chose to look along the line of the Milky Way, which is the hardest place to find objects in our solar system",
-  "likes": 0,
-  "reposts": 0,
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "sourceVerified": true,
-  "sourceNote": "",
-  "sourceUrl": "https://x.com/AnthropicAI/status/2130380800130420948",
   "timeVerified": true
  }
 ]
