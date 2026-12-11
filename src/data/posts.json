@@ -128,6 +128,27 @@
   "sourceUrl": "https://x.com/OpenAI/status/2131466959531442389"
  },
  {
+  "id": "gdb-gpt63-astra-intro-20261211",
+  "provider": "openai",
+  "providerLabel": "OpenAI",
+  "category": "person",
+  "author": "Greg Brockman",
+  "handle": "@gdb",
+  "role": "OpenAI 联合创始人",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_200x200.jpg",
+  "publishedAt": "2026-12-11T12:00:00+08:00",
+  "summary": "Greg Brockman 转发 OpenAI 的 GPT-6.3 Astra 介绍帖，称其为创作前沿的端到端协作者；被引帖称 Plus、Pro 与 Business 计划用量为 GPT-6.2 Astra 的 3 倍。",
+  "originalText": "Introducing GPT-6.3 Astra — an end-to-end collaborator at the frontier of creation.",
+  "likes": 953,
+  "reposts": 51,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": null
+ },
+ {
   "id": "claudedevs-claude-approvals-setup-20261210",
   "provider": "anthropic",
   "providerLabel": "Claude",
@@ -2132,28 +2153,6 @@
   "sourceVerified": true,
   "sourceNote": "",
   "sourceUrl": "https://x.com/AnthropicAI/status/2130380804639375667",
-  "timeVerified": true
- },
- {
-  "id": "anthropicai-dwarf-planet-candidate-20261209",
-  "provider": "anthropic",
-  "providerLabel": "Claude",
-  "category": "person",
-  "author": "Anthropic",
-  "handle": "@AnthropicAI",
-  "role": "Anthropic 官方",
-  "avatarUrl": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
-  "publishedAt": "2026-12-09T03:15:38+08:00",
-  "summary": "五小时内在 NASA TESS 图像中找到极亮候选体，并在 2010 年以来的图像中再次确认，未找到第九行星。",
-  "originalText": "Claude did not find Planet 9, but within five hours it did find an exceptionally bright candidate",
-  "likes": 0,
-  "reposts": 0,
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "sourceVerified": true,
-  "sourceNote": "",
-  "sourceUrl": "https://x.com/AnthropicAI/status/2130380802764746820",
   "timeVerified": true
  }
 ]
