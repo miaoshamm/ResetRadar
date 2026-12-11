@@ -218,6 +218,27 @@
     "sourceUrl": null
   },
   {
+    "id": "googleaistudio-builder-passport-20261211",
+    "provider": "google",
+    "providerLabel": "Gemini / Antigravity",
+    "category": "person",
+    "author": "Google AI Studio",
+    "handle": "@GoogleAIStudio",
+    "role": "AI Studio 官方账号",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/2089794087998156800/eZOMHRVb_200x200.jpg",
+    "publishedAt": "2026-12-11T12:00:00+08:00",
+    "summary": "Google AI Studio 推出 2026 Builder Passport，可回顾今年在 AI Studio 中提示、构建与发布的全部内容。",
+    "originalText": "your 2026 Builder Passport is here\n\nsee everything you prompted, built, and shipped in AI Studio this year\n\nai.studio/wrapped",
+    "likes": 522,
+    "reposts": 28,
+    "liked": false,
+    "reposted": false,
+    "bookmarked": false,
+    "sourceVerified": true,
+    "sourceNote": "",
+    "sourceUrl": null
+  },
+  {
     "id": "claudedevs-claude-approvals-setup-20261210",
     "provider": "anthropic",
     "providerLabel": "Claude",
@@ -2135,27 +2156,5 @@
     "summary": "Lydia Hallie 回复称 /stop 会结束当前会话。",
     "originalText": "/stop ends the session!",
     "sourceUrl": "https://x.com/lydiahallie/status/2130411105780744534"
-  },
-  {
-    "likes": 0,
-    "reposts": 0,
-    "liked": false,
-    "reposted": false,
-    "bookmarked": false,
-    "sourceVerified": true,
-    "sourceNote": "",
-    "timeVerified": true,
-    "category": "person",
-    "id": "darioamodei-ai-safety-bills-20261209",
-    "provider": "anthropic",
-    "providerLabel": "Claude",
-    "author": "Dario Amodei",
-    "handle": "@DarioAmodei",
-    "role": "Anthropic CEO",
-    "avatarUrl": "https://pbs.twimg.com/profile_images/2015835742577012736/uOwdzrEz_200x200.jpg",
-    "publishedAt": "2026-12-09T05:07:00+08:00",
-    "summary": "Dario Amodei 谈本周出现的州级 AI 安全法案，称将按《We Must Pace the Frontier, Part 2》的五项原则与立法者沟通。",
-    "originalText": "We're starting to see state AI safety bills this week… Yesterday, several bills were announced in California, including the ASSURE Act, the Keep Human Control of AI Act, and others.",
-    "sourceUrl": "https://x.com/DarioAmodei/status/2130409054237298715"
   }
 ]
