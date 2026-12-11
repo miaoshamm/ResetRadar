@@ -1,5 +1,26 @@
 [
  {
+  "id": "claudedevs-status-page-data-20261211",
+  "provider": "anthropic",
+  "providerLabel": "Claude",
+  "category": "person",
+  "author": "ClaudeDevs",
+  "handle": "@ClaudeDevs",
+  "role": "官方开发者账号",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/2044472418815893504/xf14RxM8_200x200.png",
+  "publishedAt": "2026-12-11T12:00:00+08:00",
+  "summary": "ClaudeDevs 宣布 Claude 状态页改用请求成功占比呈现数据，不再只依据事件帖，可在 status.claude.com 查看。",
+  "originalText": "We're rolling out a new way of sharing the data on the Claude status page. It's now based on the share of requests that succeed, rather than the incidents we post. You can see it on status.claude.com",
+  "likes": 344,
+  "reposts": 18,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": null
+ },
+ {
   "id": "googleai-weekly-recap-20261211",
   "provider": "google",
   "providerLabel": "Google",
@@ -2135,27 +2156,5 @@
   "sourceVerified": true,
   "sourceNote": "",
   "sourceUrl": "https://x.com/AnthropicAI/status/2130380794904317956"
- },
- {
-  "likes": 69,
-  "reposts": 1,
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "sourceVerified": true,
-  "sourceNote": "",
-  "timeVerified": true,
-  "category": "person",
-  "id": "officiallogank-physics-benchmark-20261209",
-  "provider": "google",
-  "providerLabel": "Gemini / Antigravity",
-  "author": "Logan Kilpatrick",
-  "handle": "@OfficialLoganK",
-  "role": "Gemini 产品负责人",
-  "avatarUrl": "https://pbs.twimg.com/profile_images/1943787288955084800/QOl7OJMc_200x200.jpg",
-  "publishedAt": "2026-12-09T03:07:59+08:00",
-  "summary": "Logan 认为物理工程基准取得进展，是个好基准。",
-  "originalText": "cool to see progress on physical engineering benchmarks, this is a good one!",
-  "sourceUrl": "https://x.com/OfficialLoganK/status/2130378875322388892"
  }
 ]
