@@ -4,23 +4,23 @@
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
    "probability24h": 10,
-   "probabilityReason": "Grok 余额耗尽（402），FinchView @ClaudeDevs、@claudeai 本轮 404，未能直接核查；公开交叉核对确认 11月10日发放的免费全量重置已于 12月10日到期，截至 12月11日无新的免费重置。距上次重置已逾一月，无新重置信号，维持 10% 不变。",
-   "summary": "Anthropic 11月10日发放的免费全量重置已于 12月10日到期；本轮 Grok 402、FinchView 未能打开官方账号，公开交叉核对无新重置信号。"
+   "probabilityReason": "TwitterAPI.io 额度耗尽（402），FinchView 本轮成功核查 @ClaudeDevs、@claudeai、@alexalbert__，最新为 Claude Approvals 配置、Duet 正式开放与统一 changelog，无新重置信号。11月10日发放的免费全量重置已于 12月10日到期，维持 10% 不变。",
+   "summary": "Anthropic 11月10日发放的免费全量重置已于 12月10日到期；本轮核查的 Anthropic 账号无新重置信号。"
   },
   "google": {
    "lastResetAt": "2026-12-06T06:05:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置",
    "probability24h": 15,
-   "probabilityReason": "Grok 余额耗尽（402），FinchView @_mohansolo 本轮 404，未能直接核查；公开交叉核对确认最新仍为 12月5日 Varun Mohan 宣布的 500 万周活用户全量重置（12月6日 06:05 落地），无新重置信号。距上次重置约 5 天，维持 15% 不变。",
-   "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；本轮 Grok 402、FinchView 未能打开 @_mohansolo，公开交叉核对无新重置信号。"
+   "probabilityReason": "TwitterAPI.io 额度耗尽（402），FinchView 本轮成功核查 @_mohansolo，最新仍为 Ultra 订阅可用于其他 harness 的帖子，无新重置信号。距 12月6日 06:05 落地的 Antigravity Gemini 额度全量重置约 5 天，维持 15% 不变。",
+   "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；本轮核查 @_mohansolo 无新重置信号。"
   },
   "openai": {
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地",
    "probability24h": 20,
-   "probabilityReason": "Grok 余额耗尽（402），FinchView @thsottiaux 本轮 404，未能直接核查；公开交叉核对确认最新仍为 12月3日 15:47 落地的 Codex 全局重置，无官方新重置信号。距上次重置约 8 天，维持 20% 不变。",
-   "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地；本轮 Grok 402、FinchView 未能打开 @thsottiaux，公开交叉核对无新重置信号。"
+   "probabilityReason": "TwitterAPI.io 额度耗尽（402），FinchView 本轮成功核查 @thsottiaux、@OpenAIDevs、@OpenAI、@sama、@gdb，最新仍为 12月10日帖子，无官方新重置信号；公开追踪站亦确认无官方重置窗口。距 12月3日 15:47 落地的 Codex 全局重置约 8 天，维持 20% 不变。",
+   "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地；本轮核查的 OpenAI 账号无新重置信号。"
   }
  },
- "updatedAt": "2026-12-11T16:19:31+08:00"
+ "updatedAt": "2026-12-11T16:50:41+08:00"
 }
