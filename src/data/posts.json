@@ -1,5 +1,27 @@
 [
  {
+  "id": "googledeepmind-canos-power-grid-20261211",
+  "provider": "google",
+  "providerLabel": "Google",
+  "category": "person",
+  "author": "Google DeepMind",
+  "handle": "@GoogleDeepMind",
+  "role": "Google DeepMind 官方账号",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/1695024885070737408/-M-HSH5P_200x200.jpg",
+  "publishedAt": "2026-12-11T23:00:55+08:00",
+  "timeVerified": true,
+  "summary": "DeepMind 发布 CANOS-PST 与 CANOS-Switch 两款物理约束 AI 模型，可在毫秒级缓解电网拥堵，利用现有电网硬件更快绕开瓶颈重新路由电力。",
+  "originalText": "Meet CANOS-PST and CANOS-Switch: two physics-grounded AI models built to ease power grid congestion in milliseconds. They use hardware the grid already has to reroute electricity around bottlenecks faster than conventional tools.",
+  "likes": 444,
+  "reposts": 50,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": "https://x.com/GoogleDeepMind/status/2131403865073274908"
+ },
+ {
   "id": "claudedevs-status-page-data-20261211",
   "provider": "anthropic",
   "providerLabel": "Claude",
@@ -2134,27 +2156,5 @@
   "sourceNote": "",
   "sourceUrl": "https://x.com/AnthropicAI/status/2130380800130420948",
   "timeVerified": true
- },
- {
-  "id": "anthropicai-fable-dwarf-planet-20261209",
-  "provider": "anthropic",
-  "providerLabel": "Claude",
-  "category": "person",
-  "author": "Anthropic",
-  "handle": "@AnthropicAI",
-  "role": "Anthropic 官方",
-  "avatarUrl": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
-  "publishedAt": "2026-12-09T03:15:36+08:00",
-  "timeVerified": true,
-  "summary": "Anthropic 用 Claude Fable 5.2 在公开望远镜数据中找到一颗矮行星候选体（研究发布，与额度无关）。",
-  "originalText": "Claude Fable 5.2 found a dwarf planet candidate in public telescope data.",
-  "likes": 0,
-  "reposts": 0,
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "sourceVerified": true,
-  "sourceNote": "",
-  "sourceUrl": "https://x.com/AnthropicAI/status/2130380794904317956"
  }
 ]
