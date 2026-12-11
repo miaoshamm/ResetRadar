@@ -4,23 +4,23 @@
    "lastResetAt": "2026-11-09T12:00:00+08:00",
    "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
    "probability24h": 10,
-   "probabilityReason": "Grok 余额耗尽（402），FinchView 本轮未再核查 Anthropic 账号；公开搜索交叉核对显示 11月10日发放的免费全量重置已于 12月10日到期、截至 12月11日无新重置宣布，维持 10% 不变。",
-   "summary": "Anthropic 11月10日发放的免费全量重置已于 12月10日到期；本轮核查的 Anthropic 账号无新重置信号。"
+   "probabilityReason": "TwitterAPI.io 额度耗尽（402），FinchView 核查 @ClaudeDevs、@claudeai 均超时未核查；公开搜索交叉核对显示 11月10日发放的免费全量重置已于 12月10日到期、截至 12月11日无新重置宣布，维持 10% 不变。",
+   "summary": "Anthropic 11月10日发放的免费全量重置已于 12月10日到期；本轮核查未见新重置信号。"
   },
   "google": {
    "lastResetAt": "2026-12-06T06:05:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度全量重置",
    "probability24h": 15,
-   "probabilityReason": "Grok 余额耗尽（402），FinchView 核查 @_mohansolo 遇 429 后停手；公开搜索交叉核对未见 Varun 新重置公告，仅第三方称 Antigravity Banked Resets 面板在准备中、官方未宣布。距 12月6日 06:05 落地的 Antigravity Gemini 额度全量重置约 5 天，维持 15% 不变。",
-   "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；本轮核查的 Google 账号无新重置信号。"
+   "probabilityReason": "TwitterAPI.io 额度耗尽（402），FinchView 成功核查 @GoogleDeepMind（最新为 12月10日帖，无重置），@_mohansolo、@GeminiApp、@GoogleAI、@GoogleAIStudio 超时未核查；公开搜索交叉核对未见 Varun 新重置公告。距 12月6日 06:05 落地的 Antigravity Gemini 额度全量重置约 5 天，维持 15% 不变。",
+   "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；本轮核查未见新重置信号。"
   },
   "openai": {
    "lastResetAt": "2026-12-03T15:47:00+08:00",
    "lastResetTitle": "Codex 全局额度重置再次落地",
    "probability24h": 20,
-   "probabilityReason": "Grok 登录正常但余额耗尽（402），本轮回退 FinchView：成功核查 @thsottiaux，最新帖为已入库的 12月10日内容，未见新重置信号或承诺；公开搜索交叉核对亦无新重置。距 12月3日 15:47 落地的 Codex 全局重置约 8 天，维持 20% 不变。",
-   "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地；本轮核查的 OpenAI 账号无新重置信号。"
+   "probabilityReason": "TwitterAPI.io 额度耗尽（402），本轮回退 FinchView：@thsottiaux 与轮换到的 @romainhuet 抓取超时未核查，公开搜索交叉核对未见 Tibo 新重置宣布或承诺。距 12月3日 15:47 落地的 Codex 全局重置约 8 天，维持 20% 不变。",
+   "summary": "Tibo 承诺的第二次 Codex 全局重置已于 12月3日 15:47 落地；本轮核查未见新重置信号。"
   }
  },
- "updatedAt": "2026-12-11T21:19:51+08:00"
+ "updatedAt": "2026-12-11T21:50:39+08:00"
 }
