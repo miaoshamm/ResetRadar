@@ -11,16 +11,16 @@
       "lastResetAt": "2026-12-06T06:05:00+08:00",
       "lastResetTitle": "Antigravity Gemini 额度全量重置",
       "probability24h": 15,
-      "probabilityReason": "本轮 FinchView 核查 @_mohansolo、@GeminiApp、@GoogleAI、@OfficialLoganK、@demishassabis，未见新重置宣布（@GoogleAIStudio 遇 429 未能核查）；距 12月6日 Antigravity Gemini 额度重置约 6 天，维持 15% 不变。",
+      "probabilityReason": "本轮 FinchView 核查 @_mohansolo 与 @GeminiApp，未见新重置宣布；距 12月6日 Antigravity Gemini 额度重置约 6 天，维持 15% 不变。",
       "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；本轮核查未见新重置信号。"
     },
     "openai": {
       "lastResetAt": "2026-12-03T15:47:00+08:00",
       "lastResetTitle": "Codex 全局额度重置再次落地",
       "probability24h": 85,
-      "probabilityReason": "Tibo 12月11日明确承诺重置在当天 20:00 PST 前落地（北京时间 12月12日 12:00 前），属官方代言人已承诺未落地重置；本轮 FinchView 核查 @thsottiaux，最新帖仍为该承诺、未见落地确认，承诺时限未到，维持 85%。",
+      "probabilityReason": "Tibo 12月11日明确承诺重置在当天 20:00 PST 前落地（北京时间 12月12日 12:00 前），属官方代言人已承诺未落地重置；本轮 FinchView 核查 @thsottiaux 与 @OpenAIDevs，最新帖仍为该承诺、未见落地确认，承诺时限未到，维持 85%。",
       "summary": "Tibo 已承诺 OpenAI/Codex 重置在 12月11日 20:00 PST 前落地（北京时间 12月12日 12:00 前），尚未确认落地。"
     }
   },
-  "updatedAt": "2026-12-12T06:48:00+08:00"
+  "updatedAt": "2026-12-12T07:18:00+08:00"
 }
