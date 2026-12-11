@@ -1,5 +1,26 @@
 [
  {
+  "id": "romainhuet-chatgpt-codex-polish-20261211",
+  "provider": "openai",
+  "providerLabel": "ChatGPT / Codex",
+  "category": "person",
+  "author": "Romain Huet",
+  "handle": "@romainhuet",
+  "role": "Codex 团队",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/2020288886602366976/TlUC1Ubk_200x200.jpg",
+  "publishedAt": "2026-12-11T12:00:00+08:00",
+  "summary": "Romain Huet 转发 Ed Bayes 关于 ChatGPT/Codex 简化设计的帖子，称这次为 ChatGPT 与 Codex 带来了大量打磨与界面焕新。",
+  "originalText": "Lots of love and a fresh coat of polish for ChatGPT and Codex! 💅",
+  "likes": 98,
+  "reposts": 2,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "sourceUrl": "https://x.com/romainhuet/status/2131197125086281741"
+ },
+ {
   "id": "claudedevs-claude-approvals-setup-20261210",
   "provider": "anthropic",
   "providerLabel": "Claude",
@@ -2137,27 +2158,5 @@
   "sourceNote": "",
   "sourceUrl": "https://x.com/ClaudeDevs/status/2130377920824877172",
   "timeVerified": true
- },
- {
-  "likes": 78,
-  "reposts": 0,
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "sourceVerified": true,
-  "sourceNote": "",
-  "timeVerified": true,
-  "category": "person",
-  "id": "officiallogank-benchmark-funding-20261209",
-  "provider": "google",
-  "providerLabel": "Gemini / Antigravity",
-  "author": "Logan Kilpatrick",
-  "handle": "@OfficialLoganK",
-  "role": "Gemini 产品负责人",
-  "avatarUrl": "https://pbs.twimg.com/profile_images/1943787288955084800/QOl7OJMc_200x200.jpg",
-  "publishedAt": "2026-12-09T02:52:52+08:00",
-  "summary": "Logan 乐见资助下一代基准，避免基准过饱和。",
-  "originalText": "glad we are funding the next generation of benchmarks and trying to prevent over saturation",
-  "sourceUrl": "https://x.com/OfficialLoganK/status/2130375071508124138"
  }
 ]
