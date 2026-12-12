@@ -1,5 +1,27 @@
 [
   {
+    "id": "thsottiaux-astra-time-constraint-20261212",
+    "provider": "openai",
+    "providerLabel": "ChatGPT / Codex",
+    "category": "person",
+    "author": "Tibo",
+    "handle": "@thsottiaux",
+    "role": "ChatGPT / Codex",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+    "publishedAt": "2026-12-12T14:17:00+08:00",
+    "summary": "Tibo 称 GPT-6.3 Astra 会按用户给定的时间约束调整回答质量。",
+    "originalText": "",
+    "likes": 0,
+    "reposts": 0,
+    "liked": false,
+    "reposted": false,
+    "bookmarked": false,
+    "sourceVerified": true,
+    "sourceNote": "",
+    "sourceUrl": "https://x.com/thsottiaux/status/2131634402371518654",
+    "timeVerified": true
+  },
+  {
     "id": "thsottiaux-reset-landed-20261212",
     "provider": "openai",
     "providerLabel": "ChatGPT / Codex",
@@ -8,7 +30,7 @@
     "handle": "@thsottiaux",
     "role": "ChatGPT / Codex",
     "avatarUrl": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
-    "publishedAt": "2026-12-12T12:00:00+08:00",
+    "publishedAt": "2026-12-12T12:09:00+08:00",
     "summary": "Tibo 确认 Codex 额度重置已落地（Reset landed），兑现此前 12月11日 20:00 PST 前落地的承诺，并称 GPT-6.3 Astra 日快乐。",
     "originalText": "Happy GPT-6.3 Astra day. Reset landed.",
     "likes": 0,
@@ -18,13 +40,14 @@
     "bookmarked": false,
     "sourceVerified": true,
     "sourceNote": "",
-    "sourceUrl": null,
+    "sourceUrl": "https://x.com/thsottiaux/status/2131602423676641488",
     "reset": {
-      "announcedAt": "2026-12-12T12:00:00+08:00",
-      "effectiveAt": "2026-12-12T12:00:00+08:00",
+      "announcedAt": "2026-12-12T12:09:00+08:00",
+      "effectiveAt": "2026-12-12T12:09:00+08:00",
       "probability24h": 20,
       "probabilityReason": "Tibo 已确认本次 Codex 重置落地，刚重置过，未来 24 小时再重置概率压低至 20%。"
-    }
+    },
+    "timeVerified": true
   },
   {
     "id": "geminiapp-dont-click-banana-20261212",
@@ -2136,27 +2159,5 @@
     "summary": "Varun 解释对话压缩次数与任务复杂度成正比：任务越难、耗时越长，压缩越频繁，没有固定比例。",
     "originalText": "User messages by an large are tiny. The number of messages per compaction is directly proportional to the complexity of the messages. If you ask for harder tasks, expect a compaction there if it takes many hours. There is no perfect ratio here.",
     "sourceUrl": "https://x.com/_mohansolo/status/2130424291238039559"
-  },
-  {
-    "id": "fluffy-gemini-reset-prediction-20261209",
-    "provider": "google",
-    "providerLabel": "Gemini / Antigravity",
-    "category": "person",
-    "author": "fluffy",
-    "handle": "@CyclopsEyeTeam",
-    "role": "第三方用户",
-    "avatarUrl": "",
-    "publishedAt": "2026-12-09T05:56:00+08:00",
-    "summary": "第三方用户预测 Google 很快会重置 Gemini 用量池，并非已发生的公告。",
-    "originalText": "I'm predicting Google is going to reset the Gemini usage pool soon",
-    "likes": 0,
-    "reposts": 0,
-    "liked": false,
-    "reposted": false,
-    "bookmarked": false,
-    "sourceVerified": false,
-    "sourceNote": "传闻待核验：第三方用户个人预测 Google 很快会重置 Gemini 用量池，非已发生事件。",
-    "sourceUrl": "https://x.com/CyclopsEyeTeam/status/2130421397654835398",
-    "timeVerified": true
   }
 ]
