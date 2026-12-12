@@ -160,5 +160,11 @@
   "provider": "google",
   "title": "Antigravity Gemini 额度全量重置",
   "detail": "Varun Mohan 宣布 Antigravity 周活跃用户达 500 万，并为所有用户重置 Gemini 额度。"
+ },
+ {
+  "at": "2026-12-12T12:00:00+08:00",
+  "provider": "openai",
+  "title": "Codex 全局额度重置落地",
+  "detail": "Tibo 发帖确认重置已落地（Happy GPT-6.3 Astra day. Reset landed.），兑现 12月11日承诺的当天 20:00 PST 前重置。"
  }
 ]

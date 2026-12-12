@@ -1,5 +1,32 @@
 [
   {
+    "id": "thsottiaux-reset-landed-20261212",
+    "provider": "openai",
+    "providerLabel": "ChatGPT / Codex",
+    "category": "reset",
+    "author": "Tibo",
+    "handle": "@thsottiaux",
+    "role": "ChatGPT / Codex",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+    "publishedAt": "2026-12-12T12:00:00+08:00",
+    "summary": "Tibo 确认 Codex 额度重置已落地（Reset landed），兑现此前 12月11日 20:00 PST 前落地的承诺，并称 GPT-6.3 Astra 日快乐。",
+    "originalText": "Happy GPT-6.3 Astra day. Reset landed.",
+    "likes": 0,
+    "reposts": 0,
+    "liked": false,
+    "reposted": false,
+    "bookmarked": false,
+    "sourceVerified": true,
+    "sourceNote": "",
+    "sourceUrl": null,
+    "reset": {
+      "announcedAt": "2026-12-12T12:00:00+08:00",
+      "effectiveAt": "2026-12-12T12:00:00+08:00",
+      "probability24h": 20,
+      "probabilityReason": "Tibo 已确认本次 Codex 重置落地，刚重置过，未来 24 小时再重置概率压低至 20%。"
+    }
+  },
+  {
     "id": "geminiapp-dont-click-banana-20261212",
     "provider": "google",
     "providerLabel": "Google",
@@ -2130,28 +2157,6 @@
     "sourceVerified": false,
     "sourceNote": "传闻待核验：第三方用户个人预测 Google 很快会重置 Gemini 用量池，非已发生事件。",
     "sourceUrl": "https://x.com/CyclopsEyeTeam/status/2130421397654835398",
-    "timeVerified": true
-  },
-  {
-    "id": "codexupdate-paid-reset-explainer-20261209",
-    "provider": "openai",
-    "providerLabel": "Codex / ChatGPT",
-    "category": "person",
-    "author": "CodexUpdate",
-    "handle": "@CodexUpdate",
-    "role": "第三方追踪账号",
-    "avatarUrl": "",
-    "publishedAt": "2026-12-09T05:28:00+08:00",
-    "summary": "第三方追踪账号解释：付费 Codex reset 只是把正常 7 日额度提前补满，不多给用量。",
-    "originalText": "unimpressed: a paid Codex reset restarts your 7-day clock. it refills your week by pulling your normal allowance forward. no extra usage.",
-    "likes": 0,
-    "reposts": 0,
-    "liked": false,
-    "reposted": false,
-    "bookmarked": false,
-    "sourceVerified": false,
-    "sourceNote": "第三方追踪线索待核验：Codex Update 称付费 Codex reset 只是把正常 7 日额度提前补满，不多给用量。",
-    "sourceUrl": "https://x.com/CodexUpdate/status/2130414204050198776",
     "timeVerified": true
   }
 ]
