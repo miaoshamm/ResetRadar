@@ -4,23 +4,23 @@
       "lastResetAt": "2026-11-09T12:00:00+08:00",
       "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
       "probability24h": 10,
-      "probabilityReason": "本轮核查 @ClaudeDevs 最新仍为状态页数据帖，@claudeai 最新为 12月10日 Claude Duet 帖，@lydiahallie、@AnthropicAI 最新为 12月11日产品帖，未见新重置宣布；维持 10%。",
+      "probabilityReason": "本轮核查 @ClaudeDevs 最新仍为状态页数据帖，@claudeai 最新为 12月10日 Claude Duet 帖，@lydiahallie、@AnthropicAI、@bcherny、@DarioAmodei、@alexalbert__ 未见新重置宣布；维持 10%。",
       "summary": "Anthropic 11月10日发放的免费全量重置已于 12月10日到期；本轮核查未见新重置信号。"
     },
     "google": {
       "lastResetAt": "2026-12-06T06:05:00+08:00",
       "lastResetTitle": "Antigravity Gemini 额度全量重置",
       "probability24h": 15,
-      "probabilityReason": "本轮核查 @_mohansolo 最新仍为 Ultra 第三方 harness 相关帖，@GeminiApp、@GoogleDeepMind、@GoogleAI 最新为 12月11日产品帖，未见新重置宣布；距 12月6日重置约 6 天，维持 15%。",
+      "probabilityReason": "本轮核查 @_mohansolo 最新仍为 Ultra 第三方 harness 相关帖，未见新重置宣布；距 12月6日重置约 6 天，维持 15%。",
       "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；本轮核查未见新重置信号。"
     },
     "openai": {
       "lastResetAt": "2026-12-12T12:00:00+08:00",
       "lastResetTitle": "Codex 全局额度重置落地",
       "probability24h": 20,
-      "probabilityReason": "Tibo 已发帖确认重置落地（Reset landed），兑现 12月11日 20:00 PST 前的承诺；刚重置过，未来 24 小时再重置概率由 85% 压低至 20%。",
+      "probabilityReason": "本轮核查 @thsottiaux 最新仍为已确认落地的 Reset landed 帖（主号 12:27 已入库），未见新的重置承诺；刚重置过，未来 24 小时再重置概率维持 20%。",
       "summary": "OpenAI/Codex 重置已确认落地，Tibo 称 GPT-6.3 Astra 日快乐；短期再重置概率低。"
     }
   },
-  "updatedAt": "2026-12-12T12:27:00+08:00"
+  "updatedAt": "2026-12-12T12:48:00+08:00"
 }
