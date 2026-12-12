@@ -18,9 +18,9 @@
       "lastResetAt": "2026-12-12T12:00:00+08:00",
       "lastResetTitle": "Codex 全局额度重置落地",
       "probability24h": 20,
-      "probabilityReason": "12月12日 Codex 重置刚落地，追踪站最新记录仍为该次落地确认，未见新的重置承诺，维持 20%。",
-      "summary": "OpenAI/Codex 重置已确认落地，Tibo 称 GPT-6.3 Astra 日快乐；本轮未见新的重置承诺，短期再重置概率低。"
+      "probabilityReason": "12月12日 Codex 重置刚落地；Tibo 本轮称 Astra 采用量激增、速度略降级并正调配算力，未见新的重置承诺，维持 20%。",
+      "summary": "OpenAI/Codex 重置已于 12月12日确认落地；Tibo 称 Astra 采用量激增致速度略降级，未见新的重置承诺，短期再重置概率低。"
     }
   },
-  "updatedAt": "2026-12-13T01:49:28+08:00"
+  "updatedAt": "2026-12-13T02:50:42+08:00"
 }
