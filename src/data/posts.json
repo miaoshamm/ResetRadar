@@ -282,6 +282,27 @@
     "sourceUrl": null
   },
   {
+    "id": "thsottiaux-math-is-everwhere-20261212",
+    "provider": "openai",
+    "providerLabel": "ChatGPT / Codex",
+    "category": "person",
+    "author": "Tibo",
+    "handle": "@thsottiaux",
+    "role": "ChatGPT / Codex",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+    "publishedAt": "2026-12-12T12:00:00+08:00",
+    "summary": "Tibo 转引 Jasper Dekoninck 的帖子称 GPT-6.3 Astra 在 MathArena 预期得分 97.7%、领先第二名 10 个百分点以上，并配文「Math is everwhere」；未涉及额度重置。",
+    "originalText": "Math is everwhere",
+    "likes": 0,
+    "reposts": 0,
+    "liked": false,
+    "reposted": false,
+    "bookmarked": false,
+    "sourceVerified": true,
+    "sourceNote": "",
+    "sourceUrl": null
+  },
+  {
     "id": "geminiapp-dont-click-banana-20261212",
     "provider": "google",
     "providerLabel": "Google",
@@ -2127,27 +2148,5 @@
     "summary": "用户整理免费额度节奏：Gemini App 与 NotebookLM 约每 5 小时加每周上限，Antigravity 每周重置、无 5 小时刷新，AI Studio 的 RPD 在太平洋时间午夜重置。",
     "originalText": "Gemini App 与 NotebookLM 约每 5 小时加每周上限；Antigravity 为每周重置、无 5 小时刷新；AI Studio 的 RPD 在太平洋时间午夜重置。",
     "sourceUrl": "https://x.com/freeman1266/status/2130494759554990436"
-  },
-  {
-    "likes": 0,
-    "reposts": 0,
-    "liked": false,
-    "reposted": false,
-    "bookmarked": false,
-    "sourceVerified": true,
-    "sourceNote": "",
-    "timeVerified": true,
-    "category": "person",
-    "id": "logankilpatrick-gemini-ultra-workspace-fix-20261209",
-    "provider": "google",
-    "providerLabel": "Gemini / Antigravity",
-    "author": "Logan Kilpatrick",
-    "handle": "@OfficialLoganK",
-    "role": "Gemini 产品负责人",
-    "avatarUrl": "https://pbs.twimg.com/profile_images/1943787288955084800/QOl7OJMc_200x200.jpg",
-    "publishedAt": "2026-12-09T10:34:00+08:00",
-    "summary": "回复称 Workspace 账号买不了 Gemini Ultra 的问题正在修复。",
-    "originalText": "we are fixing this",
-    "sourceUrl": "https://x.com/OfficialLoganK/status/2130491134136946976"
   }
 ]
