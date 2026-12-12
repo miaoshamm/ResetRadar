@@ -50,6 +50,27 @@
     "timeVerified": true
   },
   {
+    "id": "romainhuet-guitar-astra-demo-20261212",
+    "provider": "openai",
+    "providerLabel": "ChatGPT / Codex",
+    "category": "person",
+    "author": "Romain Huet",
+    "handle": "@romainhuet",
+    "role": "Codex 团队",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/2020288886602366976/TlUC1Ubk_200x200.jpg",
+    "publishedAt": "2026-12-12T12:00:00+08:00",
+    "summary": "Romain Huet 打趣问下次 Astra 演示要不要带上吉他；未涉及额度重置。",
+    "originalText": "Should I bring my guitar for my next Astra demo? 😂",
+    "likes": 80,
+    "reposts": 3,
+    "liked": false,
+    "reposted": false,
+    "bookmarked": false,
+    "sourceVerified": true,
+    "sourceNote": "",
+    "sourceUrl": null
+  },
+  {
     "id": "gdb-no-coincidences-20261212",
     "provider": "openai",
     "providerLabel": "OpenAI",
@@ -2133,27 +2154,5 @@
     "summary": "转发 @cuellar_mfc，内容是加州 AI 安全立法。",
     "originalText": "Repost of @cuellar_mfc on California AI safety legislation.",
     "sourceUrl": "https://x.com/DarioAmodei/status/2130454327110275442"
-  },
-  {
-    "id": "aigoodbro-antigravity-5m-reset-recap-20261209",
-    "provider": "google",
-    "providerLabel": "Gemini / Antigravity",
-    "category": "person",
-    "author": "Aigoodbro",
-    "handle": "@Aigoodbro",
-    "role": "第三方额度追踪",
-    "avatarUrl": "",
-    "publishedAt": "2026-12-09T07:17:00+08:00",
-    "summary": "第三方用户称 Antigravity 周活达 500 万，并转述 12 月 6 日 06:05 的全球 Gemini 额度重置。",
-    "originalText": "Antigravity hit 5M weekly active users & confirmed a global Gemini quota reset (Dec 6 06:05 BJT)!",
-    "likes": 0,
-    "reposts": 0,
-    "liked": false,
-    "reposted": false,
-    "bookmarked": false,
-    "sourceVerified": false,
-    "sourceNote": "传闻待核验：第三方用户转述 12 月 6 日 06:05 的 Gemini 额度重置，该事件本身早于本轮、无新官方公告佐证。",
-    "sourceUrl": "https://x.com/Aigoodbro/status/2130441738368217545",
-    "timeVerified": true
   }
 ]
