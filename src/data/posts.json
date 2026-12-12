@@ -21,6 +21,27 @@
     "sourceUrl": null
   },
   {
+    "id": "thsottiaux-non-visual-novel-results-astra-20261213",
+    "provider": "openai",
+    "providerLabel": "ChatGPT / Codex",
+    "category": "person",
+    "author": "Tibo",
+    "handle": "@thsottiaux",
+    "role": "ChatGPT / Codex",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+    "publishedAt": "2026-12-13T12:00:00+08:00",
+    "summary": "Tibo 征集用户用 GPT-6.3 Astra 取得的非视觉小说类成果，如物理、数学、优化与高难度工程问题；未提及新的额度重置。",
+    "originalText": "Share some non-visual novel results you've achieved with GPT-6.3 Astra. Physics, math, optimization, hard engineering problems, ...",
+    "likes": 842,
+    "reposts": 29,
+    "liked": false,
+    "reposted": false,
+    "bookmarked": false,
+    "sourceVerified": true,
+    "sourceNote": "",
+    "sourceUrl": null
+  },
+  {
     "id": "thsottiaux-astra-adoption-speed-degraded-20261213",
     "provider": "openai",
     "providerLabel": "ChatGPT / Codex",
@@ -2125,27 +2146,5 @@
     "summary": "回复 Epic 的 Tim Sweeney，期待艺术家们用 Nano Banana 3 创作的作品。",
     "originalText": "期待看到 Epic 的艺术家们用 Nano Banana 3 创作的作品。",
     "sourceUrl": "https://x.com/sundarpichai/status/2130500846253384164"
-  },
-  {
-    "likes": 0,
-    "reposts": 0,
-    "liked": false,
-    "reposted": false,
-    "bookmarked": false,
-    "sourceVerified": false,
-    "sourceNote": "传闻待核验：用户称 Claude 赠送的重置卡将于 12 月 10 日 14:00 PT（北京时间 12 月 11 日 06:00）到期",
-    "timeVerified": true,
-    "category": "person",
-    "id": "nic0203-claude-reset-card-expiry-20261209",
-    "provider": "anthropic",
-    "providerLabel": "Claude",
-    "author": "nic0203",
-    "handle": "@nic0203",
-    "role": "第三方用户",
-    "avatarUrl": "",
-    "publishedAt": "2026-12-09T11:07:00+08:00",
-    "summary": "用户称 Claude 赠送的重置卡写明 12 月 10 日 14:00 PT（北京时间 12 月 11 日 06:00）过期，提醒去用量页查看。",
-    "originalText": "Claude 赠送的重置卡写明 12 月 10 日 14:00 PT（北京时间 12 月 11 日 06:00）过期，提醒去用量页查看。",
-    "sourceUrl": "https://x.com/nic0203/status/2130499452062613511"
   }
 ]
