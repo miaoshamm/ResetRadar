@@ -239,6 +239,27 @@
     "sourceUrl": null
   },
   {
+    "id": "demishassabis-gemini-glasses-20261211",
+    "provider": "google",
+    "providerLabel": "Google",
+    "category": "person",
+    "author": "Demis Hassabis",
+    "handle": "@demishassabis",
+    "role": "Google DeepMind CEO",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_200x200.jpg",
+    "publishedAt": "2026-12-11T12:00:00+08:00",
+    "summary": "Demis 称眼镜一直是体验 Gemini 最自然的方式之一，祝贺 Gemini 智能眼镜上市的各团队与合作伙伴。",
+    "originalText": "Glasses have always felt like one of the most natural ways to experience Gemini - excited to see our intelligent eyewear out in the world. Congrats to all the teams & partners!! 👓",
+    "likes": 823,
+    "reposts": 35,
+    "liked": false,
+    "reposted": false,
+    "bookmarked": false,
+    "sourceVerified": true,
+    "sourceNote": "",
+    "sourceUrl": null
+  },
+  {
     "id": "claudedevs-claude-approvals-setup-20261210",
     "provider": "anthropic",
     "providerLabel": "Claude",
@@ -2134,27 +2155,5 @@
     "summary": "首批艺术家风格上线，包括 Pablo Rochat、Ju Lee 等人的作品，可用 @风格名 调用。",
     "originalText": "The first rollout features: @PabloRochat, Ju Lee, @shawnax…",
     "sourceUrl": "https://x.com/GeminiApp/status/2130411470953623664"
-  },
-  {
-    "likes": 15,
-    "reposts": 2,
-    "liked": false,
-    "reposted": false,
-    "bookmarked": false,
-    "sourceVerified": true,
-    "sourceNote": "",
-    "timeVerified": true,
-    "category": "person",
-    "id": "lydiahallie-stop-ends-session-20261209",
-    "provider": "anthropic",
-    "providerLabel": "Claude",
-    "author": "Lydia Hallie",
-    "handle": "@lydiahallie",
-    "role": "Anthropic 技术团队成员",
-    "avatarUrl": "https://pbs.twimg.com/profile_images/1994238936345137154/exEBW2UI_200x200.jpg",
-    "publishedAt": "2026-12-09T05:16:03+08:00",
-    "summary": "Lydia Hallie 回复称 /stop 会结束当前会话。",
-    "originalText": "/stop ends the session!",
-    "sourceUrl": "https://x.com/lydiahallie/status/2130411105780744534"
   }
 ]
