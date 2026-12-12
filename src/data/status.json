@@ -4,14 +4,14 @@
       "lastResetAt": "2026-11-09T12:00:00+08:00",
       "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
       "probability24h": 10,
-      "probabilityReason": "本轮核查 @ClaudeDevs 最新仍为状态页数据呈现帖，@claudeai 核查遇 FinchView 429 未核查，未见新重置宣布；11月10日发放的免费全量重置已到期，维持 10% 不变。",
+      "probabilityReason": "本轮核查 @ClaudeDevs 最新仍为状态页数据呈现帖，@claudeai、@lydiahallie、@AnthropicAI 亦未见新重置宣布；11月10日发放的免费全量重置已到期，维持 10% 不变。",
       "summary": "Anthropic 11月10日发放的免费全量重置已于 12月10日到期；本轮核查未见新重置信号。"
     },
     "google": {
       "lastResetAt": "2026-12-06T06:05:00+08:00",
       "lastResetTitle": "Antigravity Gemini 额度全量重置",
       "probability24h": 15,
-      "probabilityReason": "本轮核查 @_mohansolo 最新仍为 12月9日 Ultra 第三方 harness 帖，未见新重置宣布，@GeminiApp、@GoogleDeepMind 核查遇 FinchView 429 未核查；距 12月6日 Antigravity Gemini 额度重置约 6 天，维持 15% 不变。",
+      "probabilityReason": "本轮核查 @_mohansolo 最新仍为 12月9日 Ultra 第三方 harness 帖，@demishassabis、@sundarpichai 最新帖亦未见新重置宣布；距 12月6日 Antigravity Gemini 额度重置约 6 天，维持 15% 不变。",
       "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；本轮核查未见新重置信号。"
     },
     "openai": {
@@ -22,5 +22,5 @@
       "summary": "Tibo 已承诺 OpenAI/Codex 重置在 12月11日 20:00 PST 前落地（北京时间 12月12日 12:00 前），尚未确认落地。"
     }
   },
-  "updatedAt": "2026-12-12T10:18:39+08:00"
+  "updatedAt": "2026-12-12T10:49:36+08:00"
 }
