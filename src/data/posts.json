@@ -1,5 +1,26 @@
 [
   {
+    "id": "thsottiaux-not-real-now-real-astra-20261213",
+    "provider": "openai",
+    "providerLabel": "ChatGPT / Codex",
+    "category": "person",
+    "author": "Tibo",
+    "handle": "@thsottiaux",
+    "role": "ChatGPT / Codex",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+    "publishedAt": "2026-12-13T12:00:00+08:00",
+    "summary": "Tibo 转引 11月18日称 GPT-6.2 Astra 跃升的旧帖，称那时还不是真的、如今有了 GPT-6.3 Astra 已成真；未提及新的额度重置。",
+    "originalText": "This was not real, but now it's real with GPT-6.3 Astra",
+    "likes": 121,
+    "reposts": 0,
+    "liked": false,
+    "reposted": false,
+    "bookmarked": false,
+    "sourceVerified": true,
+    "sourceNote": "",
+    "sourceUrl": null
+  },
+  {
     "id": "thsottiaux-astra-adoption-speed-degraded-20261213",
     "provider": "openai",
     "providerLabel": "ChatGPT / Codex",
@@ -2126,27 +2147,5 @@
     "summary": "用户称 Claude 赠送的重置卡写明 12 月 10 日 14:00 PT（北京时间 12 月 11 日 06:00）过期，提醒去用量页查看。",
     "originalText": "Claude 赠送的重置卡写明 12 月 10 日 14:00 PT（北京时间 12 月 11 日 06:00）过期，提醒去用量页查看。",
     "sourceUrl": "https://x.com/nic0203/status/2130499452062613511"
-  },
-  {
-    "likes": 0,
-    "reposts": 0,
-    "liked": false,
-    "reposted": false,
-    "bookmarked": false,
-    "sourceVerified": false,
-    "sourceNote": "传闻待核验：用户整理的免费额度节奏，称 Antigravity 每周重置、无 5 小时刷新",
-    "timeVerified": true,
-    "category": "person",
-    "id": "freeman1266-gemini-free-quota-rhythm-20261209",
-    "provider": "google",
-    "providerLabel": "Gemini / Antigravity",
-    "author": "freeman1266",
-    "handle": "@freeman1266",
-    "role": "第三方用户",
-    "avatarUrl": "",
-    "publishedAt": "2026-12-09T10:48:00+08:00",
-    "summary": "用户整理免费额度节奏：Gemini App 与 NotebookLM 约每 5 小时加每周上限，Antigravity 每周重置、无 5 小时刷新，AI Studio 的 RPD 在太平洋时间午夜重置。",
-    "originalText": "Gemini App 与 NotebookLM 约每 5 小时加每周上限；Antigravity 为每周重置、无 5 小时刷新；AI Studio 的 RPD 在太平洋时间午夜重置。",
-    "sourceUrl": "https://x.com/freeman1266/status/2130494759554990436"
   }
 ]
