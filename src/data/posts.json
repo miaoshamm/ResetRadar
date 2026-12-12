@@ -261,6 +261,27 @@
     "sourceUrl": null
   },
   {
+    "id": "gdb-discovery-renaissance-20261212",
+    "provider": "openai",
+    "providerLabel": "OpenAI",
+    "category": "person",
+    "author": "Greg Brockman",
+    "handle": "@gdb",
+    "role": "OpenAI 联合创始人",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_200x200.jpg",
+    "publishedAt": "2026-12-12T12:00:00+08:00",
+    "summary": "Greg Brockman 转引 Dan Roberts 关于 OpenAI 数学仓库重大更新的帖子，称我们正处在发现的文艺复兴；未涉及额度重置。",
+    "originalText": "we are in a discovery renaissance",
+    "likes": 218,
+    "reposts": 17,
+    "liked": false,
+    "reposted": false,
+    "bookmarked": false,
+    "sourceVerified": true,
+    "sourceNote": "",
+    "sourceUrl": null
+  },
+  {
     "id": "geminiapp-dont-click-banana-20261212",
     "provider": "google",
     "providerLabel": "Google",
@@ -2128,27 +2149,5 @@
     "summary": "回复称 Workspace 账号买不了 Gemini Ultra 的问题正在修复。",
     "originalText": "we are fixing this",
     "sourceUrl": "https://x.com/OfficialLoganK/status/2130491134136946976"
-  },
-  {
-    "likes": 0,
-    "reposts": 0,
-    "liked": false,
-    "reposted": false,
-    "bookmarked": false,
-    "sourceVerified": true,
-    "sourceNote": "",
-    "timeVerified": true,
-    "category": "person",
-    "id": "logankilpatrick-nano-banana-text-thinking-20261209",
-    "provider": "google",
-    "providerLabel": "Gemini / Antigravity",
-    "author": "Logan Kilpatrick",
-    "handle": "@OfficialLoganK",
-    "role": "Gemini 产品负责人",
-    "avatarUrl": "https://pbs.twimg.com/profile_images/1943787288955084800/QOl7OJMc_200x200.jpg",
-    "publishedAt": "2026-12-09T10:10:00+08:00",
-    "summary": "回复称 Nano Banana 3 层面的文本思考已由图像模型处理，不必再走主线模型。",
-    "originalText": "text thinking happens at the nano banana level, not the main model level",
-    "sourceUrl": "https://x.com/OfficialLoganK/status/2130485232025399639"
   }
 ]
