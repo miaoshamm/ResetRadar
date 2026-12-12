@@ -1,5 +1,26 @@
 [
   {
+    "id": "thsottiaux-speeds-back-target-20261213",
+    "provider": "openai",
+    "providerLabel": "ChatGPT / Codex",
+    "category": "person",
+    "author": "Tibo",
+    "handle": "@thsottiaux",
+    "role": "ChatGPT / Codex",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+    "publishedAt": "2026-12-13T12:00:00+08:00",
+    "summary": "Tibo 称 GPT-6.3 Astra 速度已恢复到目标水平，让用户放开使用；未提及新的额度重置。",
+    "originalText": "Speeds are back within target. Go wild.",
+    "likes": 0,
+    "reposts": 0,
+    "liked": false,
+    "reposted": false,
+    "bookmarked": false,
+    "sourceVerified": true,
+    "sourceNote": "",
+    "sourceUrl": null
+  },
+  {
     "id": "thsottiaux-not-real-now-real-astra-20261213",
     "provider": "openai",
     "providerLabel": "ChatGPT / Codex",
@@ -2124,27 +2145,5 @@
     "summary": "用户称 Antigravity 昨日再次重置、周额度刷新时间顺延；同日多位用户称未等到重置，官方无公告，传闻互相矛盾。",
     "originalText": "昨天 Antigravity 又重置一次，周额度刷新时间顺延。",
     "sourceUrl": "https://x.com/yiyi222777/status/2130509994101756026"
-  },
-  {
-    "likes": 0,
-    "reposts": 0,
-    "liked": false,
-    "reposted": false,
-    "bookmarked": false,
-    "sourceVerified": true,
-    "sourceNote": "",
-    "timeVerified": true,
-    "category": "person",
-    "id": "sundarpichai-nano-banana-epic-artists-20261209",
-    "provider": "google",
-    "providerLabel": "Gemini / Antigravity",
-    "author": "Sundar Pichai",
-    "handle": "@sundarpichai",
-    "role": "Google CEO",
-    "avatarUrl": "https://pbs.twimg.com/profile_images/2051799620062429184/AL8CoAUG_200x200.jpg",
-    "publishedAt": "2026-12-09T11:12:00+08:00",
-    "summary": "回复 Epic 的 Tim Sweeney，期待艺术家们用 Nano Banana 3 创作的作品。",
-    "originalText": "期待看到 Epic 的艺术家们用 Nano Banana 3 创作的作品。",
-    "sourceUrl": "https://x.com/sundarpichai/status/2130500846253384164"
   }
 ]
