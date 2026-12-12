@@ -4,7 +4,7 @@
       "lastResetAt": "2026-11-09T12:00:00+08:00",
       "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
       "probability24h": 10,
-      "probabilityReason": "本轮核查 @ClaudeDevs 最新仍为状态页数据帖，@claudeai 最新为 12月10日 Claude Duet 帖，@lydiahallie、@AnthropicAI、@bcherny、@DarioAmodei、@alexalbert__ 未见新重置宣布；维持 10%。",
+      "probabilityReason": "本轮核查 @ClaudeDevs 最新仍为状态页数据帖，@claudeai 最新为 12月10日 Claude Duet 帖，未见新重置宣布；维持 10%。",
       "summary": "Anthropic 11月10日发放的免费全量重置已于 12月10日到期；本轮核查未见新重置信号。"
     },
     "google": {
@@ -18,9 +18,9 @@
       "lastResetAt": "2026-12-12T12:00:00+08:00",
       "lastResetTitle": "Codex 全局额度重置落地",
       "probability24h": 20,
-      "probabilityReason": "本轮核查 @thsottiaux 最新仍为已确认落地的 Reset landed 帖（主号 12:27 已入库），未见新的重置承诺；刚重置过，未来 24 小时再重置概率维持 20%。",
+      "probabilityReason": "本轮核查 @thsottiaux 最新仍为已确认落地的 Reset landed 帖，未见新的重置承诺；刚重置过，未来 24 小时再重置概率维持 20%。",
       "summary": "OpenAI/Codex 重置已确认落地，Tibo 称 GPT-6.3 Astra 日快乐；短期再重置概率低。"
     }
   },
-  "updatedAt": "2026-12-12T12:48:00+08:00"
+  "updatedAt": "2026-12-12T13:18:00+08:00"
 }
