@@ -126,6 +126,27 @@
     "sourceUrl": null
   },
   {
+    "id": "officiallogank-neon-api-usage-growth-20261213",
+    "provider": "google",
+    "providerLabel": "Gemini / Antigravity",
+    "category": "person",
+    "author": "Logan Kilpatrick",
+    "handle": "@OfficialLoganK",
+    "role": "Gemini 产品负责人",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/1943787288955084800/QOl7OJMc_200x200.jpg",
+    "publishedAt": "2026-12-13T12:00:00+08:00",
+    "summary": "Logan Kilpatrick 称 Neon 在 API 中的用量大幅增长，增长势头惊人；未提及新的额度重置。",
+    "originalText": "Neon usage in the API is 📈📈📈 wild to see the growth",
+    "likes": 3800,
+    "reposts": 86,
+    "liked": false,
+    "reposted": false,
+    "bookmarked": false,
+    "sourceVerified": true,
+    "sourceNote": "",
+    "sourceUrl": "https://x.com/OfficialLoganK/status/2131968742959833277"
+  },
+  {
     "id": "thsottiaux-astra-adoption-speed-degraded-20261213",
     "provider": "openai",
     "providerLabel": "ChatGPT / Codex",
@@ -2123,26 +2144,5 @@
     "originalText": "Async tools are in public beta for Claude Managed Agents. Enable `async_tools` when you create a session, and the agent can respond to your messages while built-in, MCP, and custom tools run.",
     "likes": 19,
     "reposts": 1
-  },
-  {
-    "provider": "openai",
-    "providerLabel": "ChatGPT / Codex",
-    "category": "person",
-    "author": "OpenAI",
-    "handle": "@OpenAI",
-    "role": "OpenAI 官方",
-    "avatarUrl": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
-    "publishedAt": "2026-12-09T12:00:00+08:00",
-    "liked": false,
-    "reposted": false,
-    "bookmarked": false,
-    "sourceVerified": true,
-    "sourceNote": "",
-    "sourceUrl": null,
-    "id": "openai-chatgpt-energy-water-report-20261209",
-    "summary": "OpenAI 发布技术报告，披露回答一次典型 ChatGPT 或 Codex 查询的能耗、水耗与温室气体排放。",
-    "originalText": "We've gotten a lot of questions about how much power and water ChatGPT uses to answer your questions. So we studied it—and we've published a full technical report on the energy, water, and greenhouse gas emissions used to answer a typical ChatGPT or Codex query.",
-    "likes": 18500,
-    "reposts": 1700
   }
 ]
