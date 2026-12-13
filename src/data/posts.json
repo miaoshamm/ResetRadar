@@ -1,5 +1,26 @@
 [
   {
+    "id": "thsottiaux-fomo-pro100-codes-20261213",
+    "provider": "openai",
+    "providerLabel": "ChatGPT / Codex",
+    "category": "person",
+    "author": "Tibo",
+    "handle": "@thsottiaux",
+    "role": "ChatGPT / Codex",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+    "publishedAt": "2026-12-13T12:00:00+08:00",
+    "summary": "Tibo 称觉得自己订错套餐、怕错过 GPT-6.3 Astra 的用户可私信他，他会赠送一个月的 Pro 100 免费体验，手上有 500 个兑换码；未提及新的额度重置。",
+    "originalText": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
+    "likes": 2400,
+    "reposts": 168,
+    "liked": false,
+    "reposted": false,
+    "bookmarked": false,
+    "sourceVerified": true,
+    "sourceNote": "",
+    "sourceUrl": null
+  },
+  {
     "id": "thsottiaux-astra-pick-10-edit-20261213",
     "provider": "openai",
     "providerLabel": "ChatGPT / Codex",
@@ -2123,26 +2144,5 @@
     "sourceVerified": true,
     "sourceNote": "",
     "sourceUrl": "https://finchview.com/OpenAIDevs"
-  },
-  {
-    "id": "officiallogank-ultra-pilot-feedback-20261209",
-    "provider": "google",
-    "providerLabel": "Gemini / Antigravity",
-    "category": "person",
-    "author": "Logan Kilpatrick",
-    "handle": "@OfficialLoganK",
-    "role": "Gemini 产品负责人",
-    "avatarUrl": "https://pbs.twimg.com/profile_images/1943787288955084800/QOl7OJMc_200x200.jpg",
-    "publishedAt": "2026-12-09T12:00:00+08:00",
-    "summary": "请用户在 Ultra 第三方 harness 试点期间反馈体验；按计划试点将于明年 1 月 9 日结束。",
-    "originalText": "Please send us feedback during the pilot! The plan of record is for this to end on January 9th early next year but I am excited to see what we learn from this.",
-    "likes": 495,
-    "reposts": 17,
-    "liked": false,
-    "reposted": false,
-    "bookmarked": false,
-    "sourceVerified": true,
-    "sourceNote": "",
-    "sourceUrl": null
   }
 ]
