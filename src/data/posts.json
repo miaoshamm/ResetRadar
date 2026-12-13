@@ -294,6 +294,27 @@
     "sourceUrl": null
   },
   {
+    "id": "thsottiaux-600-codes-recap-20261213",
+    "provider": "openai",
+    "providerLabel": "ChatGPT / Codex",
+    "category": "person",
+    "author": "Tibo",
+    "handle": "@thsottiaux",
+    "role": "ChatGPT / Codex",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+    "publishedAt": "2026-12-13T12:00:00+08:00",
+    "summary": "Tibo 称最终发放了 600 个兑换码，并附上此次发放的小结；未提及新的额度重置。",
+    "originalText": "Ended up handing out 600 codes. Here is a small recap of what happened.",
+    "likes": 0,
+    "reposts": 0,
+    "liked": false,
+    "reposted": false,
+    "bookmarked": false,
+    "sourceVerified": true,
+    "sourceNote": "",
+    "sourceUrl": null
+  },
+  {
     "id": "thsottiaux-astra-adoption-speed-degraded-20261213",
     "provider": "openai",
     "providerLabel": "ChatGPT / Codex",
@@ -2123,26 +2144,5 @@
     "originalText": "We're expanding agent governance in self-hosted Claude Managed Agents with risk detection. You can already keep credentials in vaults and pause an agent. Now Claude can review sessions daily and flag risky behavior, like an agent misusing a credential or sending data outside your company.",
     "likes": 1000,
     "reposts": 65
-  },
-  {
-    "provider": "anthropic",
-    "providerLabel": "Claude",
-    "category": "person",
-    "author": "ClaudeDevs",
-    "handle": "@ClaudeDevs",
-    "role": "Claude 官方开发者账号",
-    "avatarUrl": "https://pbs.twimg.com/profile_images/2044472418815893504/xf14RxM8_200x200.png",
-    "publishedAt": "2026-12-09T12:00:00+08:00",
-    "liked": false,
-    "reposted": false,
-    "bookmarked": false,
-    "sourceVerified": true,
-    "sourceNote": "",
-    "sourceUrl": null,
-    "id": "claudedevs-risk-detection-session-flags-20261209",
-    "summary": "风险检测标记会话时展示操作、证据与修复建议，高风险会话可自动发邮件提醒并暂停智能体。",
-    "originalText": "When risk detection flags a session, it shows you what the agent did, the evidence, and a recommended fix. For high-risk sessions, it can email you and pause agents automatically, if enabled. Pausing interrupts sessions and refuses new work until you resume the agents.",
-    "likes": 57,
-    "reposts": 4
   }
 ]
