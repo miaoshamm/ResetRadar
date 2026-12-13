@@ -1,5 +1,26 @@
 [
   {
+    "id": "thsottiaux-astra-pick-10-edit-20261213",
+    "provider": "openai",
+    "providerLabel": "ChatGPT / Codex",
+    "category": "person",
+    "author": "Tibo",
+    "handle": "@thsottiaux",
+    "role": "ChatGPT / Codex",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+    "publishedAt": "2026-12-13T12:00:00+08:00",
+    "summary": "Tibo 让 Astra 从征集成果的帖子中挑选 10 个有代表性的例子剪成带音乐的视频并回帖到 X；未提及新的额度重置。",
+    "originalText": "Asked Astra to pick 10 things from the thread and make an edit.\n\n\"Look through the thread and find 10 impressive and diverse examples and make a video with music to post back on x. Visual, but don't make the underlying examples about games or animation, people have seen a lot of it and understand it's super good at it already.\"",
+    "likes": 0,
+    "reposts": 0,
+    "liked": false,
+    "reposted": false,
+    "bookmarked": false,
+    "sourceVerified": true,
+    "sourceNote": "",
+    "sourceUrl": null
+  },
+  {
     "id": "thsottiaux-speeds-back-target-20261213",
     "provider": "openai",
     "providerLabel": "ChatGPT / Codex",
@@ -2123,27 +2144,5 @@
     "sourceVerified": true,
     "sourceNote": "",
     "sourceUrl": null
-  },
-  {
-    "likes": 0,
-    "reposts": 0,
-    "liked": false,
-    "reposted": false,
-    "bookmarked": false,
-    "sourceVerified": false,
-    "sourceNote": "传闻待核验：用户称 Antigravity 昨日再次重置，但同日有用户称未等到重置，官方无公告。",
-    "timeVerified": true,
-    "id": "yiyi222777-antigravity-reset-claim-20261209",
-    "provider": "google",
-    "providerLabel": "Gemini / Antigravity",
-    "category": "person",
-    "author": "yiyi222777",
-    "handle": "@yiyi222777",
-    "role": "第三方用户",
-    "avatarUrl": "",
-    "publishedAt": "2026-12-09T11:49:00+08:00",
-    "summary": "用户称 Antigravity 昨日再次重置、周额度刷新时间顺延；同日多位用户称未等到重置，官方无公告，传闻互相矛盾。",
-    "originalText": "昨天 Antigravity 又重置一次，周额度刷新时间顺延。",
-    "sourceUrl": "https://x.com/yiyi222777/status/2130509994101756026"
   }
 ]
