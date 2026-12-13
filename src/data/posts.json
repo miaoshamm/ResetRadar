@@ -1,5 +1,26 @@
 [
   {
+    "id": "thsottiaux-3x-permanent-astra-20261213",
+    "provider": "openai",
+    "providerLabel": "ChatGPT / Codex",
+    "category": "person",
+    "author": "Tibo",
+    "handle": "@thsottiaux",
+    "role": "ChatGPT / Codex",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+    "publishedAt": "2026-12-13T13:18:00+08:00",
+    "summary": "第三方追踪引述 Tibo 称 GPT-6.3 Astra 的 3 倍用量是永久政策；未提及新的额度重置。",
+    "originalText": "The 3X is permanent on GPT-6.3 Astra.",
+    "likes": 0,
+    "reposts": 0,
+    "liked": false,
+    "reposted": false,
+    "bookmarked": false,
+    "sourceVerified": false,
+    "sourceNote": "第三方追踪线索待核验：Codex Resets 引述 Tibo 称 GPT-6.3 Astra 的 3 倍用量为永久政策，尚未见官方原帖佐证。",
+    "sourceUrl": "https://bsky.app/profile/codex.si-resets.com/post/3n4joeodaji2b"
+  },
+  {
     "id": "thsottiaux-fomo-pro100-codes-20261213",
     "provider": "openai",
     "providerLabel": "ChatGPT / Codex",
@@ -2123,26 +2144,5 @@
     "originalText": "We've gotten a lot of questions about how much power and water ChatGPT uses to answer your questions. So we studied it—and we've published a full technical report on the energy, water, and greenhouse gas emissions used to answer a typical ChatGPT or Codex query.",
     "likes": 18500,
     "reposts": 1700
-  },
-  {
-    "id": "openaidevs-codex-event-advent-20261209",
-    "provider": "openai",
-    "providerLabel": "OpenAI",
-    "category": "person",
-    "author": "OpenAI Developers",
-    "handle": "@OpenAIDevs",
-    "role": "OpenAI 官方开发者账号",
-    "avatarUrl": "https://pbs.twimg.com/profile_images/2022002720971096064/l3Kyt4qt_200x200.jpg",
-    "publishedAt": "2026-12-09T12:00:00+08:00",
-    "summary": "转发 Daniel Green 的 Codex 社区活动回顾第 9 天：在行驶的火车上办黑客松。",
-    "originalText": "In the Codex Community's first year, Ambassadors led 350+ global events. Today is Day 9: a hackathon on a moving train in Kochi.",
-    "likes": 58,
-    "reposts": 11,
-    "liked": false,
-    "reposted": false,
-    "bookmarked": false,
-    "sourceVerified": true,
-    "sourceNote": "",
-    "sourceUrl": "https://finchview.com/OpenAIDevs"
   }
 ]
