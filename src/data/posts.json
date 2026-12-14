@@ -1,5 +1,26 @@
 [
   {
+    "id": "thsottiaux-fun-things-people-said-20261214",
+    "provider": "openai",
+    "providerLabel": "ChatGPT / Codex",
+    "category": "person",
+    "author": "Tibo",
+    "handle": "@thsottiaux",
+    "role": "ChatGPT / Codex",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+    "publishedAt": "2026-12-14T12:00:00+08:00",
+    "summary": "Tibo 分享了人们用 GPT-6.3 Astra 说过或尝试过的一些有趣内容；未提及新的额度重置。",
+    "originalText": "Some fun things people said or tried",
+    "likes": 74,
+    "reposts": 0,
+    "liked": false,
+    "reposted": false,
+    "bookmarked": false,
+    "sourceVerified": true,
+    "sourceNote": "",
+    "sourceUrl": null
+  },
+  {
     "id": "thsottiaux-3x-permanent-astra-20261213",
     "provider": "openai",
     "providerLabel": "ChatGPT / Codex",
@@ -2123,26 +2144,5 @@
     "originalText": "Our work with Mazda offers a glimpse into how AI could transform physical engineering. With Astra carrying out design, meshing, simulation, and optimization, engineers can spend more time creatively exploring new designs and investigating the physics behind them.",
     "likes": 119,
     "reposts": 3
-  },
-  {
-    "provider": "anthropic",
-    "providerLabel": "Claude",
-    "category": "person",
-    "author": "ClaudeDevs",
-    "handle": "@ClaudeDevs",
-    "role": "Claude 官方开发者账号",
-    "avatarUrl": "https://pbs.twimg.com/profile_images/2044472418815893504/xf14RxM8_200x200.png",
-    "publishedAt": "2026-12-09T12:00:00+08:00",
-    "liked": false,
-    "reposted": false,
-    "bookmarked": false,
-    "sourceVerified": true,
-    "sourceNote": "",
-    "sourceUrl": null,
-    "id": "claudedevs-agent-governance-risk-detection-20261209",
-    "summary": "ClaudeDevs 宣布自托管 Claude Managed Agents 扩展智能体治理，新增风险检测，可每日审查会话并标记高风险行为。",
-    "originalText": "We're expanding agent governance in self-hosted Claude Managed Agents with risk detection. You can already keep credentials in vaults and pause an agent. Now Claude can review sessions daily and flag risky behavior, like an agent misusing a credential or sending data outside your company.",
-    "likes": 1000,
-    "reposts": 65
   }
 ]
