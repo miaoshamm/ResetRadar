@@ -378,6 +378,27 @@
     "sourceUrl": null
   },
   {
+    "id": "thsottiaux-3x-weekly-limit-5h-20261213",
+    "provider": "openai",
+    "providerLabel": "ChatGPT / Codex",
+    "category": "person",
+    "author": "Tibo",
+    "handle": "@thsottiaux",
+    "role": "ChatGPT / Codex",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+    "publishedAt": "2026-12-13T12:00:00+08:00",
+    "summary": "第三方追踪引述 Tibo 澄清：GPT-6.3 Astra 的 3 倍用量适用于周额度，Plus 的 5 小时额度不变，Pro 无 5 小时额度限制；未提及新的额度重置。",
+    "originalText": "The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.",
+    "likes": 0,
+    "reposts": 0,
+    "liked": false,
+    "reposted": false,
+    "bookmarked": false,
+    "sourceVerified": false,
+    "sourceNote": "第三方追踪线索待核验：ResetBeacon 引述 Tibo 12月13日的限额澄清，尚未见官方原帖佐证。",
+    "sourceUrl": "https://resetbeacon.com/history/"
+  },
+  {
     "id": "thsottiaux-astra-adoption-speed-degraded-20261213",
     "provider": "openai",
     "providerLabel": "ChatGPT / Codex",
@@ -2123,26 +2144,5 @@
     "sourceVerified": true,
     "sourceNote": "",
     "sourceUrl": null
-  },
-  {
-    "provider": "openai",
-    "providerLabel": "ChatGPT / Codex",
-    "category": "person",
-    "author": "OpenAI",
-    "handle": "@OpenAI",
-    "role": "OpenAI 官方",
-    "avatarUrl": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
-    "publishedAt": "2026-12-09T12:00:00+08:00",
-    "liked": false,
-    "reposted": false,
-    "bookmarked": false,
-    "sourceVerified": true,
-    "sourceNote": "",
-    "sourceUrl": null,
-    "id": "openai-mazda-astra-car-design-20261209",
-    "summary": "OpenAI 与马自达分享研究：Codex 中的 Astra 帮助工程师探索汽车设计、降低风阻并提升碰撞吸能。",
-    "originalText": "We're sharing our research with @Mazda_PR on how AI agents can help engineers explore a wide range of car designs and pursue performance gains that were previously out of reach. Using the tools Mazda's engineers already use, Astra in Codex designed and simulated parts to reduce aerodynamic drag and absorb more energy in a crash. Working with AI agents gives Mazda's engineers more room to explore how to improve performance while preserving the car's distinctive design.",
-    "likes": 3200,
-    "reposts": 258
   }
 ]
