@@ -168,6 +168,27 @@
     "sourceUrl": null
   },
   {
+    "id": "claudedevs-auto-compact-background-20261214",
+    "provider": "anthropic",
+    "providerLabel": "Claude",
+    "category": "person",
+    "author": "ClaudeDevs",
+    "handle": "@ClaudeDevs",
+    "role": "官方开发者账号",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/2044472418815893504/xf14RxM8_200x200.png",
+    "publishedAt": "2026-12-14T12:00:00+08:00",
+    "summary": "ClaudeDevs 称本地 Claude Code 会话的 auto-compact 现可在后台提前启动，减少等待；未提及新的额度重置。",
+    "originalText": "Auto-compact now starts in the background in local Claude Code sessions, so you wait a lot less.\n\nClaude writes the summary before your context fills up, so it's usually ready when you need it. This can use slightly more of your plan, and you can turn it off in /config.",
+    "likes": 577,
+    "reposts": 33,
+    "liked": false,
+    "reposted": false,
+    "bookmarked": false,
+    "sourceVerified": true,
+    "sourceNote": "",
+    "sourceUrl": null
+  },
+  {
     "id": "thsottiaux-3x-across-all-usage-20261214",
     "provider": "openai",
     "providerLabel": "ChatGPT / Codex",
@@ -2121,27 +2142,5 @@
     "summary": "称 Nano Banana 3 已覆盖 Gemini App、API、AI Studio、Search、Flow 等几乎所有 Google AI 入口。",
     "originalText": "Nano Banana 3 已覆盖 Gemini App、API、AI Studio、Search、Flow 等几乎所有 Google AI 入口。",
     "sourceUrl": "https://x.com/OfficialLoganK/status/2130541277527888337"
-  },
-  {
-    "likes": 0,
-    "reposts": 0,
-    "liked": false,
-    "reposted": false,
-    "bookmarked": false,
-    "sourceVerified": false,
-    "sourceNote": "传闻待核验：第三方用户称 Antigravity 赠送重置后周刷新时间被顺延，Claude 赠送重置不影响原周期，官方无公告。",
-    "timeVerified": true,
-    "id": "donghaohm-reset-delay-rumor-20261209",
-    "provider": "google",
-    "providerLabel": "Gemini / Antigravity",
-    "category": "person",
-    "author": "DONG",
-    "handle": "@DonghaoHm",
-    "role": "第三方用户",
-    "avatarUrl": "https://pbs.twimg.com/profile_images/2113691326806204416/z-mFCQbP_200x200.jpg",
-    "publishedAt": "2026-12-09T13:31:00+08:00",
-    "summary": "第三方用户称 Antigravity 昨天送了一次额度重置、周额度刷新时间也被顺延，与 Codex 相同；Claude 赠送重置据称不影响原刷新周期。",
-    "originalText": "反重力昨天送了一次额度重置，结果周额度刷新时间也被顺延了，跟 Codex 简直一个模子刻出来的；反倒是 A➗，据说赠送额度重置还不影响原来的刷新周期。",
-    "sourceUrl": "https://x.com/DonghaoHm/status/2130535663401566551"
   }
 ]
