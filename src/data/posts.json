@@ -1,5 +1,26 @@
 [
   {
+    "id": "thsottiaux-skydive-20261214",
+    "provider": "openai",
+    "providerLabel": "ChatGPT / Codex",
+    "category": "person",
+    "author": "Tibo",
+    "handle": "@thsottiaux",
+    "role": "ChatGPT / Codex",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+    "publishedAt": "2026-12-14T12:00:00+08:00",
+    "summary": "Tibo 发布单词帖「Skydive」预告新功能；未提及新的额度重置。",
+    "originalText": "Skydive",
+    "sourceUrl": null,
+    "sourceVerified": true,
+    "sourceNote": "",
+    "likes": 3400,
+    "reposts": 69,
+    "liked": false,
+    "reposted": false,
+    "bookmarked": false
+  },
+  {
     "id": "thsottiaux-skydive-pro-business-20261214",
     "provider": "openai",
     "providerLabel": "ChatGPT / Codex",
@@ -2098,28 +2119,6 @@
     "sourceVerified": true,
     "sourceNote": "",
     "sourceUrl": "https://x.com/OpenAIDevs/status/2130816562148114866",
-    "timeVerified": true
-  },
-  {
-    "id": "claudedevs-merge-rate-7x-20261210",
-    "provider": "anthropic",
-    "providerLabel": "Claude",
-    "category": "person",
-    "author": "ClaudeDevs",
-    "handle": "@ClaudeDevs",
-    "role": "官方开发者账号",
-    "avatarUrl": "https://pbs.twimg.com/profile_images/2044472418815893504/xf14RxM8_200x200.png",
-    "publishedAt": "2026-12-10T07:14:00+08:00",
-    "summary": "6 月至 10 月 Claude Code 与应用的合并量增至 7 倍、回滚率降约三分之二，并说明哪些 PR 仍需人工审查。",
-    "originalText": "From June to October, merge volume across Claude Code and our apps grew 7x while rollback rates fell by about two-thirds.",
-    "likes": 0,
-    "reposts": 0,
-    "liked": false,
-    "reposted": false,
-    "bookmarked": false,
-    "sourceVerified": true,
-    "sourceNote": "",
-    "sourceUrl": "https://x.com/ClaudeDevs/status/2130803209757458886",
     "timeVerified": true
   }
 ]
