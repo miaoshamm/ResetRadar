@@ -5,7 +5,7 @@
       "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
       "probability24h": 10,
       "probabilityReason": "未见已确认的新重置宣布，维持 10%。",
-      "summary": "Anthropic 11月10日发放的免费全量重置已于 12月10日到期；本轮核查见 ClaudeDevs 的 /eval-builder 与 Claude Docs 复盘帖，未见新重置信号。"
+      "summary": "Anthropic 11月10日发放的免费全量重置已于 12月10日到期；本轮核查见 Alex Albert 的 AI 展望帖，未见新重置信号。"
     },
     "google": {
       "lastResetAt": "2026-12-06T06:05:00+08:00",
@@ -19,8 +19,8 @@
       "lastResetTitle": "Codex 全局额度重置落地",
       "probability24h": 20,
       "probabilityReason": "12月12日 Codex 重置刚落地；本轮未见官方新的重置承诺，第三方单用户窗口重置说法待核验，维持 20%。",
-      "summary": "OpenAI/Codex 重置已于 12月12日确认落地；本轮核查见 OpenAI Developers 转发 Agents API outcomes 更新，未见新的重置承诺，短期再重置概率低。"
+      "summary": "OpenAI/Codex 重置已于 12月12日确认落地；本轮核查见 Greg Brockman 与 Romain Huet 的产品帖，未见新的重置承诺，短期再重置概率低。"
     }
   },
-  "updatedAt": "2026-12-15T12:48:00+08:00"
+  "updatedAt": "2026-12-15T13:18:00+08:00"
 }
