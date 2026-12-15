@@ -5,22 +5,22 @@
       "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
       "probability24h": 10,
       "probabilityReason": "未见已确认的新重置宣布，维持 10%。",
-      "summary": "Anthropic 11月10日发放的免费全量重置已到期；本轮未见新重置信号，仅 Lydia Hallie 欢迎 Kath Korevec 加入 Claude Code 团队。"
+      "summary": "Anthropic 11月10日发放的免费全量重置已到期；本轮官方动态为 Claude Science 并入 Claude、桌面端 Broadcast mode，未见新重置信号。"
     },
     "google": {
       "lastResetAt": "2026-12-06T06:05:00+08:00",
       "lastResetTitle": "Antigravity Gemini 额度全量重置",
       "probability24h": 20,
       "probabilityReason": "未见官方重置宣布；Antigravity Banked Resets 测试说法为单用户传闻待核验，小幅上调至 20%。",
-      "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；本轮未见官方新重置信号，Antigravity Banked Resets 测试说法仍为单用户传闻待核验。"
+      "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；本轮官方动态为 Lyria 4 发布，未见新重置信号，Antigravity Banked Resets 测试说法仍为单用户传闻待核验。"
     },
     "openai": {
       "lastResetAt": "2026-12-12T12:00:00+08:00",
       "lastResetTitle": "Codex 全局额度重置落地",
-      "probability24h": 45,
-      "probabilityReason": "12月16日凌晨多名用户报告 Codex/ChatGPT 额度再次被全局重置（周额度回到100%），为继12月15日早间一波后的又一波，官方仍未发公告，传闻待核验；未来24小时再现一波重置概率上调至45%。",
-      "summary": "OpenAI/Codex 12月12日重置已落地；12月16日凌晨多名用户报告额度再次被全局重置（继12月15日早间一波之后），官方仍未发公告，传闻待核验。"
+      "probability24h": 50,
+      "probabilityReason": "12月16日凌晨多名用户报告 Codex/ChatGPT 额度再次被全局重置，02:49–02:54 仍有新的独立报告（周额度拉满、用掉 banked reset 后又被重置），官方仍未发公告，传闻待核验；未来24小时再现一波重置概率上调至50%。",
+      "summary": "OpenAI/Codex 12月12日重置已落地；12月16日凌晨多名用户报告额度再次被全局重置且报告持续到02:54，官方仍未发公告，传闻待核验。"
     }
   },
-  "updatedAt": "2026-12-16T02:18:00+08:00"
+  "updatedAt": "2026-12-16T03:18:00+08:00"
 }
