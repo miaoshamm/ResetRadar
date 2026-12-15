@@ -294,6 +294,27 @@
     "summary": "ClaudeDevs 称 /eval-builder 已随 Claude 订阅进入公开 beta，eval 计入用量；未提及新的额度重置。"
   },
   {
+    "author": "Gemini App",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/1940093473564073984/jiafRcO0_200x200.png",
+    "bookmarked": false,
+    "category": "person",
+    "handle": "@GeminiApp",
+    "id": "geminiapp-agent-japan-launch-20261215",
+    "liked": false,
+    "likes": 1305,
+    "originalText": "本日の朝、Gemini アプリのエージェント機能が日本でも利用可能に！スマホ上で外出先の予定を計画したり、自宅から買い物をしたり、スケジュール管理や情報収集をまとめて任せられる便利な機能です。",
+    "provider": "google",
+    "providerLabel": "Gemini / Antigravity",
+    "publishedAt": "2026-12-15T12:00:00+08:00",
+    "reposted": false,
+    "reposts": 191,
+    "role": "Gemini 官方产品账号",
+    "sourceNote": "",
+    "sourceUrl": "https://x.com/googlejapan/status/2000507245580824835",
+    "sourceVerified": true,
+    "summary": "Gemini 官方转引 Google Japan 消息，称 Gemini 应用的 Agent 功能今早已在日本上线，可代办行程规划、购物与日程管理；未提及新的额度重置。"
+  },
+  {
     "author": "Claude Developers",
     "avatarUrl": "https://pbs.twimg.com/profile_images/2044472418815893504/xf14RxM8_200x200.png",
     "bookmarked": false,
@@ -2094,26 +2115,5 @@
     "sourceUrl": "https://x.com/romainhuet/status/2131197125086281741",
     "sourceVerified": true,
     "summary": "Romain Huet 转发 Ed Bayes 关于 ChatGPT/Codex 简化设计的帖子，称这次为 ChatGPT 与 Codex 带来了大量打磨与界面焕新。"
-  },
-  {
-    "author": "OpenAI",
-    "avatarUrl": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
-    "bookmarked": false,
-    "category": "person",
-    "handle": "@OpenAI",
-    "id": "openai-gpt63-astra-3x-usage-20261211",
-    "liked": false,
-    "likes": 4000,
-    "originalText": "GPT-6.3 Astra can build things end to end that no model could before. Including this video. It sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way. Rolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan.",
-    "provider": "openai",
-    "providerLabel": "OpenAI",
-    "publishedAt": "2026-12-11T12:00:00+08:00",
-    "reposted": false,
-    "reposts": 567,
-    "role": "OpenAI 官方",
-    "sourceNote": "",
-    "sourceUrl": "https://x.com/OpenAI/status/2131466959531442389",
-    "sourceVerified": true,
-    "summary": "OpenAI 发布 GPT-6.3 Astra 并开始推送，Plus、Pro 与 Business 计划的用量为 GPT-6.2 Astra 的 3 倍；未宣布额度重置。"
   }
 ]
