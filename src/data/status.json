@@ -17,10 +17,10 @@
     "openai": {
       "lastResetAt": "2026-12-12T12:00:00+08:00",
       "lastResetTitle": "Codex 全局额度重置落地",
-      "probability24h": 35,
-      "probabilityReason": "多名用户报告 Codex/ChatGPT 额度被重置，疑与 Chat/Work/Codex 合并推送有关，官方未发重置公告；Tibo 仅否认 Astra 临时加码。传闻待核验，维持 35%。",
-      "summary": "OpenAI/Codex 12月12日重置已落地；Chat 与 Work 合并后多名用户报告额度被重置（疑为合并推送所致），官方未发重置公告，Tibo 否认 Astra 临时加码。"
+      "probability24h": 45,
+      "probabilityReason": "12月16日凌晨多名用户报告 Codex/ChatGPT 额度再次被全局重置（周额度回到100%），为继12月15日早间一波后的又一波，官方仍未发公告，传闻待核验；未来24小时再现一波重置概率上调至45%。",
+      "summary": "OpenAI/Codex 12月12日重置已落地；12月16日凌晨多名用户报告额度再次被全局重置（继12月15日早间一波之后），官方仍未发公告，传闻待核验。"
     }
   },
-  "updatedAt": "2026-12-16T00:48:00+08:00"
+  "updatedAt": "2026-12-16T02:18:00+08:00"
 }
