@@ -1,5 +1,26 @@
 [
   {
+    "author": "Demis Hassabis",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_200x200.jpg",
+    "bookmarked": false,
+    "category": "person",
+    "handle": "@demishassabis",
+    "id": "demishassabis-neon-personality-experiment-20261215",
+    "liked": false,
+    "likes": 0,
+    "originalText": "This is a fascinating experiment by @miu21590! Really proud of Neon's responses here. I'm increasingly of the opinion that model personality is going to have a big impact on safety, especially in the multi-lineage multi-agentic world we are likely entering...",
+    "provider": "google",
+    "providerLabel": "Gemini / Antigravity",
+    "publishedAt": "2026-12-15T12:00:00+08:00",
+    "reposted": false,
+    "reposts": 0,
+    "role": "Google DeepMind CEO",
+    "sourceNote": "",
+    "sourceUrl": null,
+    "sourceVerified": true,
+    "summary": "Demis Hassabis 转引一项模型人格实验，称对 Neon 的回应感到自豪，并认为模型人格将对安全产生重大影响；未提及新的额度重置。"
+  },
+  {
     "author": "Varun Mohan",
     "avatarUrl": "https://pbs.twimg.com/profile_images/1658293192549339138/V0Y7u33__200x200.jpg",
     "bookmarked": false,
@@ -2094,27 +2115,5 @@
     "sourceUrl": null,
     "sourceVerified": true,
     "summary": "Demis 称眼镜一直是体验 Gemini 最自然的方式之一，祝贺 Gemini 智能眼镜上市的各团队与合作伙伴。"
-  },
-  {
-    "author": "ClaudeDevs",
-    "avatarUrl": "https://pbs.twimg.com/profile_images/2044472418815893504/xf14RxM8_200x200.png",
-    "bookmarked": false,
-    "category": "person",
-    "handle": "@ClaudeDevs",
-    "id": "claudedevs-claude-approvals-setup-20261210",
-    "liked": false,
-    "likes": 818,
-    "originalText": "We've had questions about how to set up Claude Approvals (in beta on Team and Enterprise plans).\n\nYou can start with a policy file that sets which PRs Claude can approve and who signs off. Run it in observe mode to see what it would decide on real PRs before you enforce it.",
-    "provider": "anthropic",
-    "providerLabel": "Claude",
-    "publishedAt": "2026-12-11T03:51:00+08:00",
-    "reposted": false,
-    "reposts": 35,
-    "role": "官方开发者账号",
-    "sourceNote": "",
-    "sourceUrl": "https://x.com/ClaudeDevs/status/2131114528100237504",
-    "sourceVerified": true,
-    "summary": "ClaudeDevs 介绍 Team 与 Enterprise 测试版 Claude Approvals 的配置：用策略文件规定 Claude 可批准哪些 PR 及签署人，先以 observe 模式试运行再强制执行。",
-    "timeVerified": true
   }
 ]
