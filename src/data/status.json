@@ -12,7 +12,7 @@
       "lastResetTitle": "Antigravity Gemini 额度全量重置",
       "probability24h": 15,
       "probabilityReason": "未见已确认的新重置宣布；距 12月6日重置约 9 天，维持 15%。",
-      "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；本轮核查见 Gemini agent 等产品帖，未见新重置信号。"
+      "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；本轮核查见 Varun Mohan 发布 Antigravity 2.41.0 修复磁盘写入，未见新重置信号。"
     },
     "openai": {
       "lastResetAt": "2026-12-12T12:00:00+08:00",
@@ -22,5 +22,5 @@
       "summary": "OpenAI/Codex 重置已于 12月12日确认落地；本轮核查见 Greg Brockman 与 Romain Huet 的产品帖，未见新的重置承诺，短期再重置概率低。"
     }
   },
-  "updatedAt": "2026-12-15T15:18:00+08:00"
+  "updatedAt": "2026-12-15T15:48:00+08:00"
 }
