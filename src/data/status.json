@@ -5,14 +5,14 @@
       "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
       "probability24h": 10,
       "probabilityReason": "未见已确认的新重置宣布；有用户指出距上次 Claude usage reset 已36天，晚间官方无新公告，维持 10%。",
-      "summary": "Anthropic 11月10日发放的免费全量重置已到期；深夜官方只推广播客新一期，未见额度/重置相关新帖，未见新重置信号。"
+      "summary": "Anthropic 11月10日发放的免费全量重置已到期；深夜官方无额度/重置相关新帖，未见新重置信号。"
     },
     "google": {
       "lastResetAt": "2026-12-06T06:05:00+08:00",
       "lastResetTitle": "Antigravity Gemini 额度全量重置",
       "probability24h": 20,
       "probabilityReason": "未见官方重置宣布；晚间 Google 官方无额度/重置新帖，维持 20%。",
-      "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；晚间未见官方新重置公告，Banked Resets 说法仍为传闻待核验。"
+      "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；深夜未见官方新重置公告，Banked Resets 说法仍为传闻待核验。"
     },
     "openai": {
       "lastResetAt": "2026-12-16T09:45:00+08:00",
@@ -22,5 +22,5 @@
       "summary": "OpenAI/Codex 12月16日凌晨重置已确认落地，站长本人 Business 账号实测确认；晚间只有用户请求 banked reset 与额度变紧的主观感受，官方未发公告。刚重置过，短期概率压低。"
     }
   },
-  "updatedAt": "2026-12-16T23:24:04+08:00"
+  "updatedAt": "2026-12-16T23:50:25+08:00"
 }
