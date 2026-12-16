@@ -5,7 +5,7 @@
       "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
       "probability24h": 10,
       "probabilityReason": "未见已确认的新重置宣布；有用户指出距上次 Claude usage reset 已36天，晚间官方无新公告，维持 10%。",
-      "summary": "Anthropic 11月10日发放的免费全量重置已到期；晚间官方无额度/重置相关新帖，未见新重置信号。"
+      "summary": "Anthropic 11月10日发放的免费全量重置已到期；深夜官方只推广播客新一期，未见额度/重置相关新帖，未见新重置信号。"
     },
     "google": {
       "lastResetAt": "2026-12-06T06:05:00+08:00",
@@ -22,5 +22,5 @@
       "summary": "OpenAI/Codex 12月16日凌晨重置已确认落地，站长本人 Business 账号实测确认；晚间只有用户请求 banked reset 与额度变紧的主观感受，官方未发公告。刚重置过，短期概率压低。"
     }
   },
-  "updatedAt": "2026-12-16T22:50:11+08:00"
+  "updatedAt": "2026-12-16T23:24:04+08:00"
 }
