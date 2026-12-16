@@ -1,5 +1,26 @@
 [
  {
+  "id": "mohansolo-antigravity-ttft-20261216",
+  "author": "Varun Mohan",
+  "handle": "@_mohansolo",
+  "role": "Antigravity 负责人",
+  "provider": "google",
+  "providerLabel": "Gemini / Antigravity",
+  "publishedAt": "2026-12-16T12:00:00+08:00",
+  "summary": "Varun Mohan 称通过将请求压缩近 2 倍，Antigravity 每次模型调用的平均首 token 时间（TTFT）已降低 8.5%，后续还会继续优化性能；未提及新的额度重置。",
+  "originalText": "We’ve cut down mean time to first token (TTFT) for every model call on Antigravity by 8.5% by compressing requests by close to 2x. Should be an even bigger win depending on internet connection.\n\nWe are continually improving performance on the app and as always, more to come!",
+  "sourceUrl": null,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "category": "person",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/1658293192549339138/V0Y7u33__200x200.jpg",
+  "likes": 370,
+  "reposts": 11,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false
+ },
+ {
   "id": "cryy666666-plus-reset-not-received-20261216",
   "author": "CryY666666",
   "handle": "@CryY666666",
@@ -2275,26 +2296,5 @@
   "sourceUrl": null,
   "sourceVerified": true,
   "summary": "OpenAI 发布「Dive in.」短视频预告帖；未提及新的额度重置。"
- },
- {
-  "author": "Claude",
-  "avatarUrl": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_200x200.jpg",
-  "bookmarked": false,
-  "category": "person",
-  "handle": "@claudeai",
-  "id": "claudeai-widgets-android-scroll-type-20261214",
-  "liked": false,
-  "likes": 601,
-  "originalText": "On Android, you can also scroll through and type into the widgets you make with Claude. For example, scroll through your upcoming meetings, or type in your groceries and have them sorted by aisle.",
-  "provider": "anthropic",
-  "providerLabel": "Claude",
-  "publishedAt": "2026-12-14T12:00:00+08:00",
-  "reposted": false,
-  "reposts": 25,
-  "role": "Claude 官方产品账号",
-  "sourceNote": "",
-  "sourceUrl": null,
-  "sourceVerified": true,
-  "summary": "Claude 补充主屏幕小组件说明：Android 上可滚动并在小组件内输入，如查看会议或整理购物清单；未提及新的额度重置。"
  }
 ]
