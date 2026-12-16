@@ -1,5 +1,27 @@
 [
   {
+    "id": "claudeai-outlook-ga-20261217",
+    "author": "Claude",
+    "handle": "@claudeai",
+    "role": "Claude 官方产品账号",
+    "provider": "anthropic",
+    "providerLabel": "Claude",
+    "category": "person",
+    "publishedAt": "2026-12-17T01:14:17+08:00",
+    "timeVerified": true,
+    "summary": "Claude 官方称 Claude for Outlook 已正式可用，与 Excel、PowerPoint、Word 一同面向全部付费计划，并新增 Word 修订与更快的 PowerPoint 演示文稿构建；未提及新的额度重置。",
+    "originalText": "Claude for Outlook is now generally available, joining Claude for Excel, PowerPoint, and Word on all paid plans. We've also added new redlining capabilities in Word, and faster deck building in PowerPoint.",
+    "sourceUrl": "https://x.com/claudeai/status/2133249367868092649",
+    "sourceVerified": true,
+    "sourceNote": "",
+    "likes": 2600,
+    "reposts": 130,
+    "avatarUrl": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_200x200.jpg",
+    "liked": false,
+    "reposted": false,
+    "bookmarked": false
+  },
+  {
     "id": "zhhxiong-chatgpt-reset-feeling-20261216",
     "author": "zhhxiong",
     "handle": "@zhhxiong",
@@ -2359,33 +2381,5 @@
     "sourceUrl": "https://x.com/googlejapan/status/2000507245580824835",
     "sourceVerified": true,
     "summary": "Gemini 官方转引 Google Japan 消息，称 Gemini 应用的 Agent 功能今早已在日本上线，可代办行程规划、购物与日程管理；未提及新的额度重置。"
-  },
-  {
-    "id": "codexresets-multiple-reset-reports-20261215",
-    "provider": "openai",
-    "providerLabel": "ChatGPT / Codex",
-    "category": "reset",
-    "author": "Codex Resets",
-    "handle": "@codex_resets",
-    "avatarUrl": "",
-    "role": "第三方追踪",
-    "publishedAt": "2026-12-15T10:51:00+08:00",
-    "timeVerified": true,
-    "summary": "第三方追踪号称过去几小时收到多起 Codex 已被重置的报告并征集反馈，尚未确认；官方未发公告。",
-    "originalText": "We've received multiple reports that Codex has been reset over the past few hours.",
-    "sourceNote": "传闻待核验：第三方追踪号称收到多起 Codex 重置报告，官方未确认。",
-    "sourceUrl": "https://x.com/codex_resets/status/2132669947285536820",
-    "sourceVerified": false,
-    "reset": {
-      "announcedAt": "2026-12-15T10:51:00+08:00",
-      "effectiveAt": "",
-      "probability24h": 35,
-      "probabilityReason": "多名用户与第三方追踪号报告 Codex/ChatGPT 额度被重置，疑与 Chat/Work/Codex 合并推送有关，官方未确认；未来 24 小时再现一波重置概率上调至 35%。"
-    },
-    "likes": 824,
-    "reposts": 5,
-    "liked": false,
-    "reposted": false,
-    "bookmarked": false
   }
 ]
