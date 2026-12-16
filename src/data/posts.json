@@ -578,6 +578,27 @@
     "bookmarked": false
   },
   {
+    "id": "claudedevs-opentelemetry-ga-20261216",
+    "author": "Claude Developers",
+    "handle": "@ClaudeDevs",
+    "role": "Claude 官方开发者账号",
+    "provider": "anthropic",
+    "providerLabel": "Claude",
+    "category": "person",
+    "publishedAt": "2026-12-16T12:00:00+08:00",
+    "summary": "ClaudeDevs 称 OpenTelemetry 追踪已在 Claude Platform 正式可用（含 AWS 与 Google Cloud 上的 Claude），可将 Messages API、Managed Agents 与 Claude Code 的追踪发送到现有监控工具，并新增 MCP 工具调用追踪、token 用量与错误跟踪等；未提及新的额度重置。",
+    "originalText": "OpenTelemetry tracing is now generally available on the Claude Platform, including Claude Platform on AWS and Claude Models on Google Cloud (Anthropic Managed).\n\nSend traces from the Messages API, Claude Managed Agents, and Claude Code to monitoring tools you already use and love.",
+    "sourceUrl": null,
+    "sourceVerified": true,
+    "sourceNote": "",
+    "likes": 0,
+    "reposts": 0,
+    "avatarUrl": "https://pbs.twimg.com/profile_images/2044472418815893504/xf14RxM8_200x200.png",
+    "liked": false,
+    "reposted": false,
+    "bookmarked": false
+  },
+  {
     "id": "cryy666666-plus-reset-not-received-20261216",
     "author": "CryY666666",
     "handle": "@CryY666666",
@@ -2360,26 +2381,5 @@
     "sourceUrl": null,
     "sourceVerified": true,
     "summary": "ClaudeDevs 称 /eval-builder 已随 Claude 订阅进入公开 beta，eval 计入用量；未提及新的额度重置。"
-  },
-  {
-    "author": "Gemini App",
-    "avatarUrl": "https://pbs.twimg.com/profile_images/1940093473564073984/jiafRcO0_200x200.png",
-    "bookmarked": false,
-    "category": "person",
-    "handle": "@GeminiApp",
-    "id": "geminiapp-agent-japan-launch-20261215",
-    "liked": false,
-    "likes": 1305,
-    "originalText": "本日の朝、Gemini アプリのエージェント機能が日本でも利用可能に！スマホ上で外出先の予定を計画したり、自宅から買い物をしたり、スケジュール管理や情報収集をまとめて任せられる便利な機能です。",
-    "provider": "google",
-    "providerLabel": "Gemini / Antigravity",
-    "publishedAt": "2026-12-15T12:00:00+08:00",
-    "reposted": false,
-    "reposts": 191,
-    "role": "Gemini 官方产品账号",
-    "sourceNote": "",
-    "sourceUrl": "https://x.com/googlejapan/status/2000507245580824835",
-    "sourceVerified": true,
-    "summary": "Gemini 官方转引 Google Japan 消息，称 Gemini 应用的 Agent 功能今早已在日本上线，可代办行程规划、购物与日程管理；未提及新的额度重置。"
   }
 ]
