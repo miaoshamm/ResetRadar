@@ -18,9 +18,9 @@
       "lastResetAt": "2026-12-16T09:45:00+08:00",
       "lastResetTitle": "Codex / Business 额度重置已确认落地",
       "probability24h": 20,
-      "probabilityReason": "12月16日凌晨多名用户报告 Codex/ChatGPT 额度再次被重置，站长本人 Business 账号已实测确认额度重置落地；官方未发公告。刚重置过，未来24小时再重置概率压低至20%。",
-      "summary": "OpenAI/Codex 12月16日凌晨重置已确认落地：多名用户报告额度回满，站长本人 Business 账号实测确认；官方未发公告。刚重置过，短期概率压低。"
+      "probabilityReason": "12月16日凌晨 Codex/Business 额度重置已由站长本人 Business 账号实测确认落地；上午又有 Plus 随 Chat/Codex 配额合并重置的用户报告，也有用户称未拿到，官方未发公告。刚重置过，未来24小时再重置概率维持20%。",
+      "summary": "OpenAI/Codex 12月16日凌晨重置已确认落地：多名用户报告额度回满，站长本人 Business 账号实测确认；上午 Plus 随 Chat/Codex 配额合并重置的报告持续，也有用户称未拿到，官方未发公告。刚重置过，短期概率压低。"
     }
   },
-  "updatedAt": "2026-12-16T10:51:05+08:00"
+  "updatedAt": "2026-12-16T11:25:26+08:00"
 }
