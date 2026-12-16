@@ -4,23 +4,23 @@
       "lastResetAt": "2026-11-09T12:00:00+08:00",
       "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
       "probability24h": 10,
-      "probabilityReason": "未见已确认的新重置宣布，维持 10%。",
-      "summary": "Anthropic 11月10日发放的免费全量重置已到期；本轮官方无额度/重置相关新帖，未见新重置信号。"
+      "probabilityReason": "未见已确认的新重置宣布；傍晚有用户指出距上次 Claude usage reset 已36天，官方无新公告，维持 10%。",
+      "summary": "Anthropic 11月10日发放的免费全量重置已到期；傍晚官方无额度/重置相关新帖，未见新重置信号。"
     },
     "google": {
       "lastResetAt": "2026-12-06T06:05:00+08:00",
       "lastResetTitle": "Antigravity Gemini 额度全量重置",
       "probability24h": 20,
-      "probabilityReason": "未见官方重置宣布；下午 Antigravity 侧只有个人 5 小时窗口用尽等报告，无全员重置佐证，维持 20%。",
-      "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；下午未见官方新重置公告，只有个人额度窗口用尽的报告，Banked Resets 说法仍为传闻待核验。"
+      "probabilityReason": "未见官方重置宣布；傍晚 Google 官方只有科研进展转发，无额度/重置新帖，维持 20%。",
+      "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；傍晚未见官方新重置公告，Banked Resets 说法仍为传闻待核验。"
     },
     "openai": {
       "lastResetAt": "2026-12-16T09:45:00+08:00",
       "lastResetTitle": "Codex / Business 额度重置已确认落地",
       "probability24h": 20,
-      "probabilityReason": "12月16日凌晨 Codex/Business 额度重置已由站长本人 Business 账号实测确认落地；下午仍有 Plus 合并重置、重置券与重置后额度消失等用户报告，官方未发公告。刚重置过，未来24小时再重置概率维持20%。",
-      "summary": "OpenAI/Codex 12月16日凌晨重置已确认落地，站长本人 Business 账号实测确认；下午用户报告转为重置券解释、重置后额度消失与合并后更不经用，官方未发公告。刚重置过，短期概率压低。"
+      "probabilityReason": "12月16日凌晨 Codex/Business 额度重置已由站长本人 Business 账号实测确认落地；傍晚仍有个人称 ChatGPT 已重置，也有用户反驳称用量很快见底，官方未发公告。刚重置过，未来24小时再重置概率维持20%。",
+      "summary": "OpenAI/Codex 12月16日凌晨重置已确认落地，站长本人 Business 账号实测确认；傍晚个人报告相互矛盾，官方未发公告。刚重置过，短期概率压低。"
     }
   },
-  "updatedAt": "2026-12-16T19:48:00+08:00"
+  "updatedAt": "2026-12-16T20:24:00+08:00"
 }
