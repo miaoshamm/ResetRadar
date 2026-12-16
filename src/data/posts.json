@@ -832,6 +832,27 @@
     "bookmarked": false
   },
   {
+    "id": "demishassabis-gemini-titanium-cyber-defence-20261216",
+    "author": "Demis Hassabis",
+    "handle": "@demishassabis",
+    "role": "Google DeepMind CEO",
+    "provider": "google",
+    "providerLabel": "Gemini / Antigravity",
+    "category": "person",
+    "publishedAt": "2026-12-16T12:00:00+08:00",
+    "summary": "Demis Hassabis 称网络防御是紧迫优先事项，Gemini Titanium 将通过 Fairwind Beacon 计划为获批合作伙伴提供前沿网络防御；未提及新的额度重置。",
+    "originalText": "Cyber defence is an urgent priority. Gemini Titanium brings frontier cyber defence to approved partners via our Fairwind Beacon program - helping safeguard vital systems and stay ahead of rapidly evolving threats. More info: blog.google/innovation-and…",
+    "sourceUrl": null,
+    "sourceVerified": true,
+    "sourceNote": "",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_200x200.jpg",
+    "likes": 1700,
+    "reposts": 134,
+    "liked": false,
+    "reposted": false,
+    "bookmarked": false
+  },
+  {
     "id": "cryy666666-plus-reset-not-received-20261216",
     "author": "CryY666666",
     "handle": "@CryY666666",
@@ -2362,26 +2383,5 @@
     "sourceUrl": null,
     "sourceVerified": true,
     "summary": "Greg Brockman 发短帖称可摆脱键盘与鼠标（free yourself from your keyboard and mouse），呼应 Skydive 实时操控电脑；未提及新的额度重置。"
-  },
-  {
-    "author": "Greg Brockman",
-    "avatarUrl": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_200x200.jpg",
-    "bookmarked": false,
-    "category": "person",
-    "handle": "@gdb",
-    "id": "gdb-grateful-oracle-partnership-20261215",
-    "liked": false,
-    "likes": 3100,
-    "originalText": "grateful for our partnership with Oracle",
-    "provider": "openai",
-    "providerLabel": "ChatGPT / Codex",
-    "publishedAt": "2026-12-15T12:00:00+08:00",
-    "reposted": false,
-    "reposts": 89,
-    "role": "OpenAI 联合创始人",
-    "sourceNote": "",
-    "sourceUrl": null,
-    "sourceVerified": true,
-    "summary": "Greg Brockman 转引 Oracle 提前完成 1.2GW 数据中心的消息，称感谢与 Oracle 的合作；未提及新的额度重置。"
   }
 ]
