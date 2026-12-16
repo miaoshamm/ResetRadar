@@ -4,23 +4,23 @@
       "lastResetAt": "2026-11-09T12:00:00+08:00",
       "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
       "probability24h": 10,
-      "probabilityReason": "未见已确认的新重置宣布；本轮已查 ClaudeDevs（最新为 Messages API 迁移 Rust）与 claudeai（最新为 Radical Health 介绍、此前为 Claude for Outlook 正式可用），无额度/重置内容，维持10%（其余 Anthropic 账号未核查，结论暂定）。",
+      "probabilityReason": "未见已确认的新重置宣布；本轮已查 ClaudeDevs（最新为 Messages API 迁移 Rust 与 Rust SDK beta），无额度/重置内容，维持10%（claudeai 本轮遇429、其余 Anthropic 账号未核查，结论暂定）。",
       "summary": "Anthropic 11月10日发放的免费全量重置已到期；官方最新帖为 Radical Health 介绍与 Claude for Outlook 正式可用，未见新重置信号。"
     },
     "google": {
       "lastResetAt": "2026-12-06T06:05:00+08:00",
       "lastResetTitle": "Antigravity Gemini 额度全量重置",
       "probability24h": 20,
-      "probabilityReason": "未见官方重置宣布；本轮已查 _mohansolo（最新仍为 Antigravity TTFT 优化），无额度重置，维持20%（其余 Google 账号本轮未核查，结论暂定）。",
-      "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；本轮已查官方账号未见新重置公告，最新为 Gemini agent 向符合条件用户开放。"
+      "probabilityReason": "未见官方重置宣布；本轮已查 _mohansolo（最新仍为 Antigravity TTFT 优化）、GoogleDeepMind、GeminiApp、GoogleAIStudio 与 OfficialLoganK，最新均为 Gemini Live / Titanium / agent 相关发布，无额度重置，维持20%（GoogleAI 本轮超时、其余 Google 账号未核查，结论暂定）。",
+      "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；本轮已查官方账号未见新重置公告，最新为 Gemini Live 模型、Titanium 与 Gemini agent 相关发布。"
     },
     "openai": {
       "lastResetAt": "2026-12-16T09:45:00+08:00",
       "lastResetTitle": "Codex / Business 额度重置已确认落地",
       "probability24h": 20,
-      "probabilityReason": "12月16日凌晨 Codex/Business 额度重置已由站长本人 Business 账号实测确认落地；本轮已查 Tibo（最新带日期帖仍为12月14日）与 gdb（最新12月15日），无新重置公告。刚重置过，未来24小时再重置概率维持20%（romainhuet 本轮遇429、其余 OpenAI 账号未核查，结论暂定）。",
-      "summary": "OpenAI/Codex 12月16日凌晨重置已确认落地，站长本人 Business 账号实测确认；本轮已查官方人员无新公告。刚重置过，短期概率压低。"
+      "probabilityReason": "12月16日凌晨 Codex/Business 额度重置已由站长本人 Business 账号实测确认落地；本轮已查 Tibo（最新带日期帖仍为12月14日），无新重置公告。刚重置过，未来24小时再重置概率维持20%（其余 OpenAI 账号本轮未核查，结论暂定）。",
+      "summary": "OpenAI/Codex 12月16日凌晨重置已确认落地，站长本人 Business 账号实测确认；本轮已查 Tibo 无新公告。刚重置过，短期概率压低。"
     }
   },
-  "updatedAt": "2026-12-17T05:23:07+08:00"
+  "updatedAt": "2026-12-17T05:53:13+08:00"
 }
