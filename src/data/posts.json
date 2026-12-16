@@ -727,6 +727,27 @@
     "bookmarked": false
   },
   {
+    "id": "claudeai-radical-health-20261216",
+    "author": "Claude",
+    "handle": "@claudeai",
+    "role": "Claude 官方产品账号",
+    "provider": "anthropic",
+    "providerLabel": "Claude",
+    "category": "person",
+    "publishedAt": "2026-12-16T12:00:00+08:00",
+    "summary": "Claude 官方介绍 Radical Health：为美国各地癌症患者提供顶尖肿瘤专家意见与 24/7 护理支持，创始人兼 CEO Simone Korsgaard Jensen 分享其用 Claude 构建的经历；未提及新的额度重置。",
+    "originalText": "Radical Health gives cancer patients anywhere in the US an expert opinion on what their treatment would look like with the world’s top oncologists, plus 24/7 nursing support.\n\nFounder and CEO Simone Korsgaard Jensen on building it with Claude.",
+    "sourceUrl": null,
+    "sourceVerified": true,
+    "sourceNote": "",
+    "likes": 1200,
+    "reposts": 73,
+    "avatarUrl": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_200x200.jpg",
+    "liked": false,
+    "reposted": false,
+    "bookmarked": false
+  },
+  {
     "id": "cryy666666-plus-reset-not-received-20261216",
     "author": "CryY666666",
     "handle": "@CryY666666",
@@ -2362,26 +2383,5 @@
     "sourceUrl": "https://x.com/gdb/status/2132629869239595210",
     "sourceVerified": true,
     "summary": "Greg Brockman 发一句口号式短帖「free yourself from all constraints」；未提及新的额度重置。"
-  },
-  {
-    "author": "Greg Brockman",
-    "avatarUrl": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_200x200.jpg",
-    "bookmarked": false,
-    "category": "person",
-    "handle": "@gdb",
-    "id": "gdb-oracle-large-scale-site-20261215",
-    "liked": false,
-    "likes": 2100,
-    "originalText": "grateful to our partners at @Oracle for moving so fast to bring up a large-scale site…",
-    "provider": "openai",
-    "providerLabel": "ChatGPT / Codex",
-    "publishedAt": "2026-12-15T12:00:00+08:00",
-    "reposted": false,
-    "reposts": 70,
-    "role": "OpenAI 联合创始人",
-    "sourceNote": "",
-    "sourceUrl": "https://x.com/gdb/status/2132629837248381079",
-    "sourceVerified": true,
-    "summary": "Greg Brockman 感谢 Oracle 快速上线大规模站点以支持前沿模型训练；未提及新的额度重置。"
   }
 ]
