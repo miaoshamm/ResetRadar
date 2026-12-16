@@ -4,23 +4,23 @@
       "lastResetAt": "2026-11-09T12:00:00+08:00",
       "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
       "probability24h": 10,
-      "probabilityReason": "未见已确认的新重置宣布；本轮已查 ClaudeDevs，新帖为 OpenTelemetry 正式可用、无额度/重置内容，claudeai 因 FinchView 429 未核查，维持 10%。",
+      "probabilityReason": "未见已确认的新重置宣布；本轮已查 ClaudeDevs 与 claudeai，最新帖为 OpenTelemetry 与 Claude for Outlook 正式可用，无额度/重置内容，维持10%。",
       "summary": "Anthropic 11月10日发放的免费全量重置已到期；官方最新帖为 Claude for Outlook 与 OpenTelemetry 正式可用，未见新重置信号。"
     },
     "google": {
       "lastResetAt": "2026-12-06T06:05:00+08:00",
       "lastResetTitle": "Antigravity Gemini 额度全量重置",
       "probability24h": 20,
-      "probabilityReason": "未见官方重置宣布；本轮已查 Varun Mohan，最新帖为 Antigravity TTFT 优化、无额度重置，其余 Google 账号因 FinchView 429 未核查，维持 20%。",
-      "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；本轮覆盖受限，未见官方新重置公告，Banked Resets 说法仍为传闻待核验。"
+      "probabilityReason": "未见官方重置宣布；本轮已查 Varun Mohan、GoogleDeepMind 与 GeminiApp，最新帖为 Antigravity TTFT 优化、Gemini Titanium 与 Windows 版 Gemini 更新，无额度重置，维持20%。",
+      "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；本轮已查官方账号未见新重置公告，最新为 Windows 版 Gemini 更新。"
     },
     "openai": {
       "lastResetAt": "2026-12-16T09:45:00+08:00",
       "lastResetTitle": "Codex / Business 额度重置已确认落地",
       "probability24h": 20,
-      "probabilityReason": "12月16日凌晨 Codex/Business 额度重置已由站长本人 Business 账号实测确认落地；本轮 FinchView 上 Tibo 最新带日期帖仅到12月14日、其余 OpenAI 账号因 FinchView 429 未核查，第三方追踪交叉核查截至12月16日未见新重置。刚重置过，未来24小时再重置概率维持20%。",
+      "probabilityReason": "12月16日凌晨 Codex/Business 额度重置已由站长本人 Business 账号实测确认落地；本轮已查 Tibo（最新带日期帖仍为12月14日）、sama、gdb 与 romainhuet，最新帖为 Astra 音乐视频演示等，无新重置公告。刚重置过，未来24小时再重置概率维持20%。",
       "summary": "OpenAI/Codex 12月16日凌晨重置已确认落地，站长本人 Business 账号实测确认；本轮已查官方人员无新公告。刚重置过，短期概率压低。"
     }
   },
-  "updatedAt": "2026-12-17T02:20:39+08:00"
+  "updatedAt": "2026-12-17T02:51:29+08:00"
 }
