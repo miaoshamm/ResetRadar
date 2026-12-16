@@ -1,5 +1,27 @@
 [
   {
+    "id": "claudedevs-rust-sdk-beta-20261217",
+    "author": "Claude Developers",
+    "handle": "@ClaudeDevs",
+    "role": "Claude 官方开发者账号",
+    "provider": "anthropic",
+    "providerLabel": "Claude",
+    "category": "person",
+    "publishedAt": "2026-12-17T03:00:02+08:00",
+    "timeVerified": true,
+    "summary": "ClaudeDevs 称 Anthropic Rust SDK 已进入公开 beta，可从 Rust 使用完整的 Messages API 与 Claude Managed Agents，安装命令为 cargo add anthropic；未提及新的额度重置。",
+    "originalText": "The Anthropic Rust SDK is now in public beta 🦀\n\nUse the full Messages API and Claude Managed Agents from Rust.\n\nTo install: `cargo add anthropic`",
+    "sourceUrl": "https://x.com/ClaudeDevs/status/2133275978743087178",
+    "sourceVerified": true,
+    "sourceNote": "",
+    "likes": 579,
+    "reposts": 33,
+    "avatarUrl": "https://pbs.twimg.com/profile_images/2044472418815893504/xf14RxM8_200x200.png",
+    "liked": false,
+    "reposted": false,
+    "bookmarked": false
+  },
+  {
     "id": "claudeai-outlook-ga-20261217",
     "author": "Claude",
     "handle": "@claudeai",
@@ -2360,26 +2382,5 @@
     "sourceUrl": null,
     "sourceVerified": true,
     "summary": "OpenAI Developers 分享一篇 X 文章链接；未提及新的额度重置。"
-  },
-  {
-    "author": "Claude Developers",
-    "avatarUrl": "https://pbs.twimg.com/profile_images/2044472418815893504/xf14RxM8_200x200.png",
-    "bookmarked": false,
-    "category": "person",
-    "handle": "@ClaudeDevs",
-    "id": "claudedevs-eval-builder-code-review-20261215",
-    "liked": false,
-    "likes": 309,
-    "originalText": "We're making it easier to build your own code review evals.\n\n/eval-builder in Claude Code turns your past pull requests into an eval. It runs /code-review on PRs with known bugs and shows you which bugs it caught and which it missed.",
-    "provider": "anthropic",
-    "providerLabel": "Claude / Claude Code",
-    "publishedAt": "2026-12-15T12:00:00+08:00",
-    "reposted": false,
-    "reposts": 26,
-    "role": "Anthropic 官方开发者账号",
-    "sourceNote": "",
-    "sourceUrl": null,
-    "sourceVerified": true,
-    "summary": "ClaudeDevs 介绍 Claude Code 的 /eval-builder，可把过往 PR 转成代码审查 eval；未提及新的额度重置。"
   }
 ]
