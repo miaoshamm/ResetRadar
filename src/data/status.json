@@ -15,12 +15,12 @@
       "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；本轮官方动态为 Workspace 账号可直接使用 Antigravity 并注册付费计划，未见新重置信号，Antigravity Banked Resets 测试说法仍为单用户传闻待核验。"
     },
     "openai": {
-      "lastResetAt": "2026-12-12T12:00:00+08:00",
-      "lastResetTitle": "Codex 全局额度重置落地",
-      "probability24h": 60,
-      "probabilityReason": "12月16日凌晨多名用户报告 Codex/ChatGPT 额度再次被重置，报告持续到08:36（Pro 用户称重置迟到到账），Plus/Business 也有随 Chat+Work 合并重置的个案，也有用户称未拿到；官方仍未发公告确认或否认，传闻待核验；未来24小时再现一波重置概率维持60%。",
-      "summary": "OpenAI/Codex 12月12日重置已落地；12月16日凌晨多名用户报告额度再次被重置，报告持续到08:36且扩至 Plus/Business 个案，也有用户称未拿到，官方仍未发公告，传闻待核验。"
+      "lastResetAt": "2026-12-16T09:45:00+08:00",
+      "lastResetTitle": "Codex / Business 额度重置已确认落地",
+      "probability24h": 20,
+      "probabilityReason": "12月16日凌晨多名用户报告 Codex/ChatGPT 额度再次被重置，站长本人 Business 账号已实测确认额度重置落地；官方未发公告。刚重置过，未来24小时再重置概率压低至20%。",
+      "summary": "OpenAI/Codex 12月16日凌晨重置已确认落地：多名用户报告额度回满，站长本人 Business 账号实测确认；官方未发公告。刚重置过，短期概率压低。"
     }
   },
-  "updatedAt": "2026-12-16T09:23:34+08:00"
+  "updatedAt": "2026-12-16T09:47:00+08:00"
 }
