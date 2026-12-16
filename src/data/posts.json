@@ -1,5 +1,27 @@
 [
   {
+    "id": "googledeepmind-gemini-live-duplex-20261217",
+    "author": "Google DeepMind",
+    "handle": "@GoogleDeepMind",
+    "role": "Google DeepMind 官方账号",
+    "provider": "google",
+    "providerLabel": "Gemini",
+    "category": "person",
+    "publishedAt": "2026-12-17T04:02:17+08:00",
+    "timeVerified": true,
+    "summary": "Google DeepMind 称 Gemini Live Duplex 1 可同时看、听、说，正在 Google AI Studio 上线，并同步推出升级的实时语音模型 Gemini Live 1；未提及新的额度重置。",
+    "originalText": "Gemini Live Duplex 1 can see, listen, and talk – all at once.\n\nIt’s rolling out in @GoogleAIStudio alongside Gemini Live 1, our upgraded audio model for building real-time voice apps.",
+    "sourceUrl": "https://x.com/GoogleDeepMind/status/2133291643482599751",
+    "sourceVerified": true,
+    "sourceNote": "",
+    "likes": 214,
+    "reposts": 16,
+    "avatarUrl": "https://pbs.twimg.com/profile_images/1695024885070737408/-M-HSH5P_200x200.jpg",
+    "liked": false,
+    "reposted": false,
+    "bookmarked": false
+  },
+  {
     "id": "claudedevs-rust-sdk-beta-20261217",
     "author": "Claude Developers",
     "handle": "@ClaudeDevs",
@@ -2361,26 +2383,5 @@
     "sourceUrl": null,
     "sourceVerified": true,
     "summary": "OpenAI Developers 转发 Steve Coffey 关于 Agents API outcomes 的更新；未提及新的额度重置。"
-  },
-  {
-    "author": "OpenAI Developers",
-    "avatarUrl": "https://pbs.twimg.com/profile_images/2022002720971096064/l3Kyt4qt_200x200.jpg",
-    "bookmarked": false,
-    "category": "person",
-    "handle": "@OpenAIDevs",
-    "id": "openaidevs-x-article-20261215",
-    "liked": false,
-    "likes": 52,
-    "originalText": "x.com/i/article/2132…",
-    "provider": "openai",
-    "providerLabel": "ChatGPT / Codex",
-    "publishedAt": "2026-12-15T12:00:00+08:00",
-    "reposted": false,
-    "reposts": 9,
-    "role": "OpenAI 官方开发者账号",
-    "sourceNote": "",
-    "sourceUrl": null,
-    "sourceVerified": true,
-    "summary": "OpenAI Developers 分享一篇 X 文章链接；未提及新的额度重置。"
   }
 ]
