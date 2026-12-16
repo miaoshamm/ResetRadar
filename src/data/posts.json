@@ -1,5 +1,26 @@
 [
  {
+  "id": "lydiahallie-claude-code-sandbox-docs-20261216",
+  "author": "Lydia Hallie",
+  "handle": "@lydiahallie",
+  "role": "Anthropic 技术团队",
+  "provider": "anthropic",
+  "providerLabel": "Claude / Claude Code",
+  "publishedAt": "2026-12-16T12:00:00+08:00",
+  "summary": "Lydia Hallie 称已更新 Claude Code sandbox 文档，澄清其为安全网而非安全边界；未提及新的额度重置。",
+  "originalText": "We updated the Claude Code sandbox docs to make it more clear that it's a safety net, not a security boundary.\n\nIt limits where shell commands can write and connect, but it doesn't cover things like hooks, MCP servers, or file tools.\n\nThe sandbox itself hasn't changed. If you need stronger isolation, run it in a container or VM.",
+  "sourceUrl": null,
+  "sourceVerified": true,
+  "sourceNote": "",
+  "category": "person",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/1994238936345137154/exEBW2UI_200x200.jpg",
+  "likes": 884,
+  "reposts": 42,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false
+ },
+ {
   "id": "mohansolo-antigravity-ttft-20261216",
   "author": "Varun Mohan",
   "handle": "@_mohansolo",
@@ -2275,26 +2296,5 @@
   "sourceUrl": null,
   "sourceVerified": true,
   "summary": "OpenAI 发布预告「Use your computer at the speed of thought」，附 openai.com/live 链接；未提及新的额度重置。"
- },
- {
-  "author": "OpenAI",
-  "avatarUrl": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
-  "bookmarked": false,
-  "category": "person",
-  "handle": "@OpenAI",
-  "id": "openai-dive-in-20261214",
-  "liked": false,
-  "likes": 9500,
-  "originalText": "Dive in.",
-  "provider": "openai",
-  "providerLabel": "ChatGPT / Codex",
-  "publishedAt": "2026-12-14T12:00:00+08:00",
-  "reposted": false,
-  "reposts": 596,
-  "role": "OpenAI 官方",
-  "sourceNote": "",
-  "sourceUrl": null,
-  "sourceVerified": true,
-  "summary": "OpenAI 发布「Dive in.」短视频预告帖；未提及新的额度重置。"
  }
 ]
