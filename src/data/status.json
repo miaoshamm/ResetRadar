@@ -4,7 +4,7 @@
       "lastResetAt": "2026-11-09T12:00:00+08:00",
       "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
       "probability24h": 10,
-      "probabilityReason": "未见已确认的新重置宣布；本轮 FinchView 直接核查 @ClaudeDevs（最新可见12月16日帖子），@claudeai 遇429未核查，未见重置宣布，维持10%。",
+      "probabilityReason": "未见已确认的新重置宣布；本轮 FinchView 直接核查 @ClaudeDevs（最新可见12月16日帖子）、@claudeai 与 @DarioAmodei，@bcherny 遇429、@alexalbert__ 超时未核查，未见重置宣布，维持10%。",
       "summary": "Anthropic 11月10日发放的免费全量重置已到期；本轮未见新重置信号。"
     },
     "google": {
@@ -18,9 +18,9 @@
       "lastResetAt": "2026-12-16T09:45:00+08:00",
       "lastResetTitle": "Codex / Business 额度重置已确认落地",
       "probability24h": 20,
-      "probabilityReason": "12月16日凌晨 Codex/Business 额度重置已确认落地；本轮 Grok 402 余额耗尽，FinchView 核查 @thsottiaux 遇429未核查，未见新重置宣布，刚重置过，维持20%。",
+      "probabilityReason": "12月16日凌晨 Codex/Business 额度重置已确认落地；本轮 TwitterAPI.io 402 额度耗尽回退 FinchView，直接核查 @thsottiaux（最新可见12月15日帖子）、@OpenAIDevs 与 @OpenAI，未见新重置宣布，刚重置过，维持20%。",
       "summary": "OpenAI/Codex 12月16日凌晨重置已确认落地；本轮未见新重置信号，刚重置过，短期概率压低。"
     }
   },
-  "updatedAt": "2026-12-17T14:18:00+08:00"
+  "updatedAt": "2026-12-17T14:48:00+08:00"
 }
