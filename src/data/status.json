@@ -4,23 +4,23 @@
       "lastResetAt": "2026-11-09T12:00:00+08:00",
       "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
       "probability24h": 10,
-      "probabilityReason": "未见已确认的新重置宣布；本轮已查 @lydiahallie、@AnthropicAI 与 @bcherny（封号说明、播客、Tech Credit 等帖），无额度重置；@ClaudeDevs 与 @claudeai 页面超时，其余 Anthropic 账号轮换未排到，结论暂定，维持10%。",
-      "summary": "Anthropic 11月10日发放的免费全量重置已到期；本轮已查账号未见新重置信号。"
+      "probabilityReason": "未见已确认的新重置宣布；本轮 @ClaudeDevs 与 @claudeai 未能直接核查，第三方追踪截至12月16日仍以11月10日免费全量重置为最新，结论暂定，维持10%。",
+      "summary": "Anthropic 11月10日发放的免费全量重置已到期；本轮未见新重置信号。"
     },
     "google": {
       "lastResetAt": "2026-12-06T06:05:00+08:00",
       "lastResetTitle": "Antigravity Gemini 额度全量重置",
       "probability24h": 20,
-      "probabilityReason": "未见官方重置宣布；本轮已查 @_mohansolo（Antigravity 性能优化帖）与 @demishassabis（Gemini Titanium 等帖），无额度重置；@sundarpichai 页面超时，其余 Google 账号轮换未排到，结论暂定，维持20%。",
-      "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；本轮已查账号未见新重置信号。"
+      "probabilityReason": "未见官方重置宣布；本轮 @_mohansolo 等 Google 账号未能直接核查，第三方追踪截至12月16日仍以12月5日（北京时间12月6日）重置为最新，结论暂定，维持20%。",
+      "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；本轮未见新重置信号。"
     },
     "openai": {
       "lastResetAt": "2026-12-16T09:45:00+08:00",
       "lastResetTitle": "Codex / Business 额度重置已确认落地",
       "probability24h": 20,
-      "probabilityReason": "12月16日凌晨 Codex/Business 额度重置已确认落地；本轮 @thsottiaux 页面超时未核查，其余 OpenAI 账号轮换未排到，未见新重置宣布，结论暂定。刚重置过，维持20%。",
-      "summary": "OpenAI/Codex 12月16日凌晨重置已确认落地；本轮 Tibo 未能核查，未见新重置信号，刚重置过，短期概率压低。"
+      "probabilityReason": "12月16日凌晨 Codex/Business 额度重置已确认落地；本轮 @thsottiaux 未能直接核查，第三方追踪站截至12月17日上午未见新的官方重置宣布，结论暂定。刚重置过，维持20%。",
+      "summary": "OpenAI/Codex 12月16日凌晨重置已确认落地；本轮未见新重置信号，刚重置过，短期概率压低。"
     }
   },
-  "updatedAt": "2026-12-17T10:48:00+08:00"
+  "updatedAt": "2026-12-17T11:18:00+08:00"
 }
