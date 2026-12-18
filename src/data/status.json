@@ -4,23 +4,23 @@
       "lastResetAt": "2026-11-09T12:00:00+08:00",
       "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
       "probability24h": 10,
-      "probabilityReason": "未见已确认的新重置宣布；本轮 @claudeai 无新重置帖、@ClaudeDevs 超时未核查到；本轮 TwitterAPI.io 探针 402 额度耗尽，全量回退 FinchView 核查 8/21（@thsottiaux、@_mohansolo、@claudeai、@GoogleDeepMind、@GeminiApp、@GoogleAI、@GoogleAIStudio、@OfficialLoganK），@ClaudeDevs 超时，其余 12 个轮换未排到；覆盖降级、结论暂定，维持10%。",
+      "probabilityReason": "未见已确认的新重置宣布；本轮 @ClaudeDevs、@claudeai 均超时未核查到；本轮 TwitterAPI.io 探针 402 额度耗尽，全量回退 FinchView 核查 5/21（@thsottiaux、@GoogleAI、@GoogleAIStudio、@OfficialLoganK、@demishassabis），尝试失败 4 个（@_mohansolo、@ClaudeDevs、@claudeai 超时，@GeminiApp 429），其余 12 个轮换未排到；覆盖降级、结论暂定，维持10%。",
       "summary": "Anthropic 11月10日发放的免费全量重置已到期；本轮已核查范围内未见新重置信号。"
     },
     "google": {
       "lastResetAt": "2026-12-06T06:05:00+08:00",
       "lastResetTitle": "Antigravity Gemini 额度全量重置",
       "probability24h": 20,
-      "probabilityReason": "未见官方重置宣布，最近一次已确认重置为12月6日；本轮新帖为 Gemini Helium 在 DeepMind、AI Studio 等上线及 Gemini agent 免费开放，非重置；本轮 TwitterAPI.io 探针 402 额度耗尽，全量回退 FinchView 核查 8/21（@thsottiaux、@_mohansolo、@claudeai、@GoogleDeepMind、@GeminiApp、@GoogleAI、@GoogleAIStudio、@OfficialLoganK），@ClaudeDevs 超时，其余 12 个轮换未排到；覆盖降级、结论暂定，维持20%。",
+      "probabilityReason": "未见官方重置宣布，最近一次已确认重置为12月6日；本轮新帖为 Gemini Helium 相关介绍与价格更正，非重置；本轮 TwitterAPI.io 探针 402 额度耗尽，全量回退 FinchView 核查 5/21（@thsottiaux、@GoogleAI、@GoogleAIStudio、@OfficialLoganK、@demishassabis），尝试失败 4 个（@_mohansolo、@ClaudeDevs、@claudeai 超时，@GeminiApp 429），其余 12 个轮换未排到；覆盖降级、结论暂定，维持20%。",
       "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；本轮多账号发布 Gemini Helium，未见新重置信号。"
     },
     "openai": {
       "lastResetAt": "2026-12-16T09:45:00+08:00",
       "lastResetTitle": "Codex / Business 额度重置已确认落地",
       "probability24h": 20,
-      "probabilityReason": "12月16日凌晨 Codex/Business 额度重置已确认落地，刚重置过；本轮已核查范围内未见新重置宣布；本轮 TwitterAPI.io 探针 402 额度耗尽，全量回退 FinchView 核查 8/21（@thsottiaux、@_mohansolo、@claudeai、@GoogleDeepMind、@GeminiApp、@GoogleAI、@GoogleAIStudio、@OfficialLoganK），@ClaudeDevs 超时，其余 12 个轮换未排到；覆盖降级、结论暂定，维持20%。",
+      "probabilityReason": "12月16日凌晨 Codex/Business 额度重置已确认落地，刚重置过；本轮 @thsottiaux 无新重置帖；本轮 TwitterAPI.io 探针 402 额度耗尽，全量回退 FinchView 核查 5/21（@thsottiaux、@GoogleAI、@GoogleAIStudio、@OfficialLoganK、@demishassabis），尝试失败 4 个（@_mohansolo、@ClaudeDevs、@claudeai 超时，@GeminiApp 429），其余 12 个轮换未排到；覆盖降级、结论暂定，维持20%。",
       "summary": "OpenAI/Codex 12月16日凌晨重置已确认落地；本轮已核查范围内未见新重置信号。"
     }
   },
-  "updatedAt": "2026-12-19T06:13:23+08:00"
+  "updatedAt": "2026-12-19T06:50:40+08:00"
 }
