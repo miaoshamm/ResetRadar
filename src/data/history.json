@@ -172,5 +172,11 @@
   "provider": "openai",
   "title": "Codex / Business 额度重置已确认落地",
   "detail": "12月16日凌晨多名用户报告 Codex/ChatGPT 额度再次被全局重置，站长本人 Business 账号实测确认重置落地；官方未发公告，来源经实测确认。"
+ },
+ {
+  "at": "2026-12-20T06:21:11+08:00",
+  "provider": "openai",
+  "title": "Codex 全局额度重置落地",
+  "detail": "Tibo 发帖「Back to 100%. What will you do this weekend?」确认重置已落地，兑现12月19日16:00 PST（北京时间12月20日08:00）前落地的承诺。"
  }
 ]
