@@ -4,23 +4,23 @@
       "lastResetAt": "2026-11-09T12:00:00+08:00",
       "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
       "probability24h": 10,
-      "probabilityReason": "未见已核查到的官方新重置宣布；维持10%。本轮 TwitterAPI.io 探针返回410（服务已于12月19日永久停用），全量回退 FinchView 核查0/21，尝试失败9（S级 @thsottiaux、@_mohansolo、@ClaudeDevs、@claudeai 均超时；轮换 @GeminiApp、@GoogleAI、@OfficialLoganK、@demishassabis 超时，@GoogleAIStudio 返回429），轮换未排到12，未核查范围内状态未知，结论暂定。",
+      "probabilityReason": "已核查账号未见官方新重置宣布；维持10%。本轮 Grok 已登录但余额耗尽报402（非登录过期），回退 FinchView 核查5/21（@_mohansolo、@ClaudeDevs、@claudeai、@OpenAIDevs、@GeminiApp），尝试失败3（S级 @thsottiaux 超时，@lydiahallie、@AnthropicAI 连续超时后停查），未排到13，未核查范围内状态未知，结论暂定。",
       "summary": "Anthropic 未见已核查到的新重置信号（本轮覆盖降级，结论暂定）。"
     },
     "google": {
       "lastResetAt": "2026-12-06T06:05:00+08:00",
       "lastResetTitle": "Antigravity Gemini 额度全量重置",
       "probability24h": 20,
-      "probabilityReason": "最近一次已确认重置为12月6日，未见已核查到的新重置宣布；维持20%。本轮 TwitterAPI.io 探针返回410（服务已于12月19日永久停用），全量回退 FinchView 核查0/21，尝试失败9（S级 @thsottiaux、@_mohansolo、@ClaudeDevs、@claudeai 均超时；轮换 @GeminiApp、@GoogleAI、@OfficialLoganK、@demishassabis 超时，@GoogleAIStudio 返回429），轮换未排到12，未核查范围内状态未知，结论暂定。",
+      "probabilityReason": "最近一次已确认重置为12月6日，已核查账号未见新重置宣布；维持20%。本轮 Grok 已登录但余额耗尽报402（非登录过期），回退 FinchView 核查5/21（@_mohansolo、@ClaudeDevs、@claudeai、@OpenAIDevs、@GeminiApp），尝试失败3（S级 @thsottiaux 超时，@lydiahallie、@AnthropicAI 连续超时后停查），未排到13，未核查范围内状态未知，结论暂定。",
       "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；未见已核查到的新重置信号（本轮覆盖降级，结论暂定）。"
     },
     "openai": {
       "lastResetAt": "2026-12-20T06:21:11+08:00",
       "lastResetTitle": "Codex 全局额度重置落地",
       "probability24h": 15,
-      "probabilityReason": "最近一次已确认重置为12月20日06:21落地，未见已核查到的新重置宣布；维持15%。本轮 TwitterAPI.io 探针返回410（服务已于12月19日永久停用），全量回退 FinchView 核查0/21，尝试失败9（S级 @thsottiaux、@_mohansolo、@ClaudeDevs、@claudeai 均超时；轮换 @GeminiApp、@GoogleAI、@OfficialLoganK、@demishassabis 超时，@GoogleAIStudio 返回429），轮换未排到12，未核查范围内状态未知，结论暂定。",
+      "probabilityReason": "最近一次已确认重置为12月20日06:21落地，已核查账号未见新重置宣布；维持15%。本轮 Grok 已登录但余额耗尽报402（非登录过期），回退 FinchView 核查5/21（@_mohansolo、@ClaudeDevs、@claudeai、@OpenAIDevs、@GeminiApp），尝试失败3（S级 @thsottiaux 超时，@lydiahallie、@AnthropicAI 连续超时后停查），未排到13，未核查范围内状态未知，结论暂定。",
       "summary": "Tibo 已确认 Codex/ChatGPT 额度重置落地（Back to 100%，北京时间12月20日06:21），兑现此前承诺；未来24小时再重置概率下调。"
     }
   },
-  "updatedAt": "2026-12-21T06:51:09+08:00"
+  "updatedAt": "2026-12-21T07:21:37+08:00"
 }
