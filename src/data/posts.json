@@ -1,5 +1,26 @@
 [
   {
+    "id": "thsottiaux-astra-demand-tpm-20261221",
+    "author": "Tibo",
+    "handle": "@thsottiaux",
+    "role": "ChatGPT / Codex",
+    "provider": "openai",
+    "providerLabel": "ChatGPT / Codex",
+    "category": "person",
+    "publishedAt": "2026-12-21T12:00:00+08:00",
+    "summary": "Tibo 称 GPT-6.3 Astra 需求增长前所未见，基础设施团队正全力保持稳定，并称一周内新增的 TPM 约相当于今年7月 ChatGPT 全部处理量；未提及额度重置。",
+    "originalText": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..",
+    "sourceUrl": null,
+    "sourceVerified": true,
+    "sourceNote": "",
+    "likes": 1700,
+    "reposts": 72,
+    "avatarUrl": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+    "liked": false,
+    "reposted": false,
+    "bookmarked": false
+  },
+  {
     "id": "sama-birch-swinnerton-dyer-rank-20261220",
     "author": "Sam Altman",
     "handle": "@sama",
@@ -2150,34 +2171,6 @@
     "reposts": 0,
     "reset": {
       "announcedAt": "2026-12-16T17:20:00+08:00",
-      "effectiveAt": "",
-      "probability24h": 20,
-      "probabilityReason": "12月16日凌晨 Codex/Business 额度重置已由站长本人 Business 账号实测确认落地；下午仍有 Plus 合并重置、重置券与重置后额度消失等用户报告，官方未发公告。刚重置过，未来24小时再重置概率维持20%。"
-    },
-    "avatarUrl": "",
-    "liked": false,
-    "reposted": false,
-    "bookmarked": false,
-    "timeVerified": true
-  },
-  {
-    "id": "niur-ll-codex-credit-disappeared-20261216",
-    "author": "NIur_LL",
-    "handle": "@NIur_LL",
-    "role": "普通用户",
-    "provider": "openai",
-    "providerLabel": "ChatGPT / Codex",
-    "category": "reset",
-    "publishedAt": "2026-12-16T16:53:00+08:00",
-    "summary": "有用户称个人 Codex 额度重置后立刻消失，正在询问原因；官方未发公告。",
-    "originalText": "My CodeX credit limit disappeared immediately after being reset.",
-    "sourceUrl": "https://x.com/NIur_LL/status/2133123221910151213",
-    "sourceVerified": false,
-    "sourceNote": "传闻待核验：单用户称重置后额度立刻消失，无官方佐证。",
-    "likes": 0,
-    "reposts": 0,
-    "reset": {
-      "announcedAt": "2026-12-16T16:53:00+08:00",
       "effectiveAt": "",
       "probability24h": 20,
       "probabilityReason": "12月16日凌晨 Codex/Business 额度重置已由站长本人 Business 账号实测确认落地；下午仍有 Plus 合并重置、重置券与重置后额度消失等用户报告，官方未发公告。刚重置过，未来24小时再重置概率维持20%。"
