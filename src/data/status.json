@@ -4,23 +4,23 @@
       "lastResetAt": "2026-11-09T12:00:00+08:00",
       "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
       "probability24h": 10,
-      "probabilityReason": "未见已核查到的新重置宣布；维持10%。本轮 Grok 已登录但 Build 余额耗尽（402），FinchView 兜底按 S 级优先尝试 @thsottiaux、@_mohansolo 均超时，连续两次超时后停止本轮请求：核查 0/21，2 个尝试失败、19 个未尝试，未核查范围内状态未知，结论暂定。公开搜索交叉核查未见新的 Claude/Claude Code 额度重置宣布，追踪站显示12月21日尚无已确认重置、最近一次仍为11月10日。",
+      "probabilityReason": "未见已核查到的新重置宣布；维持10%。本轮 Grok 已登录但 Build 余额耗尽（402），FinchView 兜底按 S 级优先尝试 @thsottiaux、@_mohansolo 均超时，连续两次超时后停止本轮请求：核查 0/21，2 个尝试失败、19 个未尝试，未核查范围内状态未知，结论暂定。公开搜索交叉核查：追踪站显示12月21日（UTC）尚无已确认的 Claude 重置、最近一次仍为11月10日。",
       "summary": "Anthropic 未见已核查到的新重置信号（本轮覆盖降级，结论暂定）。"
     },
     "google": {
       "lastResetAt": "2026-12-06T06:05:00+08:00",
       "lastResetTitle": "Antigravity Gemini 额度全量重置",
       "probability24h": 20,
-      "probabilityReason": "最近一次已确认重置为12月6日，未见已核查到的新重置宣布；维持20%。本轮 Grok 已登录但 Build 余额耗尽（402），FinchView 兜底按 S 级优先尝试 @thsottiaux、@_mohansolo 均超时，连续两次超时后停止本轮请求：核查 0/21，2 个尝试失败、19 个未尝试，未核查范围内状态未知，结论暂定。公开搜索交叉核查未见新的 Antigravity Gemini 额度重置宣布，NextReset 仍显示下一次重置时间未宣布（同步至12月21日00:15 UTC）。",
+      "probabilityReason": "最近一次已确认重置为12月6日，未见已核查到的新重置宣布；维持20%。本轮 Grok 已登录但 Build 余额耗尽（402），FinchView 兜底按 S 级优先尝试 @thsottiaux、@_mohansolo 均超时，连续两次超时后停止本轮请求：核查 0/21，2 个尝试失败、19 个未尝试，未核查范围内状态未知，结论暂定。公开搜索交叉核查未见新的 Antigravity Gemini 额度重置宣布，NextReset 仍显示下一次重置时间未宣布（同步至12月21日01:00 UTC）。",
       "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；未见已核查到的新重置信号（本轮覆盖降级，结论暂定）。"
     },
     "openai": {
       "lastResetAt": "2026-12-20T06:21:11+08:00",
       "lastResetTitle": "Codex 全局额度重置落地",
       "probability24h": 15,
-      "probabilityReason": "最近一次已确认重置为12月20日06:21落地，未见已核查到的新重置宣布或承诺；维持15%。本轮 Grok 已登录但 Build 余额耗尽（402），FinchView 兜底按 S 级优先尝试 @thsottiaux、@_mohansolo 均超时，连续两次超时后停止本轮请求：核查 0/21，2 个尝试失败、19 个未尝试，未核查范围内状态未知，结论暂定。公开搜索交叉核查未见12月20日06:21落地之后的新重置宣布或承诺。",
+      "probabilityReason": "最近一次已确认重置为12月20日06:21落地，未见已核查到的新重置宣布或承诺；维持15%。本轮 Grok 已登录但 Build 余额耗尽（402），FinchView 兜底按 S 级优先尝试 @thsottiaux、@_mohansolo 均超时，连续两次超时后停止本轮请求：核查 0/21，2 个尝试失败、19 个未尝试，未核查范围内状态未知，结论暂定。公开搜索交叉核查：追踪站显示12月21日（UTC）尚无新的 Codex 重置、最近一次仍为12月19日落地。",
       "summary": "Tibo 已确认 Codex/ChatGPT 额度重置落地（Back to 100%，北京时间12月20日06:21），兑现此前承诺；未见已核查到的新重置信号（本轮覆盖降级，结论暂定）。"
     }
   },
-  "updatedAt": "2026-12-21T11:19:45+08:00"
+  "updatedAt": "2026-12-21T12:20:24+08:00"
 }
