@@ -4,23 +4,23 @@
       "lastResetAt": "2026-12-22T03:00:00+08:00",
       "lastResetTitle": "Claude 假期一次限额重置已发放",
       "probability24h": 10,
-      "probabilityReason": "Claude 假期一次限额重置已发放（须北京时间12月25日15:59前在 Settings > Usage 使用），且最高2倍用量持续至北京时间1月4日08:00；本轮 TwitterAPI.io 探针返回410（服务已永久停用），全量回退 FinchView：尝试失败9个（S级 @thsottiaux、@_mohansolo、@ClaudeDevs、@claudeai，及4时轮换非S级 @romainhuet、@GoogleDeepMind、@GeminiApp、@GoogleAI、@GoogleAIStudio，均返回520）；轮换未排到12个（@OpenAIDevs、@OpenAI、@sama、@gdb、@OfficialLoganK、@demishassabis、@sundarpichai、@lydiahallie、@AnthropicAI、@bcherny、@DarioAmodei、@alexalbert__），成功核查0/21，覆盖严重降级、结论暂定；公开重置追踪站交叉核对未见新重置，未核查到不等于无新动态；刚发放重置、用量已放宽，未来24小时再重置概率维持10%。",
+      "probabilityReason": "Claude 假期一次限额重置已发放（须北京时间12月25日15:59前在 Settings > Usage 使用），且最高2倍用量持续至北京时间1月4日08:00；本轮 TwitterAPI.io 探针返回410（服务已永久停用），全量回退 FinchView：尝试失败9个（S级 @thsottiaux、@_mohansolo、@ClaudeDevs、@claudeai，及5时轮换非S级 @GoogleDeepMind、@GeminiApp、@GoogleAI、@GoogleAIStudio、@OfficialLoganK，均返回520）；轮换未排到12个（@demishassabis、@sundarpichai、@lydiahallie、@AnthropicAI、@bcherny、@DarioAmodei、@alexalbert__、@OpenAIDevs、@OpenAI、@sama、@gdb、@romainhuet），成功核查0/21，覆盖严重降级、结论暂定；公开重置追踪站交叉核对未见新重置，未核查到不等于无新动态；刚发放重置、用量已放宽，未来24小时再重置概率维持10%。",
       "summary": "Claude 假期一次限额重置已发放，须北京时间12月25日15:59前使用；最高2倍用量持续至北京时间1月4日08:00。"
     },
     "google": {
       "lastResetAt": "2026-12-06T06:05:00+08:00",
       "lastResetTitle": "Antigravity Gemini 额度全量重置",
       "probability24h": 20,
-      "probabilityReason": "最近一次已确认重置为12月6日；本轮 TwitterAPI.io 探针返回410（服务已永久停用），全量回退 FinchView：尝试失败9个（S级 @thsottiaux、@_mohansolo、@ClaudeDevs、@claudeai，及4时轮换非S级 @romainhuet、@GoogleDeepMind、@GeminiApp、@GoogleAI、@GoogleAIStudio，均返回520）；轮换未排到12个（@OpenAIDevs、@OpenAI、@sama、@gdb、@OfficialLoganK、@demishassabis、@sundarpichai、@lydiahallie、@AnthropicAI、@bcherny、@DarioAmodei、@alexalbert__），成功核查0/21，覆盖严重降级、结论暂定；公开重置追踪站交叉核对未见新重置，未核查到不等于无新动态，维持20%。",
+      "probabilityReason": "最近一次已确认重置为12月6日；本轮 TwitterAPI.io 探针返回410（服务已永久停用），全量回退 FinchView：尝试失败9个（S级 @thsottiaux、@_mohansolo、@ClaudeDevs、@claudeai，及5时轮换非S级 @GoogleDeepMind、@GeminiApp、@GoogleAI、@GoogleAIStudio、@OfficialLoganK，均返回520）；轮换未排到12个（@demishassabis、@sundarpichai、@lydiahallie、@AnthropicAI、@bcherny、@DarioAmodei、@alexalbert__、@OpenAIDevs、@OpenAI、@sama、@gdb、@romainhuet），成功核查0/21，覆盖严重降级、结论暂定；公开重置追踪站交叉核对未见新重置，未核查到不等于无新动态，维持20%。",
       "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；本轮账号核查全部失败（覆盖严重降级），追踪站未见新重置信号。"
     },
     "openai": {
       "lastResetAt": "2026-12-20T06:21:11+08:00",
       "lastResetTitle": "Codex 全局额度重置落地",
       "probability24h": 15,
-      "probabilityReason": "最近一次已确认重置为12月20日06:21落地，刚重置不久；本轮 TwitterAPI.io 探针返回410（服务已永久停用），全量回退 FinchView：尝试失败9个（S级 @thsottiaux、@_mohansolo、@ClaudeDevs、@claudeai，及4时轮换非S级 @romainhuet、@GoogleDeepMind、@GeminiApp、@GoogleAI、@GoogleAIStudio，均返回520）；轮换未排到12个（@OpenAIDevs、@OpenAI、@sama、@gdb、@OfficialLoganK、@demishassabis、@sundarpichai、@lydiahallie、@AnthropicAI、@bcherny、@DarioAmodei、@alexalbert__），成功核查0/21，覆盖严重降级、结论暂定；公开重置追踪站交叉核对未见新重置，未核查到不等于无新动态，维持15%。",
+      "probabilityReason": "最近一次已确认重置为12月20日06:21落地，刚重置不久；本轮 TwitterAPI.io 探针返回410（服务已永久停用），全量回退 FinchView：尝试失败9个（S级 @thsottiaux、@_mohansolo、@ClaudeDevs、@claudeai，及5时轮换非S级 @GoogleDeepMind、@GeminiApp、@GoogleAI、@GoogleAIStudio、@OfficialLoganK，均返回520）；轮换未排到12个（@demishassabis、@sundarpichai、@lydiahallie、@AnthropicAI、@bcherny、@DarioAmodei、@alexalbert__、@OpenAIDevs、@OpenAI、@sama、@gdb、@romainhuet），成功核查0/21，覆盖严重降级、结论暂定；公开重置追踪站交叉核对未见新重置，未核查到不等于无新动态，维持15%。",
       "summary": "Tibo 已确认 Codex/ChatGPT 额度重置落地（北京时间12月20日06:21）；本轮账号核查全部失败（覆盖严重降级），追踪站未见新重置信号。"
     }
   },
-  "updatedAt": "2026-12-23T04:49:56+08:00"
+  "updatedAt": "2026-12-23T05:50:11+08:00"
 }
