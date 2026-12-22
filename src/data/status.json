@@ -4,23 +4,23 @@
       "lastResetAt": "2026-12-22T03:00:00+08:00",
       "lastResetTitle": "Claude 假期一次限额重置已发放",
       "probability24h": 10,
-      "probabilityReason": "Claude 假期一次限额重置已发放（须北京时间12月25日15:59前在 Settings > Usage 使用），且最高2倍用量持续至北京时间1月4日08:00；本轮核查 @ClaudeDevs 无新重置信号，@claudeai 抓取被限流、其余 Anthropic 账号未核查，刚发放重置、用量已放宽，未来24小时再重置概率维持10%（覆盖降级，结论暂定）。",
+      "probabilityReason": "Claude 假期一次限额重置已发放（须北京时间12月25日15:59前在 Settings > Usage 使用），且最高2倍用量持续至北京时间1月4日08:00；本轮核查 @ClaudeDevs 无新重置信号，@claudeai、@lydiahallie 抓取被限流、其余 Anthropic 账号未核查，刚发放重置、用量已放宽，未来24小时再重置概率维持10%（覆盖降级，结论暂定）。",
       "summary": "Claude 假期一次限额重置已发放，须北京时间12月25日15:59前使用；最高2倍用量持续至北京时间1月4日08:00。"
     },
     "google": {
       "lastResetAt": "2026-12-06T06:05:00+08:00",
       "lastResetTitle": "Antigravity Gemini 额度全量重置",
       "probability24h": 20,
-      "probabilityReason": "最近一次已确认重置为12月6日；本轮核查 @_mohansolo 无新重置信号，其余 Google 账号未核查，维持20%（覆盖降级，结论暂定）。",
+      "probabilityReason": "最近一次已确认重置为12月6日；本轮核查 @_mohansolo 无新重置信号，其余 Google 账号未核查（TwitterAPI.io 410停用、FinchView 连续429停止），维持20%（覆盖降级，结论暂定）。",
       "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；本轮核查的 Google 账号无新重置信号。"
     },
     "openai": {
       "lastResetAt": "2026-12-20T06:21:11+08:00",
       "lastResetTitle": "Codex 全局额度重置落地",
       "probability24h": 15,
-      "probabilityReason": "最近一次已确认重置为12月20日06:21落地，刚重置不久；本轮核查 @thsottiaux 无新重置信号，其余 OpenAI 账号未核查，维持15%（覆盖降级，结论暂定）。",
+      "probabilityReason": "最近一次已确认重置为12月20日06:21落地，刚重置不久；本轮核查 @thsottiaux 无新重置信号，其余 OpenAI 账号未核查（TwitterAPI.io 410停用、FinchView 连续429停止），维持15%（覆盖降级，结论暂定）。",
       "summary": "Tibo 已确认 Codex/ChatGPT 额度重置落地（北京时间12月20日06:21）；本轮核查无新重置信号。"
     }
   },
-  "updatedAt": "2026-12-22T12:18:00+08:00"
+  "updatedAt": "2026-12-22T12:48:00+08:00"
 }
