@@ -178,5 +178,11 @@
   "provider": "openai",
   "title": "Codex 全局额度重置落地",
   "detail": "Tibo 发帖「Back to 100%. What will you do this weekend?」确认重置已落地，兑现12月19日16:00 PST（北京时间12月20日08:00）前落地的承诺。"
+ },
+ {
+  "at": "2026-12-22T03:00:00+08:00",
+  "provider": "anthropic",
+  "title": "Claude 假期一次限额重置已发放",
+  "detail": "Anthropic 官方假期条款：2026年12月21日10:00 PT 前已开通的付费计划及此前添加的席位，另得一次限额重置，在 Settings > Usage 手动使用，可清零5小时与周用量（含 Fable），须在北京时间2026年12月25日15:59前用掉，过期作废；假期最高2倍用量持续至北京时间2027年1月4日08:00。"
  }
 ]

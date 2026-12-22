@@ -72,7 +72,7 @@
     "providerLabel": "Claude",
     "category": "person",
     "publishedAt": "2026-12-21T12:00:00+08:00",
-    "summary": "Claude 称假期为符合条件的付费计划提高用量上限至最高 2 倍，持续到 1 月 3 日 16:00 PT；未宣布新的额度重置。",
+    "summary": "Claude 称假期为符合条件的付费计划提高用量上限至最高2倍，持续到1月3日16:00 PT；官方条款另含一次限额重置，须北京时间12月25日15:59前使用。",
     "originalText": "One last thing: for the holidays, we’re increasing usage limits up to 2x on eligible paid plans until Jan 3, 4pm PT. Details and terms below.",
     "sourceUrl": null,
     "sourceVerified": true,
@@ -261,7 +261,7 @@
     "providerLabel": "Claude",
     "category": "person",
     "publishedAt": "2026-12-21T12:00:00+08:00",
-    "summary": "Lydia Hallie 转发 ClaudeDevs 假期福利，称同样提供最高 2 倍用量，祝大家假期构建愉快；未宣布新的额度重置。",
+    "summary": "Lydia Hallie 转发 ClaudeDevs 假期福利，称同样提供最高2倍用量，祝大家假期构建愉快；官方条款另含一次限额重置，须北京时间12月25日15:59前使用。",
     "originalText": "Yess we're also giving you up to 2x usage! 🧡 Have fun building over the holidays!",
     "sourceUrl": null,
     "sourceVerified": true,
@@ -384,9 +384,9 @@
     "role": "Anthropic 官方开发者账号",
     "provider": "anthropic",
     "providerLabel": "Claude",
-    "category": "person",
+    "category": "reset",
     "publishedAt": "2026-12-21T12:00:00+08:00",
-    "summary": "ClaudeDevs 宣布假期福利：符合条件的 Pro、Max、Ultra、Team 计划（账号须在12月21日10:00 PT 前创建）自动获得最高 2 倍用量，持续至1月3日16:00 PT；官方条款另含一次限额重置（计划须在12月21日10:00 PT 前开通，须在12月24日23:59 PT 前于 Settings > Usage 使用，清零5小时与周用量）。",
+    "summary": "ClaudeDevs 宣布假期福利：符合条件的计划自动获得最高2倍用量至1月3日16:00 PT；官方条款另含一次限额重置已发放（计划须在12月21日10:00 PT前开通，须在北京时间12月25日15:59前于 Settings > Usage 使用，清零5小时与周用量）。",
     "originalText": "Happy holidays! We’re giving you up to 2x usage until Jan 3, 4pm PT ❄️ You get it automatically if you’re on an eligible Pro, Max, Ultra or Team plan and your account was created before Dec 21, 10am PT. Have fun with Opus 5.6! Terms apply",
     "avatarUrl": "https://pbs.twimg.com/profile_images/2044472418815893504/xf14RxM8_200x200.png",
     "sourceUrl": null,
@@ -396,7 +396,13 @@
     "reposts": 257,
     "liked": false,
     "reposted": false,
-    "bookmarked": false
+    "bookmarked": false,
+    "reset": {
+      "announcedAt": "2026-12-21T12:00:00+08:00",
+      "effectiveAt": "2026-12-22T03:00:00+08:00",
+      "probability24h": 10,
+      "probabilityReason": "官方假期条款的一次限额重置已发放且2倍用量持续至北京时间1月4日08:00，未来24小时再重置概率维持10%。"
+    }
   },
   {
     "id": "thsottiaux-question-exclamation-20261221",

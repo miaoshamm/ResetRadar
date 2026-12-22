@@ -1,11 +1,11 @@
 {
   "providers": {
     "anthropic": {
-      "lastResetAt": "2026-11-09T12:00:00+08:00",
-      "lastResetTitle": "Fable 5.2 按订阅时长发放重置",
+      "lastResetAt": "2026-12-22T03:00:00+08:00",
+      "lastResetTitle": "Claude 假期一次限额重置已发放",
       "probability24h": 10,
-      "probabilityReason": "12月21日 Claude 假期最高2倍用量至1月3日16:00 PT，官方条款另含一次限额重置须12月24日23:59 PT 前使用，用量已放宽、短期再重置必要性低；本轮核查 @ClaudeDevs、@claudeai、@lydiahallie 无新承诺，维持10%。",
-      "summary": "Claude 假期最高2倍用量持续至1月3日16:00 PT，另有一次限额重置须12月24日23:59 PT 前使用；本轮核查无新重置承诺。"
+      "probabilityReason": "Claude 假期一次限额重置已发放（须北京时间12月25日15:59前在 Settings > Usage 使用），且最高2倍用量持续至北京时间1月4日08:00；刚发放重置、用量已放宽，未来24小时再重置概率维持10%。",
+      "summary": "Claude 假期一次限额重置已发放，须北京时间12月25日15:59前使用；最高2倍用量持续至北京时间1月4日08:00。"
     },
     "google": {
       "lastResetAt": "2026-12-06T06:05:00+08:00",
@@ -22,5 +22,5 @@
       "summary": "Tibo 已确认 Codex/ChatGPT 额度重置落地（北京时间12月20日06:21）；本轮核查无新重置信号。"
     }
   },
-  "updatedAt": "2026-12-22T09:21:43+08:00"
+  "updatedAt": "2026-12-22T09:24:31+08:00"
 }
