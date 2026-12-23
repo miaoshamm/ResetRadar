@@ -4,23 +4,23 @@
       "lastResetAt": "2026-12-22T03:00:00+08:00",
       "lastResetTitle": "Claude 假期一次限额重置已发放",
       "probability24h": 10,
-      "probabilityReason": "Claude 假期一次限额重置已发放（须北京时间12月25日15:59前在 Settings > Usage 使用），最高2倍用量持续至北京时间1月4日08:00；本轮 Grok 全量核查21/21，Anthropic 组无新重置帖。第三方称兑换假期重置后已存周重置消失，Anthropic 未确认，维持10%。",
+      "probabilityReason": "Claude 假期一次限额重置已发放（须北京时间12月25日15:59前在 Settings > Usage 使用），最高2倍用量持续至北京时间1月4日08:00；本轮 Grok 全量核查21/21，Anthropic 组无新重置帖，维持10%。",
       "summary": "Claude 假期一次限额重置已发放，须北京时间12月25日15:59前使用；最高2倍用量持续至北京时间1月4日08:00。"
     },
     "google": {
       "lastResetAt": "2026-12-06T06:05:00+08:00",
       "lastResetTitle": "Antigravity Gemini 额度全量重置",
       "probability24h": 30,
-      "probabilityReason": "最近一次已确认重置为12月6日；本轮 Grok 全量核查21/21，Google 官方与核心成员无额度重置帖。第三方继续称 Antigravity 假期 Gemini 重置文案已埋入、等待激活，官方未确认，按传闻维持30%。",
+      "probabilityReason": "最近一次已确认重置为12月6日；本轮 Grok 全量核查21/21，Google 官方与核心成员无额度重置帖。第三方称 Antigravity 圣诞重置彩蛋仍未开启、圣诞前后或伴随额度重置，官方未确认，按传闻维持30%。",
       "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；第三方称假期用量重置文案已埋入客户端、等待激活，官方未确认。"
     },
     "openai": {
       "lastResetAt": "2026-12-20T06:21:11+08:00",
       "lastResetTitle": "Codex 全局额度重置落地",
       "probability24h": 20,
-      "probabilityReason": "最近一次已确认重置为12月20日06:21落地，刚重置不久；本轮 Grok 全量核查21/21，OpenAI 官方与核心成员无额度/重置帖。第三方仍在催圣诞重置、未见官方确认，按传闻维持20%。",
+      "probabilityReason": "最近一次已确认重置为12月20日06:21落地，刚重置不久；本轮 Grok 全量核查21/21，OpenAI 官方与核心成员无额度/重置帖。第三方仍称北京时间12月25日06:00–08:00统一重置，未获官方确认，按传闻维持20%。",
       "summary": "Tibo 已确认 Codex/ChatGPT 额度重置落地（北京时间12月20日06:21）；第三方传闻称12月25日早上再重置，未获官方确认。"
     }
   },
-  "updatedAt": "2026-12-24T05:23:19+08:00"
+  "updatedAt": "2026-12-24T06:21:50+08:00"
 }
