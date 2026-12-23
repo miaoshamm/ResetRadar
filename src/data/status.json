@@ -11,8 +11,8 @@
       "lastResetAt": "2026-12-06T06:05:00+08:00",
       "lastResetTitle": "Antigravity Gemini 额度全量重置",
       "probability24h": 30,
-      "probabilityReason": "最近一次已确认重置为12月6日；本轮 Grok 全量核查21/21，Google 官方与核心成员无额度重置帖。第三方称 Antigravity 假期重置已发现待激活、明天圣诞重置，官方未确认，按传闻维持30%。",
-      "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；第三方称假期用量重置正在准备、开关仍未开启，官方未确认。"
+      "probabilityReason": "最近一次已确认重置为12月6日；本轮 Grok 全量核查21/21，Google 官方与核心成员无额度重置帖。第三方称 Antigravity 假期重置文案已埋入客户端、等待激活，官方未确认，按传闻维持30%。",
+      "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；第三方称假期用量重置文案已埋入客户端、等待激活，官方未确认。"
     },
     "openai": {
       "lastResetAt": "2026-12-20T06:21:11+08:00",
@@ -22,5 +22,5 @@
       "summary": "Tibo 已确认 Codex/ChatGPT 额度重置落地（北京时间12月20日06:21）；第三方传闻称12月25日早上再重置，未获官方确认。"
     }
   },
-  "updatedAt": "2026-12-24T02:23:07+08:00"
+  "updatedAt": "2026-12-24T03:24:55+08:00"
 }
