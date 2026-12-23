@@ -4,23 +4,23 @@
       "lastResetAt": "2026-12-22T03:00:00+08:00",
       "lastResetTitle": "Claude 假期一次限额重置已发放",
       "probability24h": 10,
-      "probabilityReason": "Claude 假期一次限额重置已发放（须北京时间12月25日15:59前在 Settings > Usage 使用），最高2倍用量持续至北京时间1月4日08:00；最近一次全量核查（09:51 Grok 21/21）未见 Anthropic 新重置帖。本轮 TwitterAPI.io 探针返回410（服务已永久停用），全量回退 FinchView：尝试失败9个（S级 @thsottiaux、@_mohansolo、@ClaudeDevs、@claudeai，及14时轮换非S级 @bcherny、@DarioAmodei、@alexalbert__、@OpenAIDevs、@OpenAI，均返回520）；轮换未排到12个（@sama、@gdb、@romainhuet、@GoogleDeepMind、@GeminiApp、@GoogleAI、@GoogleAIStudio、@OfficialLoganK、@demishassabis、@sundarpichai、@lydiahallie、@AnthropicAI），成功核查0/21，覆盖严重降级、结论暂定，未核查到不等于无新动态；刚发放重置、用量已放宽，维持10%。",
+      "probabilityReason": "Claude 假期一次限额重置已发放（须北京时间12月25日15:59前在 Settings > Usage 使用），最高2倍用量持续至北京时间1月4日08:00；本轮 Grok 全量核查21/21，Anthropic 组无新重置帖，维持10%。",
       "summary": "Claude 假期一次限额重置已发放，须北京时间12月25日15:59前使用；最高2倍用量持续至北京时间1月4日08:00。"
     },
     "google": {
       "lastResetAt": "2026-12-06T06:05:00+08:00",
       "lastResetTitle": "Antigravity Gemini 额度全量重置",
-      "probability24h": 20,
-      "probabilityReason": "最近一次已确认重置为12月6日；最近一次全量核查（09:51 Grok 21/21）Google 组无 limit/quota/reset 相关帖。本轮 TwitterAPI.io 探针返回410（服务已永久停用），全量回退 FinchView：尝试失败9个（S级 @thsottiaux、@_mohansolo、@ClaudeDevs、@claudeai，及14时轮换非S级 @bcherny、@DarioAmodei、@alexalbert__、@OpenAIDevs、@OpenAI，均返回520）；轮换未排到12个（@sama、@gdb、@romainhuet、@GoogleDeepMind、@GeminiApp、@GoogleAI、@GoogleAIStudio、@OfficialLoganK、@demishassabis、@sundarpichai、@lydiahallie、@AnthropicAI），成功核查0/21，覆盖严重降级、结论暂定，未核查到不等于无新动态，维持20%。",
-      "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；本轮账号核查全部失败（覆盖严重降级），上一轮核查未见新重置信号。"
+      "probability24h": 30,
+      "probabilityReason": "最近一次已确认重置为12月6日；本轮 Grok 全量核查21/21，Google 官方与核心成员无额度重置帖。第三方线索称 Antigravity 客户端埋有圣诞 BankedQuotaReset 文案、圣诞帽入口显示 Gemini 用量已重置但尚未开启，未获官方佐证，按传闻小幅上调至30%。",
+      "summary": "Google 12月6日为全部 Antigravity 用户重置 Gemini 额度；第三方线索称客户端已埋圣诞 BankedQuotaReset 文案但尚未开启，官方未确认。"
     },
     "openai": {
       "lastResetAt": "2026-12-20T06:21:11+08:00",
       "lastResetTitle": "Codex 全局额度重置落地",
       "probability24h": 15,
-      "probabilityReason": "最近一次已确认重置为12月20日06:21落地，刚重置不久；最近一次全量核查（09:51 Grok 21/21）OpenAI 组无额度/重置相关帖。本轮 TwitterAPI.io 探针返回410（服务已永久停用），全量回退 FinchView：尝试失败9个（S级 @thsottiaux、@_mohansolo、@ClaudeDevs、@claudeai，及14时轮换非S级 @bcherny、@DarioAmodei、@alexalbert__、@OpenAIDevs、@OpenAI，均返回520）；轮换未排到12个（@sama、@gdb、@romainhuet、@GoogleDeepMind、@GeminiApp、@GoogleAI、@GoogleAIStudio、@OfficialLoganK、@demishassabis、@sundarpichai、@lydiahallie、@AnthropicAI），成功核查0/21，覆盖严重降级、结论暂定，未核查到不等于无新动态，维持15%。",
-      "summary": "Tibo 已确认 Codex/ChatGPT 额度重置落地（北京时间12月20日06:21）；本轮账号核查全部失败（覆盖严重降级），上一轮核查未见新重置信号。"
+      "probabilityReason": "最近一次已确认重置为12月20日06:21落地，刚重置不久；本轮 Grok 全量核查21/21，OpenAI 组无额度/重置相关帖，传闻侧只有用户呼吁圣诞重置、无已重置报告，维持15%。",
+      "summary": "Tibo 已确认 Codex/ChatGPT 额度重置落地（北京时间12月20日06:21）；本轮全量核查未见新重置信号。"
     }
   },
-  "updatedAt": "2026-12-23T15:34:46+08:00"
+  "updatedAt": "2026-12-23T16:06:42+08:00"
 }
