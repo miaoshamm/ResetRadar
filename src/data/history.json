@@ -184,5 +184,11 @@
   "provider": "anthropic",
   "title": "Claude 假期一次限额重置已发放",
   "detail": "Anthropic 官方假期条款：2026年12月21日10:00 PT 前已开通的付费计划及此前添加的席位，另得一次限额重置，在 Settings > Usage 手动使用，可清零5小时与周用量（含 Fable），须在北京时间2026年12月25日15:59前用掉，过期作废；假期最高2倍用量持续至北京时间2027年1月4日08:00。"
+ },
+ {
+  "at": "2026-12-25T06:51:00+08:00",
+  "provider": "google",
+  "title": "Antigravity Gemini 额度假期重置落地",
+  "detail": "Varun Mohan 发帖宣布圣诞假期重置 Antigravity 的 Gemini 额度（Santa is in town with gifts, resetting Gemini quota on Antigravity）；每周刷新时间不变，原本过几天到期的仍照常刷新。"
  }
 ]
