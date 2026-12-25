@@ -1,5 +1,33 @@
 [
  {
+  "id": "thsottiaux-reset-lands-1pm-pst-20261226",
+  "author": "Tibo",
+  "handle": "@thsottiaux",
+  "role": "ChatGPT / Codex",
+  "provider": "openai",
+  "providerLabel": "Codex",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+  "publishedAt": "2026-12-26T03:39:35+08:00",
+  "summary": "Tibo 宣布 Codex/ChatGPT 额度重置将于 PST 12月25日13:00 前落地（北京时间12月26日05:00 前）；截至北京时间06:14 尚未见到落地确认帖，承诺时间已过、可能仍在传播中。",
+  "originalText": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+  "sourceUrl": "https://x.com/thsottiaux/status/2136547424890200433",
+  "sourceVerified": true,
+  "sourceNote": "",
+  "category": "reset",
+  "reset": {
+   "announcedAt": "2026-12-26T03:39:35+08:00",
+   "effectiveAt": "2026-12-26T05:00:00+08:00",
+   "probability24h": 80,
+   "probabilityReason": "Tibo 于北京时间12月26日03:39 明确承诺重置于 PST 12月25日13:00（北京时间12月26日05:00）前落地；承诺时间已过、尚未确认落地，可能仍在传播，未来24小时内落地概率维持80%。"
+  },
+  "likes": 0,
+  "reposts": 0,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "timeVerified": true
+ },
+ {
   "id": "gdb-building-speed-thought-20261225",
   "author": "Greg Brockman",
   "handle": "@gdb",
@@ -2523,34 +2551,6 @@
    "effectiveAt": "",
    "probability24h": 30,
    "probabilityReason": "最近一次已确认重置为12月6日；本轮 Grok 全量核查21/21，Google 官方与核心成员无额度重置帖。第三方解包称 Antigravity 客户端已埋圣诞 BankedQuotaReset 文案与 ClaimBankedQuotaReset，但多名第三方称领取仍被服务端挡住、尚无人领到，未获官方佐证，按传闻维持30%。"
-  }
- },
- {
-  "id": "guyu-inst-antigravity-banked-quota-reset-20261223",
-  "author": "guyu_inst",
-  "handle": "@guyu_inst",
-  "avatarUrl": "",
-  "role": "第三方线索",
-  "provider": "google",
-  "providerLabel": "Gemini / Antigravity",
-  "category": "reset",
-  "publishedAt": "2026-12-23T15:53:11+08:00",
-  "summary": "第三方称 Antigravity v2.43.0 安装包里埋有圣诞重置券 BankedQuotaReset 与「A holiday reset, on us」文案；未获 Google 官方确认，尚未开启。",
-  "originalText": "v2.43.0 安装包里实锤埋了圣诞重置券（BankedQuotaReset）和“A holiday reset, on us”文案",
-  "sourceUrl": "https://x.com/guyu_inst/status/2135644874276004291",
-  "sourceVerified": false,
-  "sourceNote": "传闻待核验：第三方称 Antigravity v2.43.0 含 BankedQuotaReset 圣诞重置文案，Google 官方尚未确认或开启。",
-  "likes": 0,
-  "reposts": 0,
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "timeVerified": true,
-  "reset": {
-   "announcedAt": "2026-12-23T15:53:11+08:00",
-   "effectiveAt": "",
-   "probability24h": 30,
-   "probabilityReason": "最近一次已确认重置为12月6日；本轮 Grok 全量核查21/21，Google 官方与核心成员无额度重置帖。第三方线索称 Antigravity 客户端埋有圣诞 BankedQuotaReset 文案、圣诞帽入口显示 Gemini 用量已重置但尚未开启，未获官方佐证，按传闻小幅上调至30%。"
   }
  }
 ]
