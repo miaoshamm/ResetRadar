@@ -1,5 +1,33 @@
 [
  {
+  "id": "thsottiaux-mostly-propagated-second-reset-20261226",
+  "author": "Tibo",
+  "handle": "@thsottiaux",
+  "role": "ChatGPT / Codex",
+  "provider": "openai",
+  "providerLabel": "Codex",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+  "publishedAt": "2026-12-26T06:49:00+08:00",
+  "summary": "Tibo 确认 Codex/ChatGPT 圣诞额度重置已大部下发，并承诺第二轮重置于 PST 12月26日16:00 前落地（北京时间12月27日08:00 前）。",
+  "originalText": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
+  "sourceUrl": "https://x.com/thsottiaux/status/2136595292728484104",
+  "sourceVerified": true,
+  "sourceNote": "",
+  "category": "reset",
+  "reset": {
+   "announcedAt": "2026-12-26T06:49:00+08:00",
+   "effectiveAt": "2026-12-27T08:00:00+08:00",
+   "probability24h": 85,
+   "probabilityReason": "Tibo 于北京时间12月26日06:49 确认第一轮圣诞重置已大部下发，并明确承诺第二轮于 PST 12月26日16:00（北京时间12月27日08:00）前落地；按已承诺重置规则，未来24小时内再重置概率上调至85%。"
+  },
+  "likes": 6324,
+  "reposts": 0,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "timeVerified": true
+ },
+ {
   "id": "thsottiaux-reset-lands-1pm-pst-20261226",
   "author": "Tibo",
   "handle": "@thsottiaux",
@@ -2520,34 +2548,6 @@
   "timeVerified": true,
   "reset": {
    "announcedAt": "2026-12-23T18:35:33+08:00",
-   "effectiveAt": "",
-   "probability24h": 30,
-   "probabilityReason": "最近一次已确认重置为12月6日；本轮 Grok 全量核查21/21，Google 官方与核心成员无额度重置帖。第三方解包称 Antigravity 客户端已埋圣诞 BankedQuotaReset 文案与 ClaimBankedQuotaReset，但多名第三方称领取仍被服务端挡住、尚无人领到，未获官方佐证，按传闻维持30%。"
-  }
- },
- {
-  "id": "vibexed-antigravity-banked-reset-not-claimable-20261223",
-  "author": "vibexed",
-  "handle": "@vibexed",
-  "avatarUrl": "",
-  "role": "第三方线索",
-  "provider": "google",
-  "providerLabel": "Gemini / Antigravity",
-  "category": "reset",
-  "publishedAt": "2026-12-23T16:12:54+08:00",
-  "summary": "第三方拆解 Antigravity 2.43.0 后称 BankedQuotaReset 管道已随客户端发布，但免费重置尚未开启、不可领取。",
-  "originalText": "My read: the plumbing is shipped; the free reset is not.",
-  "sourceUrl": "https://x.com/vibexed/status/2135649839669264459",
-  "sourceVerified": false,
-  "sourceNote": "传闻待核验：第三方称 Antigravity BankedQuotaReset 已埋入客户端但不可领取，Google 官方尚未确认。",
-  "likes": 0,
-  "reposts": 0,
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "timeVerified": true,
-  "reset": {
-   "announcedAt": "2026-12-23T16:12:54+08:00",
    "effectiveAt": "",
    "probability24h": 30,
    "probabilityReason": "最近一次已确认重置为12月6日；本轮 Grok 全量核查21/21，Google 官方与核心成员无额度重置帖。第三方解包称 Antigravity 客户端已埋圣诞 BankedQuotaReset 文案与 ClaimBankedQuotaReset，但多名第三方称领取仍被服务端挡住、尚无人领到，未获官方佐证，按传闻维持30%。"

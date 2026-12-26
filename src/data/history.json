@@ -190,5 +190,11 @@
   "provider": "google",
   "title": "Antigravity Gemini 额度假期重置落地",
   "detail": "Varun Mohan 发帖宣布圣诞假期重置 Antigravity 的 Gemini 额度（Santa is in town with gifts, resetting Gemini quota on Antigravity）；每周刷新时间不变，原本过几天到期的仍照常刷新。"
+ },
+ {
+  "at": "2026-12-26T06:49:00+08:00",
+  "provider": "openai",
+  "title": "Codex 圣诞额度重置已大部下发，第二轮已承诺",
+  "detail": "Tibo 发帖「Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.」确认第一轮圣诞重置已大部下发，兑现 PST 12月25日13:00（北京时间12月26日05:00）前落地的承诺；同时承诺第二轮重置于 PST 12月26日16:00（北京时间12月27日08:00）前落地。"
  }
 ]
