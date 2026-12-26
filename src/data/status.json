@@ -4,23 +4,23 @@
    "lastResetAt": "2026-12-22T03:00:00+08:00",
    "lastResetTitle": "Claude 假期一次限额重置已发放",
    "probability24h": 10,
-   "probabilityReason": "Claude假期一次限额重置使用期限已于北京时间12月25日15:59截止，最高2倍用量持续至北京时间1月4日08:00。本轮（12月27日07:18）Grok 成功核查 OpenAI 组6/21后返回402余额耗尽，FinchView 兜底 S 级账号@ClaudeDevs与@_mohansolo均返回520，Google/Anthropic 组本轮未核查到，覆盖降级、结论暂定，未核查到不等于无新动态。最近一次全量核查为12月24日13:18（路飞Grok 21/21）。",
+   "probabilityReason": "Claude假期一次限额重置使用期限已于北京时间12月25日15:59截止，最高2倍用量持续至北京时间1月4日08:00。本轮（12月27日07:48）TwitterAPI.io 探针返回410永久停服，FinchView 兜底 S 级账号@thsottiaux与@_mohansolo均返回520后停止本轮 FinchView 尝试，成功核查0/21，覆盖降级、结论暂定，未核查到不等于无新动态；公开搜索未见12月27日07:15之后新官方重置确认。最近一次全量核查为12月24日13:18（路飞Grok 21/21）。",
    "summary": "Claude 假期一次限额重置已于北京时间12月25日15:59截止使用；最高2倍用量持续至北京时间1月4日08:00。本轮未核查到（覆盖严重降级）。"
   },
   "google": {
    "lastResetAt": "2026-12-25T06:51:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度假期重置落地",
    "probability24h": 10,
-   "probabilityReason": "Varun Mohan 已于北京时间12月25日06:51宣布重置 Antigravity 的 Gemini 额度，每周刷新时间不变；刚重置过，未来24小时再重置概率维持10%。本轮（12月27日07:18）Grok 成功核查 OpenAI 组6/21后返回402余额耗尽，FinchView 兜底 S 级账号@ClaudeDevs与@_mohansolo均返回520，Google/Anthropic 组本轮未核查到，覆盖降级、结论暂定，未核查到不等于无新动态。最近一次全量核查为12月24日13:18（路飞Grok 21/21）。",
+   "probabilityReason": "Varun Mohan 已于北京时间12月25日06:51宣布重置 Antigravity 的 Gemini 额度，每周刷新时间不变；刚重置过，未来24小时再重置概率维持10%。本轮（12月27日07:48）TwitterAPI.io 探针返回410永久停服，FinchView 兜底 S 级账号@thsottiaux与@_mohansolo均返回520后停止本轮 FinchView 尝试，成功核查0/21，覆盖降级、结论暂定，未核查到不等于无新动态；公开搜索未见12月27日07:15之后新官方重置确认。最近一次全量核查为12月24日13:18（路飞Grok 21/21）。",
    "summary": "Antigravity Gemini 额度假期重置已于北京时间12月25日06:51落地，每周刷新时间不变。"
   },
   "openai": {
    "lastResetAt": "2026-12-27T06:33:00+08:00",
    "lastResetTitle": "Codex 圣诞第二轮额度重置落地",
    "probability24h": 60,
-   "probabilityReason": "Tibo 北京时间12月27日06:21 发帖「It is time」并称再给15分钟应全部就绪，第三方追踪站记录全局重置于06:33落地，兑现第二轮12月27日08:00前落地的承诺；刚重置过压低概率，但其12月26日「接下来几天每天重置」表态仍在，未来24小时再重置概率定为60%。本轮（12月27日07:18）Grok 成功核查 OpenAI 组6/21后返回402余额耗尽，FinchView 兜底 S 级账号@ClaudeDevs与@_mohansolo均返回520，Google/Anthropic 组本轮未核查到，覆盖降级、结论暂定，未核查到不等于无新动态。最近一次全量核查为12月24日13:18（路飞Grok 21/21）。",
+   "probabilityReason": "Tibo 北京时间12月27日06:21 发帖「It is time」并称再给15分钟应全部就绪，第三方追踪站记录全局重置于06:33落地，兑现第二轮12月27日08:00前落地的承诺；刚重置过压低概率，但其12月26日「接下来几天每天重置」表态仍在，未来24小时再重置概率定为60%。本轮（12月27日07:48）TwitterAPI.io 探针返回410永久停服，FinchView 兜底 S 级账号@thsottiaux与@_mohansolo均返回520后停止本轮 FinchView 尝试，成功核查0/21，覆盖降级、结论暂定，未核查到不等于无新动态；公开搜索未见12月27日07:15之后新官方重置确认。最近一次全量核查为12月24日13:18（路飞Grok 21/21）。",
    "summary": "Codex/ChatGPT 圣诞第二轮重置已于北京时间12月27日06:33落地；Tibo 此前暗示接下来几天可能每天重置，下一次尚无明确日期。"
   }
  },
- "updatedAt": "2026-12-27T07:18:00+08:00"
+ "updatedAt": "2026-12-27T07:48:00+08:00"
 }
