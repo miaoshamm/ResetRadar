@@ -1,5 +1,33 @@
 [
  {
+  "id": "thsottiaux-ship-reset-4pm-pst-20261229",
+  "author": "Tibo",
+  "handle": "@thsottiaux",
+  "role": "ChatGPT / Codex",
+  "provider": "openai",
+  "providerLabel": "Codex",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+  "publishedAt": "2026-12-29T07:03:48+08:00",
+  "summary": "Tibo 北京时间12月29日07:03发帖，称按剧本在 PST 12月28日16:00（北京时间12月29日08:00）前再发一轮重置。",
+  "originalText": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+  "sourceUrl": "https://x.com/thsottiaux/status/2137685978311720999",
+  "sourceVerified": true,
+  "sourceNote": "",
+  "category": "reset",
+  "likes": 0,
+  "reposts": 0,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "timeVerified": true,
+  "reset": {
+   "announcedAt": "2026-12-29T07:03:48+08:00",
+   "effectiveAt": "2026-12-29T08:00:00+08:00",
+   "probability24h": 85,
+   "probabilityReason": "Tibo 北京时间12月29日07:03发帖明确承诺按剧本在 PST 12月28日16:00（北京时间12月29日08:00）前再发一轮重置；明确承诺且在未来24小时内，概率上调至85%，原定07:48轮提议降至20%的约定因新明确承诺取消。"
+  }
+ },
+ {
   "id": "mohansolo-final-push-gemini-reset-20261229",
   "author": "Varun Mohan",
   "handle": "@_mohansolo",
@@ -2498,27 +2526,5 @@
    "probability24h": 20,
    "probabilityReason": "最近一次已确认重置为12月20日06:21落地，刚重置不久；本轮 Grok 全量核查21/21，OpenAI 官方与核心成员无额度/重置帖。第三方继续传12月25日早上 OpenAI 可能重置一次额度，官方未确认，按传闻维持20%。"
   }
- },
- {
-  "id": "googleai-gemini-simulators-antigravity-20261224",
-  "author": "Google AI",
-  "handle": "@GoogleAI",
-  "avatarUrl": "https://pbs.twimg.com/profile_images/2057682346074058752/zTpu89C1_200x200.jpg",
-  "role": "Google AI 官方账号",
-  "provider": "google",
-  "providerLabel": "Gemini",
-  "category": "person",
-  "publishedAt": "2026-12-24T01:03:41+08:00",
-  "summary": "Google AI 称科学家正用 Gemini 做蛋白、量子记忆与更快模拟，逾1万名科学家经免费试点在 Antigravity 使用 Gemini；未提及额度重置。",
-  "originalText": "Scientists are using Gemini for proteins, quantum memory and faster simulations. With over 10K scientists already accessing Gemini models in @Antigravity through our free pilot…",
-  "sourceUrl": "https://x.com/GoogleAI/status/2135783414573801548",
-  "sourceVerified": true,
-  "sourceNote": "",
-  "likes": 86,
-  "reposts": 9,
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "timeVerified": true
  }
 ]
