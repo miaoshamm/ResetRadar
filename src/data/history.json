@@ -208,5 +208,11 @@
   "provider": "openai",
   "title": "Codex 假期第三轮额度重置落地",
   "detail": "Tibo 北京时间12月28日08:04发帖称 PST 16:00 已按下重置，10-15分钟后大家会注意到，兑现12月27日09:21承诺的第三轮假期重置。"
+ },
+ {
+  "at": "2026-12-29T05:11:06+08:00",
+  "provider": "google",
+  "title": "Antigravity Gemini 额度年末重置落地",
+  "detail": "Varun Mohan 北京时间12月29日05:11发帖宣布再次重置所有 Antigravity 用户的 Gemini 额度（Resetting Gemini quota again for all Antigravity users），每周刷新时间不变，称这是年末用 Neon 与 Helium 的最后一次推动（one final push）。"
  }
 ]
