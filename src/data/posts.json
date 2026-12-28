@@ -1,5 +1,33 @@
 [
  {
+  "id": "thsottiaux-something-pressed-20261228",
+  "author": "Tibo",
+  "handle": "@thsottiaux",
+  "role": "ChatGPT / Codex",
+  "provider": "openai",
+  "providerLabel": "Codex",
+  "avatarUrl": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
+  "publishedAt": "2026-12-28T08:04:56+08:00",
+  "summary": "Tibo 发帖称 PST 16:00 已按下重置，10-15 分钟后大家会注意到，第三轮假期额度重置落地。",
+  "originalText": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+  "sourceUrl": "https://x.com/thsottiaux/status/2137338978378641753",
+  "sourceVerified": true,
+  "sourceNote": "",
+  "category": "reset",
+  "likes": 0,
+  "reposts": 0,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "timeVerified": true,
+  "reset": {
+   "announcedAt": "2026-12-28T08:04:56+08:00",
+   "effectiveAt": "2026-12-28T08:04:56+08:00",
+   "probability24h": 40,
+   "probabilityReason": "Tibo 北京时间12月28日08:04发帖确认第三轮假期重置已按下，10-15分钟后生效显现；刚重置压低概率，其12月26日「接下来几天每天重置」表态已连续兑现三天、无新一轮明确承诺，未来24小时再重置概率定为40%。"
+  }
+ },
+ {
   "id": "gdb-math-repo-repost-20261227",
   "author": "Greg Brockman",
   "handle": "@gdb",
@@ -2486,33 +2514,5 @@
   "reposted": false,
   "bookmarked": false,
   "timeVerified": true
- },
- {
-  "id": "testingcatalog-antigravity-holiday-reset-20261224",
-  "author": "TestingCatalog",
-  "handle": "@testingcatalog",
-  "avatarUrl": "",
-  "role": "第三方线索",
-  "provider": "google",
-  "providerLabel": "Gemini / Antigravity",
-  "category": "reset",
-  "publishedAt": "2026-12-24T00:28:46+08:00",
-  "summary": "第三方称 Google 正在准备给 Antigravity 一次免费假期用量重置，并说 Soon；未获官方确认。",
-  "originalText": "Google is preparing a free holiday usage reset for Antigravity! Soon",
-  "sourceUrl": "https://x.com/testingcatalog/status/2135774626831884384",
-  "sourceVerified": false,
-  "sourceNote": "传闻待核验：第三方称 Google 正在准备 Antigravity 免费假期用量重置，Google 官方尚未确认。",
-  "likes": 167,
-  "reposts": 8,
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "timeVerified": true,
-  "reset": {
-   "announcedAt": "2026-12-24T00:28:46+08:00",
-   "effectiveAt": "",
-   "probability24h": 30,
-   "probabilityReason": "最近一次已确认重置为12月6日；本轮 Grok 全量核查21/21，Google 官方与核心成员无额度重置帖。第三方称 Google 正在准备 Antigravity 免费假期用量重置、圣诞重置开关仍未开启，未获官方佐证，按传闻维持30%。"
-  }
  }
 ]
