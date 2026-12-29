@@ -4,23 +4,23 @@
    "lastResetAt": "2026-12-22T03:00:00+08:00",
    "lastResetTitle": "Claude 假期一次限额重置已发放",
    "probability24h": 10,
-   "probabilityReason": "Claude假期一次限额重置使用期限已于北京时间12月25日15:59截止，最高2倍用量持续至北京时间1月4日08:00，概率维持10%。公开搜索交叉核对未见新官方重置确认或新一轮承诺。本轮（12月29日08:18）Grok已登录但搜索返回402 Build余额耗尽（非登录过期），FinchView兜底尝试S级@thsottiaux、@_mohansolo均返回520，成功核查0/21，覆盖降级、结论暂定，未核查到不等于无新动态；最近一次全量核查为12月24日13:18（21/21）。",
+   "probabilityReason": "Claude假期一次限额重置使用期限已于北京时间12月25日15:59截止，最高2倍用量持续至北京时间1月4日08:00，概率维持10%。公开搜索交叉核对未见新官方重置确认或新一轮承诺。本轮（12月29日08:48）TwitterAPI.io 410永久停服，FinchView兜底尝试9个账号（S级@thsottiaux、@_mohansolo、@ClaudeDevs、@claudeai及轮换@GoogleAIStudio、@OfficialLoganK、@demishassabis、@sundarpichai、@lydiahallie）均返回520，成功核查0/21，覆盖降级、结论暂定，未核查到不等于无新动态；最近一次全量核查为12月24日13:18（21/21）。",
    "summary": "Claude 假期一次限额重置已于北京时间12月25日15:59截止使用；最高2倍用量持续至北京时间1月4日08:00。本轮未核查到新动态（覆盖严重降级）。"
   },
   "google": {
    "lastResetAt": "2026-12-29T05:11:06+08:00",
    "lastResetTitle": "Antigravity Gemini 额度年末重置落地",
    "probability24h": 10,
-   "probabilityReason": "Varun Mohan 北京时间12月29日05:11发帖宣布再次重置所有 Antigravity 用户的 Gemini 额度，每周刷新时间不变，称这是年末用 Neon 与 Helium 的最后一次推动（one final push）；刚重置过且措辞为年末收尾，未来24小时再重置概率维持10%。公开搜索交叉核对未见05:11之后的新官方重置确认或新一轮承诺。本轮（12月29日08:18）Grok已登录但搜索返回402 Build余额耗尽（非登录过期），FinchView兜底尝试S级@thsottiaux、@_mohansolo均返回520，成功核查0/21，覆盖降级、结论暂定，未核查到不等于无新动态；最近一次全量核查为12月24日13:18（21/21）。",
+   "probabilityReason": "Varun Mohan 北京时间12月29日05:11发帖宣布再次重置所有 Antigravity 用户的 Gemini 额度，每周刷新时间不变，称这是年末用 Neon 与 Helium 的最后一次推动（one final push）；刚重置过且措辞为年末收尾，未来24小时再重置概率维持10%。公开搜索交叉核对未见05:11之后的新官方重置确认或新一轮承诺。本轮（12月29日08:48）TwitterAPI.io 410永久停服，FinchView兜底尝试9个账号（S级@thsottiaux、@_mohansolo、@ClaudeDevs、@claudeai及轮换@GoogleAIStudio、@OfficialLoganK、@demishassabis、@sundarpichai、@lydiahallie）均返回520，成功核查0/21，覆盖降级、结论暂定，未核查到不等于无新动态；最近一次全量核查为12月24日13:18（21/21）。",
    "summary": "Antigravity Gemini 额度年末重置已于北京时间12月29日05:11宣布落地，每周刷新时间不变，Varun Mohan 称这是年末最后一次推动。"
   },
   "openai": {
    "lastResetAt": "2026-12-28T08:04:56+08:00",
    "lastResetTitle": "Codex 假期第三轮额度重置落地",
    "probability24h": 85,
-   "probabilityReason": "Tibo 北京时间12月29日07:03发帖承诺PST 12月28日16:00（北京时间12月29日08:00）前再发一轮重置，承诺时间已过；公开搜索交叉核对未见Tibo或OpenAI官方落地确认帖，第三方追踪站说法不一致（部分称已落地但仅引07:03承诺帖、无落地原帖，部分称已宣布未落地），按已逾期未确认维持85%暂定、不下调，同一承诺概率预警已于07:53发出勿重发。本轮（12月29日08:18）Grok已登录但搜索返回402 Build余额耗尽（非登录过期），FinchView兜底尝试S级@thsottiaux、@_mohansolo均返回520，成功核查0/21，覆盖降级、结论暂定，未核查到不等于无新动态；最近一次全量核查为12月24日13:18（21/21）。",
+   "probabilityReason": "Tibo 北京时间12月29日07:03发帖承诺PST 12月28日16:00（北京时间12月29日08:00）前再发一轮重置，承诺时间已过；公开搜索交叉核对未见Tibo或OpenAI官方落地确认帖，第三方追踪站说法不一致（codex-reset.com记北京时间07:32为最近一次全局重置但仅引07:03承诺帖、无落地原帖，其余追踪站称已宣布未落地），按已逾期未确认维持85%暂定、不下调，同一承诺概率预警已于07:53发出勿重发。本轮（12月29日08:48）TwitterAPI.io 410永久停服，FinchView兜底尝试9个账号（S级@thsottiaux、@_mohansolo、@ClaudeDevs、@claudeai及轮换@GoogleAIStudio、@OfficialLoganK、@demishassabis、@sundarpichai、@lydiahallie）均返回520，成功核查0/21，覆盖降级、结论暂定，未核查到不等于无新动态；最近一次全量核查为12月24日13:18（21/21）。",
    "summary": "Codex/ChatGPT 假期第三轮重置已于北京时间12月28日08:04落地；Tibo 12月29日07:03承诺北京时间08:00前再发一轮，承诺时间已过、官方落地确认未见，概率85%暂定。"
   }
  },
- "updatedAt": "2026-12-29T08:18:00+08:00"
+ "updatedAt": "2026-12-29T08:48:00+08:00"
 }
