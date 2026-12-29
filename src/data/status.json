@@ -4,23 +4,23 @@
    "lastResetAt": "2026-12-22T03:00:00+08:00",
    "lastResetTitle": "Claude 假期一次限额重置已发放",
    "probability24h": 10,
-   "probabilityReason": "Claude假期一次限额重置使用期限已于北京时间12月25日15:59截止，最高2倍用量持续至北京时间1月4日08:00，概率维持10%。本轮（12月29日14:18）Grok已登录但搜索返回402余额耗尽（非登录过期），FinchView兜底按S级顺序尝试@thsottiaux、@_mohansolo均返回520后停用该源，成功核查0/21；其余19个账号未尝试（@ClaudeDevs、@claudeai、@OpenAIDevs、@OpenAI、@sama、@gdb、@romainhuet、@GoogleDeepMind、@GeminiApp、@GoogleAI、@GoogleAIStudio、@OfficialLoganK、@demishassabis、@sundarpichai、@lydiahallie、@AnthropicAI、@bcherny、@DarioAmodei、@alexalbert__），覆盖降级、结论暂定，未核查到不等于无新动态；公开搜索交叉核对未见08:58之后新官方重置确认或新一轮承诺，第五轮窗口为北京时间12月29日16:00至12月30日16:00；最近一次全量核查为12月24日13:18（21/21）。",
+   "probabilityReason": "Claude假期一次限额重置使用期限已于北京时间12月25日15:59截止，最高2倍用量持续至北京时间1月4日08:00，概率维持10%。本轮（12月29日14:48）TwitterAPI.io 返回410永久停服，FinchView兜底尝试9个账号（S级@thsottiaux、@_mohansolo、@ClaudeDevs、@claudeai及轮换@bcherny、@DarioAmodei、@alexalbert__、@OpenAIDevs、@OpenAI）均返回520，成功核查0/21；其余12个账号轮换未排到（@sama、@gdb、@romainhuet、@GoogleDeepMind、@GeminiApp、@GoogleAI、@GoogleAIStudio、@OfficialLoganK、@demishassabis、@sundarpichai、@lydiahallie、@AnthropicAI），覆盖降级、结论暂定，未核查到不等于无新动态；公开搜索交叉核对未见08:58之后新官方重置确认或新一轮承诺，第五轮窗口为北京时间12月29日16:00至12月30日16:00；最近一次全量核查为12月24日13:18（21/21）。",
    "summary": "Claude 假期一次限额重置已于北京时间12月25日15:59截止使用；最高2倍用量持续至北京时间1月4日08:00。本轮未核查到新动态（覆盖严重降级）。"
   },
   "google": {
    "lastResetAt": "2026-12-29T05:11:06+08:00",
    "lastResetTitle": "Antigravity Gemini 额度年末重置落地",
    "probability24h": 10,
-   "probabilityReason": "Varun Mohan 北京时间12月29日05:11发帖宣布再次重置所有 Antigravity 用户的 Gemini 额度，每周刷新时间不变，称这是年末用 Neon 与 Helium 的最后一次推动（one final push）；刚重置过且措辞为年末收尾，未来24小时再重置概率维持10%。本轮（12月29日14:18）Grok已登录但搜索返回402余额耗尽（非登录过期），FinchView兜底按S级顺序尝试@thsottiaux、@_mohansolo均返回520后停用该源，成功核查0/21；其余19个账号未尝试（@ClaudeDevs、@claudeai、@OpenAIDevs、@OpenAI、@sama、@gdb、@romainhuet、@GoogleDeepMind、@GeminiApp、@GoogleAI、@GoogleAIStudio、@OfficialLoganK、@demishassabis、@sundarpichai、@lydiahallie、@AnthropicAI、@bcherny、@DarioAmodei、@alexalbert__），覆盖降级、结论暂定，未核查到不等于无新动态；公开搜索交叉核对未见08:58之后新官方重置确认或新一轮承诺，第五轮窗口为北京时间12月29日16:00至12月30日16:00；最近一次全量核查为12月24日13:18（21/21）。",
+   "probabilityReason": "Varun Mohan 北京时间12月29日05:11发帖宣布再次重置所有 Antigravity 用户的 Gemini 额度，每周刷新时间不变，称这是年末用 Neon 与 Helium 的最后一次推动（one final push）；刚重置过且措辞为年末收尾，未来24小时再重置概率维持10%。本轮（12月29日14:48）TwitterAPI.io 返回410永久停服，FinchView兜底尝试9个账号（S级@thsottiaux、@_mohansolo、@ClaudeDevs、@claudeai及轮换@bcherny、@DarioAmodei、@alexalbert__、@OpenAIDevs、@OpenAI）均返回520，成功核查0/21；其余12个账号轮换未排到（@sama、@gdb、@romainhuet、@GoogleDeepMind、@GeminiApp、@GoogleAI、@GoogleAIStudio、@OfficialLoganK、@demishassabis、@sundarpichai、@lydiahallie、@AnthropicAI），覆盖降级、结论暂定，未核查到不等于无新动态；公开搜索交叉核对未见08:58之后新官方重置确认或新一轮承诺，第五轮窗口为北京时间12月29日16:00至12月30日16:00；最近一次全量核查为12月24日13:18（21/21）。",
    "summary": "Antigravity Gemini 额度年末重置已于北京时间12月29日05:11宣布落地，每周刷新时间不变，Varun Mohan 称这是年末最后一次推动。"
   },
   "openai": {
    "lastResetAt": "2026-12-29T07:32:00+08:00",
    "lastResetTitle": "Codex 假期第四轮额度重置落地",
    "probability24h": 85,
-   "probabilityReason": "Codex假期第四轮重置已于北京时间12月29日07:32落地（Tibo 07:03承诺08:00前，追踪站记录07:32、用户报告回满）；Tibo 08:58又明确承诺明天（PST 12月29日）再重置一次，未给具体时刻，按连日多在 PST 16:00 前落地的节奏，未来24小时再重置概率维持85%。本轮（12月29日14:18）Grok已登录但搜索返回402余额耗尽（非登录过期），FinchView兜底按S级顺序尝试@thsottiaux、@_mohansolo均返回520后停用该源，成功核查0/21；其余19个账号未尝试（@ClaudeDevs、@claudeai、@OpenAIDevs、@OpenAI、@sama、@gdb、@romainhuet、@GoogleDeepMind、@GeminiApp、@GoogleAI、@GoogleAIStudio、@OfficialLoganK、@demishassabis、@sundarpichai、@lydiahallie、@AnthropicAI、@bcherny、@DarioAmodei、@alexalbert__），覆盖降级、结论暂定，未核查到不等于无新动态；公开搜索交叉核对未见08:58之后新官方重置确认或新一轮承诺，第五轮窗口为北京时间12月29日16:00至12月30日16:00；最近一次全量核查为12月24日13:18（21/21）。",
+   "probabilityReason": "Codex假期第四轮重置已于北京时间12月29日07:32落地（Tibo 07:03承诺08:00前，追踪站记录07:32、用户报告回满）；Tibo 08:58又明确承诺明天（PST 12月29日）再重置一次，未给具体时刻，按连日多在 PST 16:00 前落地的节奏，未来24小时再重置概率维持85%。本轮（12月29日14:48）TwitterAPI.io 返回410永久停服，FinchView兜底尝试9个账号（S级@thsottiaux、@_mohansolo、@ClaudeDevs、@claudeai及轮换@bcherny、@DarioAmodei、@alexalbert__、@OpenAIDevs、@OpenAI）均返回520，成功核查0/21；其余12个账号轮换未排到（@sama、@gdb、@romainhuet、@GoogleDeepMind、@GeminiApp、@GoogleAI、@GoogleAIStudio、@OfficialLoganK、@demishassabis、@sundarpichai、@lydiahallie、@AnthropicAI），覆盖降级、结论暂定，未核查到不等于无新动态；公开搜索交叉核对未见08:58之后新官方重置确认或新一轮承诺，第五轮窗口为北京时间12月29日16:00至12月30日16:00；最近一次全量核查为12月24日13:18（21/21）。",
    "summary": "Codex 假期第四轮重置已于北京时间12月29日07:32落地；Tibo 08:58承诺明天（PST 12月29日）再重置一次，概率85%。"
   }
  },
- "updatedAt": "2026-12-29T14:18:00+08:00"
+ "updatedAt": "2026-12-29T14:48:00+08:00"
 }
