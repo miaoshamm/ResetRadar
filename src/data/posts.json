@@ -1,5 +1,33 @@
 [
  {
+  "id": "darekgusto-codex-reset-countdown-20261230",
+  "author": "darekgusto",
+  "handle": "@darekgusto",
+  "role": "第三方线索",
+  "provider": "openai",
+  "providerLabel": "Codex / ChatGPT",
+  "avatarUrl": "",
+  "publishedAt": "2026-12-30T07:15:25+08:00",
+  "summary": "有用户称距今天的 ChatGPT / Codex 额度重置只剩约一小时，仍在等待，官方尚未确认第五轮落地。",
+  "originalText": "Just an hour left till today's ChatGPT / Codex quota reset.",
+  "sourceUrl": "https://x.com/darekgusto/status/2138051291158839781",
+  "sourceVerified": false,
+  "sourceNote": "传闻待核验：第三方用户倒计时称约一小时后重置，Tibo 08:58 承诺帖未给具体时刻，官方尚未确认落地。",
+  "category": "reset",
+  "reset": {
+   "announcedAt": "2026-12-30T07:15:25+08:00",
+   "effectiveAt": "",
+   "probability24h": 85,
+   "probabilityReason": "Tibo 北京时间12月29日08:58承诺明天（PST 12月29日）再重置一次，第五轮窗口为北京时间12月29日16:00至12月30日16:00；第三方倒计时属传闻，官方未确认落地，概率维持85%。"
+  },
+  "likes": 0,
+  "reposts": 0,
+  "liked": false,
+  "reposted": false,
+  "bookmarked": false,
+  "timeVerified": true
+ },
+ {
   "id": "thsottiaux-need-this-for-groceries-20261230",
   "author": "Tibo",
   "handle": "@thsottiaux",
@@ -2450,27 +2478,5 @@
    "probability24h": 20,
    "probabilityReason": "最近一次已确认重置为12月20日06:21落地，刚重置不久；本轮 Grok 全量核查21/21，OpenAI 官方与核心成员无额度/重置帖。第三方仍称北京时间12月25日06:00–08:00统一重置，未获官方确认，按传闻维持20%。"
   }
- },
- {
-  "id": "anthropicai-quantum-topology-lean-20261224",
-  "author": "Anthropic",
-  "handle": "@AnthropicAI",
-  "role": "Anthropic 官方",
-  "provider": "anthropic",
-  "providerLabel": "Claude",
-  "avatarUrl": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
-  "publishedAt": "2026-12-24T05:17:06+08:00",
-  "summary": "Anthropic 介绍数学家 David Jordan 用其方法把量子拓扑形式化进 Lean；未提及额度重置。",
-  "originalText": "formalize his field, quantum topology",
-  "sourceUrl": "https://x.com/AnthropicAI/status/2135847190467641383",
-  "sourceVerified": true,
-  "sourceNote": "",
-  "category": "person",
-  "likes": 159,
-  "reposts": 15,
-  "liked": false,
-  "reposted": false,
-  "bookmarked": false,
-  "timeVerified": true
  }
 ]
