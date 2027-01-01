@@ -232,5 +232,11 @@
   "provider": "openai",
   "title": "Codex 第六轮新年额度重置落地",
   "detail": "Tibo 北京时间1月1日09:10发帖祝欧洲和亚洲新年快乐，称享受一次完整的用量重置以开启2027年（Enjoy a full usage reset to start the year in style），引用其06:10的「5pm PST」帖；第六轮重置落地。"
+ },
+ {
+  "at": "2027-01-02T06:48:00+08:00",
+  "provider": "google",
+  "title": "Antigravity Gemini 额度新年重置落地",
+  "detail": "Varun Mohan 北京时间1月2日06:48发帖称以重置 Antigravity 全部 Gemini 额度开启2027年（starting the year with a reset for all Gemini quota on Antigravity）；两家追踪站记录同一原文与时刻，媒体亦报道。"
  }
 ]
