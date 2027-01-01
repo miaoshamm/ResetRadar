@@ -8,11 +8,11 @@
   "provider": "google",
   "providerLabel": "Gemini / Antigravity",
   "category": "reset",
-  "publishedAt": "2027-01-02T06:48:00+08:00",
+  "publishedAt": "2027-01-02T06:48:43+08:00",
   "timeVerified": true,
   "summary": "Varun Mohan 北京时间1月2日06:48发帖称以重置 Antigravity 全部 Gemini 额度开启新年，Gemini 额度重置落地。",
   "originalText": "Hi, I am Varun and I'm starting the year with a reset for all Gemini quota on Antigravity. 2026 had so many updates to the product but 2027 will make it seem like a slow year 😀",
-  "sourceUrl": "https://resetwhen.com/",
+  "sourceUrl": "https://x.com/i/status/2139131737057951781",
   "sourceVerified": true,
   "sourceNote": "",
   "likes": 0,
@@ -21,7 +21,7 @@
   "reposted": false,
   "bookmarked": false,
   "reset": {
-   "announcedAt": "2027-01-02T06:48:00+08:00",
+   "announcedAt": "2027-01-02T06:48:43+08:00",
    "effectiveAt": "2027-01-02T06:48:00+08:00",
    "probability24h": 10,
    "probabilityReason": "Varun Mohan 北京时间1月2日06:48宣布重置 Antigravity 全部 Gemini 额度，刚重置过，未来24小时再重置概率维持10%。"
