@@ -4,23 +4,23 @@
    "lastResetAt": "2026-12-22T03:00:00+08:00",
    "lastResetTitle": "Claude 假期一次限额重置已发放",
    "probability24h": 10,
-   "probabilityReason": "Claude最高2倍用量持续至北京时间1月4日08:00，未见新重置，概率维持10%。本轮（1月2日10:48）TwitterAPI.io 410永久停服、FinchView前2个S级账号均520后停查，成功核查0/21；公开搜索未见新官方重置动态，结论暂定。",
+   "probabilityReason": "Claude最高2倍用量持续至北京时间1月4日08:00，未见新重置，概率维持10%。本轮（1月2日11:18）Grok已登录但搜索402余额耗尽、FinchView前2个S级账号均520后停查，成功核查0/21；公开搜索未见新官方重置动态，结论暂定。",
    "summary": "Claude 假期一次限额重置已于北京时间12月25日15:59截止使用；最高2倍用量持续至北京时间1月4日08:00。本轮未见新重置动态。"
   },
   "google": {
    "lastResetAt": "2027-01-02T06:48:00+08:00",
    "lastResetTitle": "Antigravity Gemini 额度新年重置落地",
    "probability24h": 10,
-   "probabilityReason": "Antigravity Gemini额度新年重置已于1月2日06:48落地，刚重置过，概率维持10%。本轮（1月2日10:48）TwitterAPI.io 410永久停服、FinchView前2个S级账号均520后停查，成功核查0/21；公开搜索未见新官方重置动态，结论暂定。",
+   "probabilityReason": "Antigravity Gemini额度新年重置已于1月2日06:48落地，刚重置过，概率维持10%。本轮（1月2日11:18）Grok已登录但搜索402余额耗尽、FinchView前2个S级账号均520后停查，成功核查0/21；公开搜索未见新官方重置动态，结论暂定。",
    "summary": "Antigravity Gemini 额度新年重置已于北京时间1月2日06:48由 Varun Mohan 宣布落地，重置全部 Gemini 额度。"
   },
   "openai": {
    "lastResetAt": "2027-01-01T09:10:00+08:00",
    "lastResetTitle": "Codex 第六轮新年额度重置落地",
    "probability24h": 40,
-   "probabilityReason": "Codex第六轮已于1月1日09:10落地，未见Tibo新独立承诺，40%持有到1月3日08:00复核。本轮（1月2日10:48）TwitterAPI.io 410永久停服、FinchView前2个S级账号均520后停查，成功核查0/21；公开搜索未见新官方重置动态，结论暂定。",
+   "probabilityReason": "Codex第六轮已于1月1日09:10落地，未见Tibo新独立承诺，40%持有到1月3日08:00复核。本轮（1月2日11:18）Grok已登录但搜索402余额耗尽、FinchView前2个S级账号均520后停查，成功核查0/21；公开搜索未见新官方重置动态，结论暂定。",
    "summary": "Codex 第六轮重置已于北京时间1月1日09:10落地；Tibo 发新年帖宣布完整用量重置，未见新独立承诺，概率由85%降至40%，持有到1月3日08:00复核。"
   }
  },
- "updatedAt": "2027-01-02T10:49:28+08:00"
+ "updatedAt": "2027-01-02T11:20:08+08:00"
 }
